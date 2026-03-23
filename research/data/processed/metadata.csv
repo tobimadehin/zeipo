@@ -1,0 +1,41 @@
+utterance_id|speaker_id|section|text|ipa|tone_coverage|char_count|audio_path
+s1_calib_002|tope|s1_calib|Ááááááááá|ááááááááá|1.0|9|tope/s1_calib_002.wav
+s1_calib_003|tope|s1_calib|Ééééééééé|ééééééééé|1.0|9|tope/s1_calib_003.wav
+s1_calib_004|tope|s1_calib|Ẹ́ẹ́ẹ́ẹ́ẹ́ẹ́ẹ́ẹ́|ɛ́ɛ́ɛ́ɛ́ɛ́ɛ́ɛ́ɛ́|1.0|16|tope/s1_calib_004.wav
+s1_calib_005|tope|s1_calib|Ííííííííí|ííííííííí|1.0|9|tope/s1_calib_005.wav
+s1_calib_006|tope|s1_calib|Óóóóóóóóó|óóóóóóóóó|1.0|9|tope/s1_calib_006.wav
+s1_calib_007|tope|s1_calib|Ọ́ọ́ọ́ọ́ọ́ọ́ọ́ọ́|ɔ́ɔ́ɔ́ɔ́ɔ́ɔ́ɔ́ɔ́|1.0|16|tope/s1_calib_007.wav
+s1_calib_008|tope|s1_calib|Úúúúúúúúú|úúúúúúúúú|1.0|9|tope/s1_calib_008.wav
+s1_calib_009|tope|s1_calib|Aaaaaaaa|aaaaaaaa|0.0|8|tope/s1_calib_009.wav
+s1_calib_010|tope|s1_calib|Eeeeeeee|eeeeeeee|0.0|8|tope/s1_calib_010.wav
+s1_calib_011|tope|s1_calib|Ẹẹẹẹẹẹẹẹ|ɛɛɛɛɛɛɛɛ|1.0|8|tope/s1_calib_011.wav
+s1_calib_012|tope|s1_calib|Iiiiiiii|iiiiiiii|0.0|8|tope/s1_calib_012.wav
+s1_calib_013|tope|s1_calib|Oooooooo|oooooooo|0.0|8|tope/s1_calib_013.wav
+s1_calib_014|tope|s1_calib|Ọọọọọọọọ|ɔɔɔɔɔɔɔɔ|1.0|8|tope/s1_calib_014.wav
+s1_calib_015|tope|s1_calib|Uuuuuuuu|uuuuuuuu|0.0|8|tope/s1_calib_015.wav
+s1_calib_016|tope|s1_calib|Àààààààà|àààààààà|1.0|8|tope/s1_calib_016.wav
+s1_calib_017|tope|s1_calib|Èèèèèèèè|èèèèèèèè|1.0|8|tope/s1_calib_017.wav
+s1_calib_018|tope|s1_calib|Ẹ̀ẹ̀ẹ̀ẹ̀ẹ̀ẹ̀ẹ̀ẹ̀|ɛ̀ɛ̀ɛ̀ɛ̀ɛ̀ɛ̀ɛ̀ɛ̀|1.0|16|tope/s1_calib_018.wav
+s1_calib_020|tope|s1_calib|Òòòòòòòò|òòòòòòòò|1.0|8|tope/s1_calib_020.wav
+s1_calib_021|tope|s1_calib|Ọ̀ọ̀ọ̀ọ̀ọ̀ọ̀ọ̀ọ̀|ɔ̀ɔ̀ɔ̀ɔ̀ɔ̀ɔ̀ɔ̀ɔ̀|1.0|16|tope/s1_calib_021.wav
+s1_calib_022|tope|s1_calib|Ùùùùùùùù|ùùùùùùùù|1.0|8|tope/s1_calib_022.wav
+s1_calib_023|tope|s1_calib|Oókan, Eéjì, Ẹẹ́ta, Ẹẹ́rin, Aàrún|oókan, eédʒì, ɛɛ́ta, ɛɛ́ɾin, aàɾún|0.6|33|tope/s1_calib_023.wav
+s1_calib_024|tope|s1_calib|Ẹẹ̀fá, Eèje, Ẹẹ̀jọ, Ẹẹ̀sán, Ẹẹ̀wá|ɛɛ̀fá, eèdʒe, ɛɛ̀dʒɔ, ɛɛ̀sán, ɛɛ̀wá|0.867|33|tope/s1_calib_024.wav
+s1_calib_025|tope|s1_calib|Ọkànlá, Èjìlá, Ẹtàlá, Ẹrinlá, Ẹẹ́dọ́gún|ɔkànlá, èdʒìlá, ɛtàlá, ɛɾinlá, ɛɛ́dɔ́ɡún|0.938|39|tope/s1_calib_025.wav
+s1_calib_026|tope|s1_calib|Ẹrìndínlógún, Ẹtàdínlógún, Èjìdínlógún, Ọkàndínlógún, Ogún|ɛɾìndínlóɡún, ɛtàdínlóɡún, èdʒìdínlóɡún, ɔkàndínlóɡún, oɡún|0.955|58|tope/s1_calib_026.wav
+s1_calib_027|tope|s1_calib|Ọkànlélógún, Èjìlélógún, Ẹtàlélógún, Ẹrinlélógún, Ẹẹ́dọ́gbọ̀n|ɔkànlélóɡún, èdʒìlélóɡún, ɛtàlélóɡún, ɛɾinlélóɡún, ɛɛ́dɔ́ɡ͡bɔ̀n|0.958|61|tope/s1_calib_027.wav
+s1_calib_028|tope|s1_calib|Ẹrìndínlọ́gbọ̀n, Ẹtàdínlọ́gbọ̀n, Èjìdínlọ́gbọ̀n, Ọkàndínlọ́gbọ̀n, Ọgbọ̀n|ɛɾìndínlɔ́ɡ͡bɔ̀n, ɛtàdínlɔ́ɡ͡bɔ̀n, èdʒìdínlɔ́ɡ͡bɔ̀n, ɔkàndínlɔ́ɡ͡bɔ̀n, ɔɡ͡bɔ̀n|1.0|72|tope/s1_calib_028.wav
+s1_calib_029|tope|s1_calib|Ọkànlélọ́gbọ̀n, Èjìlélọ́gbọ̀n, Ẹtàlélọ́gbọ̀n, Ẹrinlélọ́gbọ̀n, Ẹẹ́dọ́gójì|ɔkànlélɔ́ɡ͡bɔ̀n, èdʒìlélɔ́ɡ͡bɔ̀n, ɛtàlélɔ́ɡ͡bɔ̀n, ɛɾinlélɔ́ɡ͡bɔ̀n, ɛɛ́dɔ́ɡódʒì|0.96|72|tope/s1_calib_029.wav
+s1_calib_030|tope|s1_calib|Ẹrìndínlógójì, Ẹtàdínlógójì, Èjìdínlógójì, Ọkàndínlógójì, Ogójì|ɛɾìndínlóɡódʒì, ɛtàdínlóɡódʒì, èdʒìdínlóɡódʒì, ɔkàndínlóɡódʒì, oɡódʒì|0.963|63|tope/s1_calib_030.wav
+s1_calib_031|tope|s1_calib|Ọkànlélógójì, Èjìlélógójì, Ẹtàlélógójì, Ẹrinlélógójì, Ẹẹ́dọ́ta|ɔkànlélóɡódʒì, èdʒìlélóɡódʒì, ɛtàlélóɡódʒì, ɛɾinlélóɡódʒì, ɛɛ́dɔ́ta|0.929|62|tope/s1_calib_031.wav
+s1_calib_032|tope|s1_calib|Ẹrìndínláàdọ́ta, Ẹtàdínláàdọ́ta, Èjìdínláàdọ́ta, Ọkàndínláàdọ́ta, Àádọ́ta|ɛɾìndínláàdɔ́ta, ɛtàdínláàdɔ́ta, èdʒìdínláàdɔ́ta, ɔkàndínláàdɔ́ta, àádɔ́ta|0.844|73|tope/s1_calib_032.wav
+s1_calib_033|tope|s1_calib|Ọkànlélàádọ́ta, Èjìlélàádọ́ta, Ẹtàlélàádọ́ta, Ẹrinlélàádọ́ta, Ẹẹ́dọ́gọ́ta|ɔkànlélàádɔ́ta, èdʒìlélàádɔ́ta, ɛtàlélàádɔ́ta, ɛɾinlélàádɔ́ta, ɛɛ́dɔ́ɡɔ́ta|0.818|73|tope/s1_calib_033.wav
+s1_calib_034|tope|s1_calib|Ẹrìndínlọ́gọ́ta, Ẹtàdínlọ́gọ́ta, Èjìdínlọ́gọ́ta, Ọkàndínlọ́gọ́ta, Ọgọ́ta|ɛɾìndínlɔ́ɡɔ́ta, ɛtàdínlɔ́ɡɔ́ta, èdʒìdínlɔ́ɡɔ́ta, ɔkàndínlɔ́ɡɔ́ta, ɔɡɔ́ta|0.815|72|tope/s1_calib_034.wav
+s1_calib_035|tope|s1_calib|Ọkànlélọ́gọ́ta, Èjìlélọ́gọ́ta, Ẹtàlélọ́gọ́ta, Ẹrinlélọ́gọ́ta, Ẹẹ́dọ́rin|ɔkànlélɔ́ɡɔ́ta, èdʒìlélɔ́ɡɔ́ta, ɛtàlélɔ́ɡɔ́ta, ɛɾinlélɔ́ɡɔ́ta, ɛɛ́dɔ́ɾin|0.786|71|tope/s1_calib_035.wav
+s1_calib_036|tope|s1_calib|Ẹrìndínláàdọ́rin, Ẹtàdínláàdọ́rin, Èjìdínláàdọ́rin, Ọkàndínláàdọ́rin, Àádọ́rin|ɛɾìndínláàdɔ́ɾin, ɛtàdínláàdɔ́ɾin, èdʒìdínláàdɔ́ɾin, ɔkàndínláàdɔ́ɾin, àádɔ́ɾin|0.844|78|tope/s1_calib_036.wav
+s1_calib_037|tope|s1_calib|Ọkànlélàádọ́rin, Èjìlélàádọ́rin, Ẹtàlélàádọ́rin, Ẹrinlélàádọ́rin, Ẹẹ́dọ́gọ́rin|ɔkànlélàádɔ́ɾin, èdʒìlélàádɔ́ɾin, ɛtàlélàádɔ́ɾin, ɛɾinlélàádɔ́ɾin, ɛɛ́dɔ́ɡɔ́ɾin|0.818|78|tope/s1_calib_037.wav
+s1_calib_038|tope|s1_calib|Ẹrìndínlọ́gọ́rin, Ẹtàdínlọ́gọ́rin, Èjìdínlọ́gọ́rin, Ọkàndínlọ́gọ́rin, Ọgọ́rin|ɛɾìndínlɔ́ɡɔ́ɾin, ɛtàdínlɔ́ɡɔ́ɾin, èdʒìdínlɔ́ɡɔ́ɾin, ɔkàndínlɔ́ɡɔ́ɾin, ɔɡɔ́ɾin|0.815|77|tope/s1_calib_038.wav
+s1_calib_039|tope|s1_calib|Ọkànlélọ́gọ́rin, Èjìlélọ́gọ́rin, Ẹtàlélọ́gọ́rin, Ẹrinlélọ́gọ́rin, Ẹẹ́dọ́rùn-ún|ɔkànlélɔ́ɡɔ́ɾin, èdʒìlélɔ́ɡɔ́ɾin, ɛtàlélɔ́ɡɔ́ɾin, ɛɾinlélɔ́ɡɔ́ɾin, ɛɛ́dɔ́ɾùn-ún|0.828|78|tope/s1_calib_039.wav
+s1_calib_040|tope|s1_calib|Ẹrìndínláàdọ́rùn-ún, Ẹtàdínláàdọ́rùn-ún, Èjìdínláàdọ́rùn-ún, Ọkàndínláàdọ́rùn-ún, Àádọ́rùn-ún|ɛɾìndínláàdɔ́ɾùn-ún, ɛtàdínláàdɔ́ɾùn-ún, èdʒìdínláàdɔ́ɾùn-ún, ɔkàndínláàdɔ́ɾùn-ún, àádɔ́ɾùn-ún|1.0|93|tope/s1_calib_040.wav
+s1_calib_041|tope|s1_calib|Ọkànlélàádọ́rùn-ún, Èjìlélàádọ́rùn-ún, Ẹtàlélàádọ́rùn-ún, Ẹrinlélàádọ́rùn-ún, Ẹẹ́dọ́ọ̀rùn-ún|ɔkànlélàádɔ́ɾùn-ún, èdʒìlélàádɔ́ɾùn-ún, ɛtàlélàádɔ́ɾùn-ún, ɛɾinlélàádɔ́ɾùn-ún, ɛɛ́dɔ́ɔ̀ɾùn-ún|0.974|92|tope/s1_calib_041.wav
+s1_calib_042|tope|s1_calib|Ẹrìndínlọ́gọ́rùn-ún, Ẹtàdínlọ́gọ́rùn-ún, Èjìdínlọ́gọ́rùn-ún, Ọkàndínlọ́gọ́rùn-ún, Ọgọ́rùn-ún|ɛɾìndínlɔ́ɡɔ́ɾùn-ún, ɛtàdínlɔ́ɡɔ́ɾùn-ún, èdʒìdínlɔ́ɡɔ́ɾùn-ún, ɔkàndínlɔ́ɡɔ́ɾùn-ún, ɔɡɔ́ɾùn-ún|1.0|92|tope/s1_calib_042.wav

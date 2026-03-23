@@ -1,0 +1,66 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+venv/
+.venv/
+*.whl
+
+# ===== LaTeX build artifacts =====
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+
+# ===== Audio & large binary files =====
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+
+# ===== Model checkpoints =====
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+
+# ===== Data files (hosted on HuggingFace) =====
+*.npy
+*.npz
+*.parquet
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== IDE =====
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+
+# ===== Project-specific =====
+research/data/raw/audio/
+research/data/processed/audio_24k/
+research/plbert/checkpoints/
+research/styletts2/checkpoints/

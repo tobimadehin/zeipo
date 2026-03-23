@@ -1,0 +1,157 @@
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{times}
+
+\usepackage{graphicx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{enumitem}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlength{\LTpre}{2pt}
+\setlength{\LTpost}{2pt}
+\raggedbottom
+
+\title{Voice of the Continent: Scalable Open-Source TTS for African Languages}
+
+\author{
+  Emmanuel Madehin\\
+  Independent Researcher\\
+  \texttt{https://github.com/tobimadehin/zeipo}\\
+}
+
+\date{}
+
+\begin{document}
+
+\maketitle
+
+% ========================================
+% TITLE PAGE
+% ========================================
+
+\begin{center}
+{\large\bfseries Yoruba Speech Recording Project}\\[3pt]
+{\normalsize Dataset: Group 01 --- 4,110 Sentences}\\[2pt]
+{\normalsize Estimated Recording Time: 3--5 hours per speaker}
+\end{center}
+
+\vspace{0.1cm}
+
+% ========================================
+% SPEAKER INFORMATION
+% ========================================
+
+\section*{Speaker Information}
+
+Please fill out the following information before beginning your recording session:
+
+\vspace{0.3cm}
+
+\begin{tabular}{@{}ll@{}}
+\textbf{Speaker ID:} & \underline{\hspace{8cm}} \\[0.5cm]
+\textbf{Full Name:} & \underline{\hspace{8cm}} \\[0.5cm]
+\textbf{Age:} & \underline{\hspace{3cm}} \textbf{Gender:} \underline{\hspace{4cm}} \\[0.5cm]
+\textbf{Native Yoruba Dialect:} & \underline{\hspace{8cm}} \\[0.5cm]
+\textbf{Recording Date:} & \underline{\hspace{8cm}} \\[0.5cm]
+\textbf{Recording Location (City):} & \underline{\hspace{8cm}} \\[0.5cm]
+\textbf{Equipment Used:} & \underline{\hspace{8cm}} \\[0.5cm]
+\textbf{Audio Engineer/Supervisor:} & \underline{\hspace{8cm}} \\
+\end{tabular}
+
+% ========================================
+% RECORDING INSTRUCTIONS
+% ========================================
+
+\section*{Recording Instructions}
+
+\subsection*{Critical Requirements}
+
+\begin{enumerate}[leftmargin=*,itemsep=6pt]
+\item \textbf{Environment:} Record in a quiet room with minimal echo
+\item \textbf{Microphone:} Audio-Technica AT2020 (or equivalent condenser mic)
+\item \textbf{Distance:} Maintain 6--8 inches from microphone
+\item \textbf{Diacritics:} Must pronounce all tone marks (Àmì Ohun) accurately
+\item \textbf{Emotion Tags:} Follow emotion guidance for each sentence
+\item \textbf{Pacing:} Natural speaking pace, not rushed
+\item \textbf{Breaks:} Take 5-minute breaks every 30 minutes
+\end{enumerate}
+
+\subsection*{Format Legend}
+
+Each sentence follows this format:
+
+\textbf{Sentence\_ID} | \textbf{Yoruba Text} | English Translation | \textbf{[EMOTION\_TAG]}
+
+\subsection*{Emotion Tags Reference}
+
+\begin{description}[leftmargin=2cm,labelwidth=2cm,itemsep=3pt,font=\normalfont]
+\item[\textbf{[NEUTRAL]}] Flat, clear, descriptive reading style
+\item[\textbf{[WARM]}] Friendly, smiling voice, higher pitch variation
+\item[\textbf{[CONCERNED]}] Lower pitch, slower, empathy/worry
+\item[\textbf{[EXCITED]}] Higher energy, faster pace, joyful
+\item[\textbf{[RESPECTFUL]}] Humble tone, softer, polite
+\item[\textbf{[ANGRY]}] Firm, sharp, raised intensity
+\item[\textbf{[SAD]}] Lower energy, slower, melancholic
+\item[\textbf{[QUESTIONING]}] Rising intonation, curiosity
+\item[\textbf{[EMPHATIC]}] Stressed, forceful, convincing
+\item[\textbf{[SURPRISED]}] Sudden pitch change, shock
+\item[\textbf{[CALM]}] Steady, even, peaceful
+\item[\textbf{[FAST]}] Rapid articulation for tongue twisters
+\item[\textbf{[WARNING]}] Cautionary, serious
+\item[\textbf{[WISE]}] Measured, thoughtful, sage-like
+\item[\textbf{[HAPPY]}] Joyful, light, cheerful
+\item[\textbf{[URGENT]}] Quick, pressing, immediate
+\item[\textbf{[RELIEVED]}] Relaxed, weight lifted
+\item[\textbf{[FEARFUL]}] Tense, anxious, afraid
+\item[\textbf{[WHISPERING]}] Soft, quiet, secretive
+\item[\textbf{[PROUD]}] Confident, elevated, dignified
+\item[\textbf{[ADMIRING]}] Appreciative, impressed
+\item[\textbf{[ADVISING]}] Guiding, counseling
+\item[\textbf{[ALARMED]}] Startled, alert
+\item[\textbf{[HOPEFUL]}] Optimistic, anticipatory
+\item[\textbf{[SERIOUS]}] Grave, solemn
+\item[\textbf{[POSITIVE]}] Upbeat, affirmative
+\item[\textbf{[CONFIDENT]}] Assured, certain
+\item[\textbf{[PENSIVE]}] Thoughtful, contemplative
+\item[\textbf{[ASSERTIVE]}] Firm, direct, confident
+\item[\textbf{[GRATEFUL]}] Thankful, appreciative
+\item[\textbf{[AMAZED]}] Astonished, impressed
+\item[\textbf{[ENCOURAGING]}] Supportive, motivating
+\item[\textbf{[REVERENT]}] Respectful, worshipful
+\item[\textbf{[FACTUAL]}] Neutral, matter-of-fact delivery
+\item[\textbf{[PLAYFUL]}] Light, teasing, fun
+\item[\textbf{[DESIROUS]}] Wanting, longing, hopeful desire
+\item[\textbf{[DISAPPOINTED]}] Deflated, let down, low energy
+\item[\textbf{[ARROGANT]}] Self-assured to the point of boastful
+\item[\textbf{[SECRETIVE]}] Quiet, conspiratorial, hidden intent
+\item[\textbf{[FRANTIC]}] Panicked, rushed, breathy urgency
+\item[\textbf{[STERN]}] Strict, firm, authoritative
+\item[\textbf{[CRITICAL]}] Corrective, disapproving, pointed
+\item[\textbf{[COMPLAINING]}] Grumbling, dissatisfied
+\end{description}
+
+% ========================================
+% PART I: STATIC SECTIONS
+% ========================================
+
+\newpage
+
+\input{group-01.content.tex}
+
+\vfill
+
+\begin{center}
+\textit{End of Recording Script}
+
+\vspace{0.5cm}
+
+Thank you for your contribution to the Voice of the Continent project!
+\end{center}
+
+\end{document}

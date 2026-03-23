@@ -1,0 +1,12 @@
+{
+  "speakers": [
+    {"id": "tope",   "gender": "female", "dialect": "standard", "age": null, "notes": ""}
+  ],
+  "recording_config": {
+    "sample_rate": 44100,
+    "channels": 1,
+    "bit_depth": 16,
+    "format": "wav",
+    "mic": "Audio-Technica AT2020"
+  }
+}

@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yoruba TTS Audio Splitter</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --bg:#0c0c18;--bg2:#14142a;--bg3:#1e1e3a;--bg4:#2a2a4a;
+  --accent:#3ddba9;--accent2:#2bb88a;--danger:#e94560;--warn:#f0a030;
+  --text:#d8d8e8;--text2:#8888aa;--speech:rgba(61,219,169,0.18);
+  --gap:rgba(233,69,96,0.10);--anchor:#e94560;--selected:rgba(61,219,169,0.35);
+}
+body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,sans-serif;font-size:13px;height:100vh;overflow:hidden;display:flex;flex-direction:column}
+.top-bar{padding:12px 20px;background:var(--bg2);border-bottom:1px solid var(--bg3);display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.top-bar h1{font-size:15px;font-weight:700;color:var(--accent);letter-spacing:1px;text-transform:uppercase;white-space:nowrap}
+.top-bar label{color:var(--text2);font-size:12px;display:flex;align-items:center;gap:6px;cursor:pointer}
+.top-bar input[type=file]{display:none}
+.file-btn{background:var(--bg3);border:1px solid var(--bg4);color:var(--text);padding:5px 12px;border-radius:4px;font-size:12px;cursor:pointer;white-space:nowrap}
+.file-btn:hover{background:var(--bg4)}
+.file-btn.loaded{border-color:var(--accent2);color:var(--accent)}
+input[type=text]{background:var(--bg3);border:1px solid var(--bg4);color:var(--text);padding:5px 10px;border-radius:4px;font-size:12px;width:120px;font-family:monospace}
+input[type=text]:focus{outline:none;border-color:var(--accent)}
+button{background:var(--accent2);color:#fff;border:none;padding:6px 16px;border-radius:4px;font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap}
+button:hover{background:var(--accent)}
+button:disabled{opacity:0.4;cursor:default}
+button.secondary{background:var(--bg3);border:1px solid var(--bg4);color:var(--text);font-weight:400}
+button.secondary:hover{background:var(--bg4)}
+button.secondary.active{border-color:var(--accent);color:var(--accent)}
+button.danger{background:var(--danger)}
+
+.info-bar{padding:8px 20px;background:var(--bg2);border-bottom:1px solid var(--bg3);display:flex;align-items:center;gap:16px;flex-wrap:wrap;min-height:38px}
+.info-bar .tag{background:var(--bg3);padding:3px 10px;border-radius:10px;font-size:11px;color:var(--text2)}
+.info-bar .tag b{color:var(--text)}
+.info-bar .match{color:var(--accent);font-weight:600;font-size:12px}
+.info-bar .mismatch{color:var(--danger);font-weight:600;font-size:12px}
+
+.toolbar{padding:6px 20px;background:var(--bg);display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--bg3)}
+.toolbar .sep{width:1px;height:20px;background:var(--bg3)}
+.toolbar label{color:var(--text2);font-size:11px;display:flex;align-items:center;gap:5px}
+.toolbar input[type=range]{width:100px;accent-color:var(--accent)}
+
+.waveform-wrap{flex:1;min-height:0;position:relative;background:var(--bg);overflow:hidden;cursor:crosshair}
+.waveform-wrap canvas{display:block;width:100%;height:100%}
+.wave-time{position:absolute;bottom:4px;left:20px;font-size:10px;color:var(--text2);font-family:monospace;pointer-events:none}
+.wave-hover{position:absolute;top:0;width:1px;background:rgba(255,255,255,0.15);pointer-events:none;height:100%;display:none}
+.wave-hover-time{position:absolute;top:4px;font-size:10px;color:var(--text2);font-family:monospace;pointer-events:none;background:var(--bg2);padding:1px 5px;border-radius:3px}
+
+.bottom{display:flex;height:240px;min-height:200px;border-top:1px solid var(--bg3)}
+.sentence-list{flex:1;overflow-y:auto;padding:8px 0;background:var(--bg2)}
+.sentence-list .row{display:flex;align-items:center;padding:4px 16px;gap:10px;cursor:pointer;font-size:12px;border-left:3px solid transparent}
+.sentence-list .row:hover{background:var(--bg3)}
+.sentence-list .row.active{background:var(--bg3);border-left-color:var(--accent)}
+.sentence-list .row.playing{border-left-color:var(--warn)}
+.sentence-list .idx{color:var(--text2);font-family:monospace;width:30px;text-align:right;flex-shrink:0}
+.sentence-list .sid{color:var(--accent2);font-family:monospace;font-size:11px;width:110px;flex-shrink:0;overflow:hidden;text-overflow:ellipsis}
+.sentence-list .stxt{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sentence-list .stime{color:var(--text2);font-family:monospace;font-size:11px;flex-shrink:0}
+.sentence-list .play-btn{width:22px;height:22px;border-radius:50%;background:var(--bg4);display:flex;align-items:center;justify-content:center;flex-shrink:0;cursor:pointer;font-size:10px}
+.sentence-list .play-btn:hover{background:var(--accent2);color:#fff}
+
+.side-panel{width:260px;background:var(--bg);border-left:1px solid var(--bg3);padding:12px;display:flex;flex-direction:column;gap:10px;overflow-y:auto}
+.side-panel h3{font-size:12px;color:var(--text2);text-transform:uppercase;letter-spacing:1px}
+.side-panel .field{display:flex;justify-content:space-between;font-size:12px}
+.side-panel .field span:last-child{font-family:monospace;color:var(--accent)}
+
+.export-bar{padding:10px 20px;background:var(--bg2);border-top:1px solid var(--bg3);display:flex;align-items:center;gap:12px}
+.export-bar button{padding:8px 24px;font-size:13px}
+.export-bar .status{font-size:12px;color:var(--text2)}
+
+#drop-overlay{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(12,12,24,0.92);display:none;align-items:center;justify-content:center;z-index:100;font-size:20px;color:var(--accent);border:3px dashed var(--accent);pointer-events:none}
+.hidden{display:none!important}
+
+.scrollbar-h{height:12px;background:var(--bg2);position:relative;border-top:1px solid var(--bg3);flex-shrink:0}
+.scrollbar-h .thumb{position:absolute;top:2px;height:8px;background:var(--bg4);border-radius:4px;cursor:grab;min-width:30px}
+.scrollbar-h .thumb:hover{background:var(--accent2)}
+
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:var(--bg2)}
+::-webkit-scrollbar-thumb{background:var(--bg4);border-radius:3px}
+</style>
+</head>
+<body>
+
+<div class="top-bar">
+  <h1>♫ YTT Splitter</h1>
+  <label>
+    <span class="file-btn" id="audioBtn">Audio WAV</span>
+    <input type="file" id="audioInput" accept=".wav,.mp3,.ogg,.flac,.m4a">
+  </label>
+  <label>
+    <span class="file-btn" id="transcriptBtn">Transcript TXT</span>
+    <input type="file" id="transcriptInput" accept=".txt">
+  </label>
+  <input type="text" id="sectionInput" placeholder="e.g. s1_num" spellcheck="false">
+  <button id="loadBtn" disabled>Load &amp; Analyze</button>
+</div>
+
+<div class="info-bar" id="infoBar">
+  <span style="color:var(--text2)">Load an audio file and transcript to begin</span>
+</div>
+
+<div class="toolbar hidden" id="toolbar">
+  <button class="secondary" id="zoomOutBtn" title="Zoom Out">−</button>
+  <button class="secondary" id="zoomInBtn" title="Zoom In">+</button>
+  <button class="secondary" id="zoomFitBtn" title="Fit All">Fit</button>
+  <div class="sep"></div>
+  <button class="secondary" id="splitModeBtn" title="Click on waveform to split a region">✂ Split</button>
+  <button class="secondary" id="mergeBtn" title="Merge selected region with next">⟷ Merge</button>
+  <div class="sep"></div>
+  <label>Threshold <input type="range" id="thresholdSlider" min="1" max="20" value="6" step="0.5"><span id="thresholdVal">6</span></label>
+  <button class="secondary" id="redetectBtn">Re-detect</button>
+  <div class="sep"></div>
+  <button class="secondary" id="playAllBtn">▶ Play All</button>
+  <button class="secondary" id="stopBtn">■ Stop</button>
+</div>
+
+<div class="waveform-wrap" id="waveWrap">
+  <canvas id="waveCanvas"></canvas>
+  <div class="wave-hover" id="waveHover"><div class="wave-hover-time" id="waveHoverTime"></div></div>
+</div>
+<div class="scrollbar-h hidden" id="scrollbar"><div class="thumb" id="scrollThumb"></div></div>
+
+<div class="bottom hidden" id="bottomPanel">
+  <div class="sentence-list" id="sentenceList"></div>
+  <div class="side-panel">
+    <h3>Selected Region</h3>
+    <div class="field"><span>Sentence</span><span id="selId">—</span></div>
+    <div class="field"><span>Start</span><span id="selStart">—</span></div>
+    <div class="field"><span>End</span><span id="selEnd">—</span></div>
+    <div class="field"><span>Duration</span><span id="selDur">—</span></div>
+    <h3 style="margin-top:8px">Summary</h3>
+    <div class="field"><span>Total regions</span><span id="sumRegions">—</span></div>
+    <div class="field"><span>Total sentences</span><span id="sumSentences">—</span></div>
+    <div class="field"><span>Audio duration</span><span id="sumDuration">—</span></div>
+  </div>
+</div>
+
+<div class="export-bar hidden" id="exportBar">
+  <button id="exportBtn">⬇ Export ZIP</button>
+  <span class="status" id="exportStatus"></span>
+</div>
+
+<div id="drop-overlay">Drop audio file here</div>
+
+<script>
+// ===== STATE =====
+let audioCtx = null;
+let audioBuffer = null;
+let monoData = null;
+let peaks = null;
+const PEAK_WINDOW = 256;
+
+let transcriptRaw = '';
+let sentences = []; // [{id, text, translation, emotion}]
+let regions = [];   // [{start, end}] in seconds
+let selectedIdx = -1;
+
+let viewStart = 0;
+let viewEnd = 10;
+let splitMode = false;
+
+let playingSource = null;
+let playingIdx = -1;
+
+// ===== ELEMENTS =====
+const audioInput = document.getElementById('audioInput');
+const transcriptInput = document.getElementById('transcriptInput');
+const sectionInput = document.getElementById('sectionInput');
+const loadBtn = document.getElementById('loadBtn');
+const audioBtn = document.getElementById('audioBtn');
+const transcriptBtn = document.getElementById('transcriptBtn');
+const infoBar = document.getElementById('infoBar');
+const toolbar = document.getElementById('toolbar');
+const waveWrap = document.getElementById('waveWrap');
+const canvas = document.getElementById('waveCanvas');
+const ctx = canvas.getContext('2d');
+const waveHover = document.getElementById('waveHover');
+const waveHoverTime = document.getElementById('waveHoverTime');
+const scrollbar = document.getElementById('scrollbar');
+const scrollThumb = document.getElementById('scrollThumb');
+const sentenceList = document.getElementById('sentenceList');
+const bottomPanel = document.getElementById('bottomPanel');
+const exportBar = document.getElementById('exportBar');
+
+let hasAudio = false, hasTranscript = false;
+
+audioInput.addEventListener('change', () => {
+  if (audioInput.files[0]) { hasAudio = true; audioBtn.classList.add('loaded'); audioBtn.textContent = audioInput.files[0].name.slice(0,20); }
+  checkReady();
+});
+transcriptInput.addEventListener('change', () => {
+  if (transcriptInput.files[0]) { hasTranscript = true; transcriptBtn.classList.add('loaded'); transcriptBtn.textContent = transcriptInput.files[0].name.slice(0,20); }
+  checkReady();
+});
+sectionInput.addEventListener('input', checkReady);
+
+function checkReady() {
+  loadBtn.disabled = !(hasAudio && hasTranscript && sectionInput.value.trim());
+}
+
+// ===== LOAD =====
+loadBtn.addEventListener('click', async () => {
+  loadBtn.disabled = true;
+  loadBtn.textContent = 'Loading…';
+  try {
+    // Read transcript
+    transcriptRaw = await readFileText(transcriptInput.files[0]);
+    const prefix = sectionInput.value.trim();
+    sentences = parseTranscript(transcriptRaw, prefix);
+    if (!sentences.length) { alert('No sentences found for prefix: ' + prefix); loadBtn.disabled = false; loadBtn.textContent = 'Load & Analyze'; return; }
+
+    // Decode audio
+    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    const arrayBuf = await readFileArrayBuffer(audioInput.files[0]);
+    audioBuffer = await audioCtx.decodeAudioData(arrayBuf);
+    
+    // Mix to mono
+    monoData = new Float32Array(audioBuffer.length);
+    const nc = audioBuffer.numberOfChannels;
+    for (let c = 0; c < nc; c++) {
+      const ch = audioBuffer.getChannelData(c);
+      for (let i = 0; i < audioBuffer.length; i++) monoData[i] += ch[i] / nc;
+    }
+    
+    // Compute peaks
+    peaks = computePeaks(monoData, PEAK_WINDOW);
+    
+    // Detect regions
+    const thresh = parseFloat(document.getElementById('thresholdSlider').value);
+    regions = detectSpeechRegions(monoData, audioBuffer.sampleRate, thresh, sentences.length);
+    
+    // Setup view
+    viewStart = 0;
+    viewEnd = audioBuffer.duration;
+    selectedIdx = 0;
+
+    // Show UI
+    toolbar.classList.remove('hidden');
+    bottomPanel.classList.remove('hidden');
+    exportBar.classList.remove('hidden');
+    scrollbar.classList.remove('hidden');
+    
+    updateInfoBar();
+    renderSentenceList();
+    resizeCanvas();
+    draw();
+    updateScrollbar();
+    updateSidePanel();
+  } catch (e) {
+    alert('Error: ' + e.message);
+    console.error(e);
+  }
+  loadBtn.disabled = false;
+  loadBtn.textContent = 'Load & Analyze';
+});
+
+function readFileText(f) { return new Promise((r,j) => { const fr = new FileReader(); fr.onload = () => r(fr.result); fr.onerror = () => j(fr.error); fr.readAsText(f); }); }
+function readFileArrayBuffer(f) { return new Promise((r,j) => { const fr = new FileReader(); fr.onload = () => r(fr.result); fr.onerror = () => j(fr.error); fr.readAsArrayBuffer(f); }); }
+
+// ===== TRANSCRIPT PARSER =====
+function parseTranscript(raw, prefix) {
+  const lines = raw.split('\n');
+  const results = [];
+  const pfx = prefix.toLowerCase();
+  for (const line of lines) {
+    const trimmed = line.trim();
+    if (!trimmed || trimmed.startsWith('%') || trimmed.startsWith('CRITICAL') || trimmed.startsWith('FORMAT') || trimmed.startsWith('EMOTION') || trimmed.startsWith('Speaker') || trimmed.startsWith('Full') || trimmed.startsWith('Age') || trimmed.startsWith('Native') || trimmed.startsWith('Recording') || trimmed.startsWith('Equipment') || trimmed.startsWith('Audio')) continue;
+    const parts = trimmed.split('|').map(s => s.trim());
+    if (parts.length < 2) continue;
+    const id = parts[0];
+    if (!id.toLowerCase().startsWith(pfx + '_')) continue;
+    results.push({
+      id: id,
+      text: parts[1] || '',
+      translation: parts[2] || '',
+      emotion: parts[3] || ''
+    });
+  }
+  return results;
+}
+
+// ===== PEAKS =====
+function computePeaks(data, windowSize) {
+  const n = Math.ceil(data.length / windowSize);
+  const p = new Float32Array(n);
+  for (let i = 0; i < n; i++) {
+    let mx = 0;
+    const start = i * windowSize;
+    const end = Math.min(start + windowSize, data.length);
+    for (let j = start; j < end; j++) {
+      const a = Math.abs(data[j]);
+      if (a > mx) mx = a;
+    }
+    p[i] = mx;
+  }
+  return p;
+}
+
+// ===== SILENCE DETECTION =====
+// Cached RMS for splitting — computed once per load
+let cachedRms = null;
+let cachedRmsWinDur = 0.02;
+
+function detectSpeechRegions(data, sr, threshMult, targetCount) {
+  const winSamples = Math.round(sr * 0.02); // 20ms windows
+  const nWins = Math.ceil(data.length / winSamples);
+  const rms = new Float32Array(nWins);
+  
+  for (let i = 0; i < nWins; i++) {
+    let sum = 0;
+    const start = i * winSamples;
+    const end = Math.min(start + winSamples, data.length);
+    for (let j = start; j < end; j++) sum += data[j] * data[j];
+    rms[i] = Math.sqrt(sum / (end - start));
+  }
+  
+  // Cache for later split operations
+  cachedRms = rms;
+  cachedRmsWinDur = 0.02;
+  
+  // Noise floor: 5th percentile
+  const sorted = Float32Array.from(rms).sort();
+  const noiseFloor = sorted[Math.floor(sorted.length * 0.05)] || 0.0001;
+  const threshold = noiseFloor * threshMult;
+  
+  // Mark speech
+  const isSpeech = new Uint8Array(nWins);
+  for (let i = 0; i < nWins; i++) isSpeech[i] = rms[i] > threshold ? 1 : 0;
+  
+  // Morphological close: fill gaps shorter than 150ms
+  const minSilenceWins = Math.round(0.15 / 0.02);
+  for (let i = 0; i < nWins;) {
+    if (isSpeech[i] === 0) {
+      let gapStart = i;
+      while (i < nWins && isSpeech[i] === 0) i++;
+      if (i - gapStart < minSilenceWins && gapStart > 0 && i < nWins) {
+        for (let j = gapStart; j < i; j++) isSpeech[j] = 1;
+      }
+    } else i++;
+  }
+  
+  // Remove speech bursts shorter than 60ms
+  const minSpeechWins = Math.round(0.06 / 0.02);
+  for (let i = 0; i < nWins;) {
+    if (isSpeech[i] === 1) {
+      let start = i;
+      while (i < nWins && isSpeech[i] === 1) i++;
+      if (i - start < minSpeechWins) {
+        for (let j = start; j < i; j++) isSpeech[j] = 0;
+      }
+    } else i++;
+  }
+  
+  // Extract raw regions
+  let regs = [];
+  const winDur = 0.02;
+  for (let i = 0; i < nWins;) {
+    if (isSpeech[i] === 1) {
+      const start = i * winDur;
+      while (i < nWins && isSpeech[i] === 1) i++;
+      const end = Math.min(i * winDur, data.length / sr);
+      regs.push({ start, end });
+    } else i++;
+  }
+  
+  // ===== CONSTRAIN TO TARGET COUNT =====
+  if (targetCount > 0) {
+    // Too many regions → merge the pair with the smallest gap between them
+    while (regs.length > targetCount && regs.length > 1) {
+      let minGap = Infinity, minIdx = 0;
+      for (let i = 0; i < regs.length - 1; i++) {
+        const gap = regs[i + 1].start - regs[i].end;
+        if (gap < minGap) { minGap = gap; minIdx = i; }
+      }
+      // Merge regs[minIdx] and regs[minIdx+1]
+      regs[minIdx].end = regs[minIdx + 1].end;
+      regs.splice(minIdx + 1, 1);
+    }
+    
+    // Too few regions → split the longest region at its quietest point
+    while (regs.length < targetCount) {
+      let maxDur = 0, maxIdx = 0;
+      for (let i = 0; i < regs.length; i++) {
+        const d = regs[i].end - regs[i].start;
+        if (d > maxDur) { maxDur = d; maxIdx = i; }
+      }
+      const splitPt = findQuietestPoint(regs[maxIdx].start, regs[maxIdx].end);
+      const old = regs[maxIdx];
+      regs.splice(maxIdx, 1, { start: old.start, end: splitPt }, { start: splitPt, end: old.end });
+    }
+  }
+  
+  return regs;
+}
+
+// Find the quietest moment within a time range (for smart splitting)
+function findQuietestPoint(startSec, endSec) {
+  if (!cachedRms) return (startSec + endSec) / 2;
+  const wd = cachedRmsWinDur;
+  const iStart = Math.floor(startSec / wd);
+  const iEnd = Math.ceil(endSec / wd);
+  
+  // Look for the quietest window, but avoid the very edges (10% margin)
+  const margin = Math.max(1, Math.floor((iEnd - iStart) * 0.1));
+  const searchStart = iStart + margin;
+  const searchEnd = iEnd - margin;
+  
+  if (searchStart >= searchEnd) return (startSec + endSec) / 2;
+  
+  // Use a smoothed RMS (sliding avg over ~80ms) to find a stable quiet zone
+  const smoothWin = Math.max(1, Math.round(0.08 / wd));
+  let minAvg = Infinity, minIdx = searchStart;
+  
+  for (let i = searchStart; i < searchEnd; i++) {
+    let sum = 0, count = 0;
+    for (let j = Math.max(iStart, i - smoothWin); j <= Math.min(iEnd - 1, i + smoothWin); j++) {
+      if (j >= 0 && j < cachedRms.length) { sum += cachedRms[j]; count++; }
+    }
+    const avg = sum / (count || 1);
+    if (avg < minAvg) { minAvg = avg; minIdx = i; }
+  }
+  
+  return minIdx * wd;
+}
+
+// ===== INFO BAR =====
+function updateInfoBar() {
+  const prefix = sectionInput.value.trim();
+  const nSent = sentences.length;
+  const nReg = regions.length;
+  const match = nSent === nReg;
+  infoBar.innerHTML = `
+    <span class="tag"><b>${prefix}</b></span>
+    <span class="tag"><b>${nSent}</b> sentences</span>
+    <span class="tag"><b>${nReg}</b> regions detected</span>
+    <span class="${match ? 'match' : 'mismatch'}">${match ? '✓ Match' : '⚠ Mismatch — use Split/Merge to adjust'}</span>
+    <span class="tag">Duration: <b>${fmtTime(audioBuffer.duration)}</b></span>
+  `;
+}
+
+function fmtTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = (s % 60).toFixed(2);
+  return m > 0 ? `${m}:${sec.padStart(5,'0')}` : `${sec}s`;
+}
+
+// ===== CANVAS =====
+function resizeCanvas() {
+  const dpr = window.devicePixelRatio || 1;
+  const rect = waveWrap.getBoundingClientRect();
+  canvas.width = rect.width * dpr;
+  canvas.height = rect.height * dpr;
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  canvas.style.width = rect.width + 'px';
+  canvas.style.height = rect.height + 'px';
+}
+window.addEventListener('resize', () => { if (audioBuffer) { resizeCanvas(); draw(); updateScrollbar(); } });
+
+function draw() {
+  if (!audioBuffer) return;
+  const W = canvas.width / (window.devicePixelRatio || 1);
+  const H = canvas.height / (window.devicePixelRatio || 1);
+  const sr = audioBuffer.sampleRate;
+  const dur = audioBuffer.duration;
+  
+  ctx.clearRect(0, 0, W, H);
+  
+  // Background
+  ctx.fillStyle = '#0a0a16';
+  ctx.fillRect(0, 0, W, H);
+  
+  // Draw regions background
+  for (let i = 0; i < regions.length; i++) {
+    const r = regions[i];
+    const x1 = timeToX(r.start, W);
+    const x2 = timeToX(r.end, W);
+    if (x2 < 0 || x1 > W) continue;
+    ctx.fillStyle = i === selectedIdx ? 'rgba(61,219,169,0.22)' : 'rgba(61,219,169,0.10)';
+    ctx.fillRect(Math.max(0, x1), 0, Math.min(x2, W) - Math.max(0, x1), H);
+  }
+  
+  // Draw gaps
+  let prevEnd = 0;
+  for (let i = 0; i < regions.length; i++) {
+    const gapStart = prevEnd;
+    const gapEnd = regions[i].start;
+    if (gapEnd > gapStart) {
+      const x1 = timeToX(gapStart, W);
+      const x2 = timeToX(gapEnd, W);
+      if (x2 >= 0 && x1 <= W) {
+        ctx.fillStyle = 'rgba(233,69,96,0.08)';
+        ctx.fillRect(Math.max(0, x1), 0, Math.min(x2, W) - Math.max(0, x1), H);
+      }
+    }
+    prevEnd = regions[i].end;
+  }
+  
+  // Draw waveform
+  const samplesPerPixel = (viewEnd - viewStart) * sr / W;
+  const centerY = H / 2;
+  
+  ctx.fillStyle = '#3ddba9';
+  for (let px = 0; px < W; px++) {
+    const tStart = viewStart + (px / W) * (viewEnd - viewStart);
+    const tEnd = viewStart + ((px + 1) / W) * (viewEnd - viewStart);
+    const sStart = Math.floor(tStart * sr / PEAK_WINDOW);
+    const sEnd = Math.ceil(tEnd * sr / PEAK_WINDOW);
+    
+    let mx = 0;
+    for (let p = Math.max(0, sStart); p <= Math.min(sEnd, peaks.length - 1); p++) {
+      if (peaks[p] > mx) mx = peaks[p];
+    }
+    
+    const h = mx * (H * 0.42);
+    if (h > 0.5) {
+      ctx.globalAlpha = 0.85;
+      ctx.fillRect(px, centerY - h, 1, h * 2);
+      ctx.globalAlpha = 1;
+    }
+  }
+  
+  // Center line
+  ctx.strokeStyle = 'rgba(255,255,255,0.06)';
+  ctx.lineWidth = 1;
+  ctx.beginPath(); ctx.moveTo(0, centerY); ctx.lineTo(W, centerY); ctx.stroke();
+  
+  // Draw anchor lines
+  for (let i = 0; i < regions.length; i++) {
+    const r = regions[i];
+    drawAnchor(timeToX(r.start, W), H, '#3ddba9', i === selectedIdx);
+    drawAnchor(timeToX(r.end, W), H, '#e94560', i === selectedIdx);
+  }
+  
+  // Region labels
+  ctx.font = '10px monospace';
+  ctx.textAlign = 'center';
+  for (let i = 0; i < regions.length; i++) {
+    const r = regions[i];
+    const x1 = timeToX(r.start, W);
+    const x2 = timeToX(r.end, W);
+    const cx = (x1 + x2) / 2;
+    if (cx >= 0 && cx <= W && (x2 - x1) > 25) {
+      const label = i < sentences.length ? (i + 1) : '?';
+      ctx.fillStyle = i === selectedIdx ? 'rgba(255,255,255,0.7)' : 'rgba(255,255,255,0.35)';
+      ctx.fillText(label, cx, 14);
+    }
+  }
+  
+  // Time axis
+  drawTimeAxis(W, H);
+  
+  // Playing indicator
+  if (playingIdx >= 0 && playingIdx < regions.length) {
+    const r = regions[playingIdx];
+    const x1 = timeToX(r.start, W);
+    const x2 = timeToX(r.end, W);
+    ctx.strokeStyle = '#f0a030';
+    ctx.lineWidth = 2;
+    ctx.strokeRect(Math.max(0, x1), 1, Math.min(x2, W) - Math.max(0, x1), H - 2);
+  }
+}
+
+function drawAnchor(x, H, color, selected) {
+  if (x < -10 || x > canvas.width / (window.devicePixelRatio || 1) + 10) return;
+  ctx.strokeStyle = color;
+  ctx.lineWidth = selected ? 2 : 1;
+  ctx.globalAlpha = selected ? 1 : 0.6;
+  ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke();
+  // Handle triangle
+  ctx.fillStyle = color;
+  ctx.beginPath(); ctx.moveTo(x - 5, 0); ctx.lineTo(x + 5, 0); ctx.lineTo(x, 8); ctx.closePath(); ctx.fill();
+  ctx.beginPath(); ctx.moveTo(x - 5, H); ctx.lineTo(x + 5, H); ctx.lineTo(x, H - 8); ctx.closePath(); ctx.fill();
+  ctx.globalAlpha = 1;
+  ctx.lineWidth = 1;
+}
+
+function drawTimeAxis(W, H) {
+  const range = viewEnd - viewStart;
+  let step = 0.01;
+  const steps = [0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1, 2, 5, 10, 30, 60];
+  for (const s of steps) { if (range / s < W / 60) { step = s; break; } }
+  
+  ctx.fillStyle = 'rgba(255,255,255,0.2)';
+  ctx.font = '9px monospace';
+  ctx.textAlign = 'center';
+  
+  const first = Math.ceil(viewStart / step) * step;
+  for (let t = first; t <= viewEnd; t += step) {
+    const x = timeToX(t, W);
+    if (x >= 0 && x <= W) {
+      ctx.fillRect(x, H - 12, 1, 4);
+      ctx.fillText(fmtTime(t), x, H - 2);
+    }
+  }
+}
+
+function timeToX(t, W) { return (t - viewStart) / (viewEnd - viewStart) * W; }
+function xToTime(x, W) { return viewStart + (x / W) * (viewEnd - viewStart); }
+
+// ===== SCROLLBAR =====
+function updateScrollbar() {
+  if (!audioBuffer) return;
+  const dur = audioBuffer.duration;
+  const ratio = (viewEnd - viewStart) / dur;
+  const thumbW = Math.max(30, scrollbar.offsetWidth * ratio);
+  const thumbX = (viewStart / dur) * (scrollbar.offsetWidth - thumbW);
+  scrollThumb.style.width = thumbW + 'px';
+  scrollThumb.style.left = thumbX + 'px';
+}
+
+let scrollDragging = false, scrollDragStart = 0, scrollDragViewStart = 0;
+scrollThumb.addEventListener('mousedown', e => {
+  scrollDragging = true;
+  scrollDragStart = e.clientX;
+  scrollDragViewStart = viewStart;
+  e.preventDefault();
+});
+window.addEventListener('mousemove', e => {
+  if (!scrollDragging || !audioBuffer) return;
+  const dx = e.clientX - scrollDragStart;
+  const dur = audioBuffer.duration;
+  const range = viewEnd - viewStart;
+  const pxPerSec = (scrollbar.offsetWidth - parseFloat(scrollThumb.style.width)) / (dur - range);
+  const dt = dx / (pxPerSec || 1);
+  const ns = Math.max(0, Math.min(dur - range, scrollDragViewStart + dt));
+  viewStart = ns;
+  viewEnd = ns + range;
+  draw();
+  updateScrollbar();
+});
+window.addEventListener('mouseup', () => { scrollDragging = false; });
+
+// ===== WAVEFORM INTERACTION =====
+let dragType = null; // 'anchor-start', 'anchor-end', 'pan'
+let dragRegIdx = -1;
+let dragStartX = 0, dragStartTime = 0, panStartViewStart = 0, panStartViewEnd = 0;
+
+const ANCHOR_GRAB_PX = 8;
+
+waveWrap.addEventListener('mousedown', e => {
+  if (!audioBuffer) return;
+  const rect = waveWrap.getBoundingClientRect();
+  const x = e.clientX - rect.left;
+  const W = rect.width;
+  const t = xToTime(x, W);
+  
+  // Check anchors first
+  for (let i = 0; i < regions.length; i++) {
+    const xs = timeToX(regions[i].start, W);
+    const xe = timeToX(regions[i].end, W);
+    if (Math.abs(x - xs) < ANCHOR_GRAB_PX) {
+      dragType = 'anchor-start'; dragRegIdx = i; e.preventDefault(); return;
+    }
+    if (Math.abs(x - xe) < ANCHOR_GRAB_PX) {
+      dragType = 'anchor-end'; dragRegIdx = i; e.preventDefault(); return;
+    }
+  }
+  
+  // Split mode
+  if (splitMode) {
+    for (let i = 0; i < regions.length; i++) {
+      if (t >= regions[i].start && t <= regions[i].end) {
+        const old = regions[i];
+        regions.splice(i, 1, { start: old.start, end: t }, { start: t, end: old.end });
+        updateInfoBar();
+        renderSentenceList();
+        draw();
+        return;
+      }
+    }
+    return;
+  }
+  
+  // Pan
+  dragType = 'pan';
+  dragStartX = e.clientX;
+  panStartViewStart = viewStart;
+  panStartViewEnd = viewEnd;
+  waveWrap.style.cursor = 'grabbing';
+  e.preventDefault();
+});
+
+waveWrap.addEventListener('mousemove', e => {
+  if (!audioBuffer) return;
+  const rect = waveWrap.getBoundingClientRect();
+  const x = e.clientX - rect.left;
+  const W = rect.width;
+  
+  // Hover time
+  const t = xToTime(x, W);
+  if (t >= 0 && t <= audioBuffer.duration) {
+    waveHover.style.display = 'block';
+    waveHover.style.left = x + 'px';
+    waveHoverTime.textContent = fmtTime(t);
+    waveHoverTime.style.left = (x + 8) + 'px';
+  } else {
+    waveHover.style.display = 'none';
+  }
+  
+  // Cursor
+  if (!dragType) {
+    let nearAnchor = false;
+    for (let i = 0; i < regions.length; i++) {
+      const xs = timeToX(regions[i].start, W);
+      const xe = timeToX(regions[i].end, W);
+      if (Math.abs(x - xs) < ANCHOR_GRAB_PX || Math.abs(x - xe) < ANCHOR_GRAB_PX) {
+        nearAnchor = true; break;
+      }
+    }
+    waveWrap.style.cursor = nearAnchor ? 'col-resize' : (splitMode ? 'crosshair' : 'grab');
+  }
+  
+  if (!dragType) return;
+  
+  if (dragType === 'pan') {
+    const dx = e.clientX - dragStartX;
+    const secPerPx = (panStartViewEnd - panStartViewStart) / W;
+    const dt = -dx * secPerPx;
+    const range = panStartViewEnd - panStartViewStart;
+    let ns = panStartViewStart + dt;
+    ns = Math.max(0, Math.min(audioBuffer.duration - range, ns));
+    viewStart = ns;
+    viewEnd = ns + range;
+    draw();
+    updateScrollbar();
+    return;
+  }
+  
+  // Anchor drag
+  const newT = Math.max(0, Math.min(audioBuffer.duration, xToTime(x, W)));
+  const r = regions[dragRegIdx];
+  
+  if (dragType === 'anchor-start') {
+    const minT = dragRegIdx > 0 ? regions[dragRegIdx - 1].end + 0.005 : 0;
+    r.start = Math.max(minT, Math.min(r.end - 0.01, newT));
+  } else if (dragType === 'anchor-end') {
+    const maxT = dragRegIdx < regions.length - 1 ? regions[dragRegIdx + 1].start - 0.005 : audioBuffer.duration;
+    r.end = Math.min(maxT, Math.max(r.start + 0.01, newT));
+  }
+  
+  draw();
+  updateSentenceTimesInList();
+  updateSidePanel();
+});
+
+waveWrap.addEventListener('mouseup', e => {
+  if (dragType === 'pan' && Math.abs(e.clientX - dragStartX) < 3) {
+    // Click — select region
+    const rect = waveWrap.getBoundingClientRect();
+    const x = e.clientX - rect.left;
+    const t = xToTime(x, rect.width);
+    for (let i = 0; i < regions.length; i++) {
+      if (t >= regions[i].start && t <= regions[i].end) {
+        selectedIdx = i;
+        draw();
+        highlightSentence(i);
+        updateSidePanel();
+        break;
+      }
+    }
+  }
+  dragType = null;
+  waveWrap.style.cursor = splitMode ? 'crosshair' : 'grab';
+});
+
+waveWrap.addEventListener('mouseleave', () => { waveHover.style.display = 'none'; });
+
+waveWrap.addEventListener('dblclick', e => {
+  if (!audioBuffer) return;
+  const rect = waveWrap.getBoundingClientRect();
+  const x = e.clientX - rect.left;
+  const t = xToTime(x, rect.width);
+  for (let i = 0; i < regions.length; i++) {
+    if (t >= regions[i].start && t <= regions[i].end) {
+      selectedIdx = i;
+      playRegion(i);
+      highlightSentence(i);
+      updateSidePanel();
+      draw();
+      break;
+    }
+  }
+});
+
+// ===== ZOOM =====
+waveWrap.addEventListener('wheel', e => {
+  if (!audioBuffer) return;
+  e.preventDefault();
+  const rect = waveWrap.getBoundingClientRect();
+  const x = e.clientX - rect.left;
+  const W = rect.width;
+  const t = xToTime(x, W);
+  
+  const factor = e.deltaY > 0 ? 1.2 : 1 / 1.2;
+  const range = (viewEnd - viewStart) * factor;
+  const minRange = 0.05;
+  const maxRange = audioBuffer.duration;
+  const clamped = Math.max(minRange, Math.min(maxRange, range));
+  
+  const ratio = (t - viewStart) / (viewEnd - viewStart);
+  viewStart = t - ratio * clamped;
+  viewEnd = viewStart + clamped;
+  
+  if (viewStart < 0) { viewEnd -= viewStart; viewStart = 0; }
+  if (viewEnd > audioBuffer.duration) { viewStart -= (viewEnd - audioBuffer.duration); viewEnd = audioBuffer.duration; viewStart = Math.max(0, viewStart); }
+  
+  draw();
+  updateScrollbar();
+}, { passive: false });
+
+document.getElementById('zoomInBtn').addEventListener('click', () => zoom(0.6));
+document.getElementById('zoomOutBtn').addEventListener('click', () => zoom(1.6));
+document.getElementById('zoomFitBtn').addEventListener('click', () => {
+  if (!audioBuffer) return;
+  viewStart = 0; viewEnd = audioBuffer.duration;
+  draw(); updateScrollbar();
+});
+
+function zoom(factor) {
+  if (!audioBuffer) return;
+  const mid = (viewStart + viewEnd) / 2;
+  const range = (viewEnd - viewStart) * factor;
+  const clamped = Math.max(0.05, Math.min(audioBuffer.duration, range));
+  viewStart = Math.max(0, mid - clamped / 2);
+  viewEnd = Math.min(audioBuffer.duration, viewStart + clamped);
+  draw(); updateScrollbar();
+}
+
+// ===== TOOLBAR ACTIONS =====
+const splitModeBtn = document.getElementById('splitModeBtn');
+splitModeBtn.addEventListener('click', () => {
+  splitMode = !splitMode;
+  splitModeBtn.classList.toggle('active', splitMode);
+  waveWrap.style.cursor = splitMode ? 'crosshair' : 'grab';
+});
+
+document.getElementById('mergeBtn').addEventListener('click', () => {
+  if (selectedIdx < 0 || selectedIdx >= regions.length - 1) return;
+  regions[selectedIdx].end = regions[selectedIdx + 1].end;
+  regions.splice(selectedIdx + 1, 1);
+  updateInfoBar();
+  renderSentenceList();
+  draw();
+});
+
+document.getElementById('thresholdSlider').addEventListener('input', e => {
+  document.getElementById('thresholdVal').textContent = e.target.value;
+});
+
+document.getElementById('redetectBtn').addEventListener('click', () => {
+  if (!monoData) return;
+  const thresh = parseFloat(document.getElementById('thresholdSlider').value);
+  regions = detectSpeechRegions(monoData, audioBuffer.sampleRate, thresh, sentences.length);
+  selectedIdx = Math.min(selectedIdx, regions.length - 1);
+  updateInfoBar();
+  renderSentenceList();
+  draw();
+});
+
+// ===== PLAYBACK =====
+function playRegion(idx) {
+  stopPlayback();
+  if (idx < 0 || idx >= regions.length || !audioBuffer) return;
+  const r = regions[idx];
+  playingSource = audioCtx.createBufferSource();
+  playingSource.buffer = audioBuffer;
+  playingSource.connect(audioCtx.destination);
+  playingSource.start(0, r.start, r.end - r.start);
+  playingIdx = idx;
+  draw();
+  updatePlayingInList(idx);
+  playingSource.onended = () => {
+    playingIdx = -1;
+    playingSource = null;
+    draw();
+    updatePlayingInList(-1);
+  };
+}
+
+function stopPlayback() {
+  if (playingSource) { try { playingSource.stop(); } catch(e){} playingSource = null; }
+  playingIdx = -1;
+  draw();
+  updatePlayingInList(-1);
+}
+
+document.getElementById('playAllBtn').addEventListener('click', () => {
+  if (!audioBuffer) return;
+  playRegion(0);
+  playChain(0);
+});
+
+function playChain(idx) {
+  if (!playingSource) return;
+  playingSource.onended = () => {
+    if (idx + 1 < regions.length) {
+      playRegion(idx + 1);
+      playChain(idx + 1);
+    } else {
+      playingIdx = -1; playingSource = null; draw(); updatePlayingInList(-1);
+    }
+  };
+}
+
+document.getElementById('stopBtn').addEventListener('click', stopPlayback);
+
+// ===== SENTENCE LIST =====
+function renderSentenceList() {
+  const n = Math.max(sentences.length, regions.length);
+  let html = '';
+  for (let i = 0; i < n; i++) {
+    const s = sentences[i];
+    const r = regions[i];
+    const id = s ? s.id : `region_${i + 1}`;
+    const txt = s ? s.text : '(no sentence)';
+    const tStr = r ? `${r.start.toFixed(2)}–${r.end.toFixed(2)}` : '—';
+    html += `<div class="row${i === selectedIdx ? ' active' : ''}" data-idx="${i}">
+      <div class="play-btn" data-play="${i}">▶</div>
+      <div class="idx">${i + 1}</div>
+      <div class="sid">${id}</div>
+      <div class="stxt" title="${txt}">${txt}</div>
+      <div class="stime">${tStr}</div>
+    </div>`;
+  }
+  sentenceList.innerHTML = html;
+  
+  // Event delegation
+  sentenceList.onclick = e => {
+    const playBtn = e.target.closest('[data-play]');
+    if (playBtn) {
+      const idx = parseInt(playBtn.dataset.play);
+      playRegion(idx);
+      return;
+    }
+    const row = e.target.closest('[data-idx]');
+    if (row) {
+      const idx = parseInt(row.dataset.idx);
+      selectedIdx = idx;
+      draw();
+      highlightSentence(idx);
+      updateSidePanel();
+      // Scroll waveform to show region
+      if (regions[idx]) {
+        const r = regions[idx];
+        const range = viewEnd - viewStart;
+        const mid = (r.start + r.end) / 2;
+        if (r.start < viewStart || r.end > viewEnd) {
+          viewStart = Math.max(0, mid - range / 2);
+          viewEnd = viewStart + range;
+          if (viewEnd > audioBuffer.duration) { viewEnd = audioBuffer.duration; viewStart = Math.max(0, viewEnd - range); }
+          draw(); updateScrollbar();
+        }
+      }
+    }
+  };
+  
+  updateSummary();
+}
+
+function highlightSentence(idx) {
+  sentenceList.querySelectorAll('.row').forEach((r, i) => {
+    r.classList.toggle('active', i === idx);
+  });
+  // Scroll into view
+  const row = sentenceList.querySelector(`[data-idx="${idx}"]`);
+  if (row) row.scrollIntoView({ block: 'nearest' });
+}
+
+function updatePlayingInList(idx) {
+  sentenceList.querySelectorAll('.row').forEach((r, i) => {
+    r.classList.toggle('playing', i === idx);
+  });
+}
+
+function updateSentenceTimesInList() {
+  sentenceList.querySelectorAll('.stime').forEach((el, i) => {
+    if (regions[i]) el.textContent = `${regions[i].start.toFixed(2)}–${regions[i].end.toFixed(2)}`;
+  });
+}
+
+function updateSidePanel() {
+  if (selectedIdx >= 0 && selectedIdx < regions.length) {
+    const r = regions[selectedIdx];
+    const s = sentences[selectedIdx];
+    document.getElementById('selId').textContent = s ? s.id : `region_${selectedIdx + 1}`;
+    document.getElementById('selStart').textContent = r.start.toFixed(3) + 's';
+    document.getElementById('selEnd').textContent = r.end.toFixed(3) + 's';
+    document.getElementById('selDur').textContent = (r.end - r.start).toFixed(3) + 's';
+  }
+  updateSummary();
+}
+
+function updateSummary() {
+  document.getElementById('sumRegions').textContent = regions.length;
+  document.getElementById('sumSentences').textContent = sentences.length;
+  document.getElementById('sumDuration').textContent = audioBuffer ? fmtTime(audioBuffer.duration) : '—';
+}
+
+// ===== EXPORT =====
+document.getElementById('exportBtn').addEventListener('click', async () => {
+  if (!audioBuffer || !regions.length) return;
+  const status = document.getElementById('exportStatus');
+  const btn = document.getElementById('exportBtn');
+  btn.disabled = true;
+  status.textContent = 'Encoding WAV files…';
+  
+  await new Promise(r => setTimeout(r, 50)); // Let UI update
+  
+  try {
+    const zip = new SimpleZip();
+    const prefix = sectionInput.value.trim();
+    
+    const PAD = 0.05; // 50ms breathing room each side
+    for (let i = 0; i < regions.length; i++) {
+      const r = regions[i];
+      const name = i < sentences.length ? sentences[i].id : `${prefix}_extra_${i + 1}`;
+      status.textContent = `Encoding ${i + 1}/${regions.length}: ${name}.wav`;
+      await new Promise(r => setTimeout(r, 10));
+      
+      // Pad start/end, but don't overlap into neighboring regions
+      const minStart = i > 0 ? (regions[i - 1].end + r.start) / 2 : 0;
+      const maxEnd = i < regions.length - 1 ? (r.end + regions[i + 1].start) / 2 : audioBuffer.duration;
+      const padStart = Math.max(minStart, r.start - PAD);
+      const padEnd = Math.min(maxEnd, r.end + PAD);
+      
+      const wavData = encodeWav(audioBuffer, padStart, padEnd);
+      zip.addFile(`${prefix}/${name}.wav`, wavData);
+    }
+    
+    status.textContent = 'Creating ZIP…';
+    await new Promise(r => setTimeout(r, 50));
+    
+    const blob = zip.generate();
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `${prefix}_split.zip`;
+    a.click();
+    URL.revokeObjectURL(url);
+    
+    status.textContent = `✓ Exported ${regions.length} files`;
+  } catch (e) {
+    status.textContent = 'Error: ' + e.message;
+    console.error(e);
+  }
+  btn.disabled = false;
+});
+
+// ===== WAV ENCODER =====
+function encodeWav(buf, startSec, endSec) {
+  const sr = buf.sampleRate;
+  const nc = buf.numberOfChannels;
+  const ss = Math.max(0, Math.floor(startSec * sr));
+  const se = Math.min(buf.length, Math.ceil(endSec * sr));
+  const numSamples = se - ss;
+  
+  const channels = [];
+  for (let c = 0; c < nc; c++) channels.push(buf.getChannelData(c));
+  
+  const dataLen = numSamples * nc * 2;
+  const buffer = new ArrayBuffer(44 + dataLen);
+  const v = new DataView(buffer);
+  
+  const writeStr = (off, s) => { for (let i = 0; i < s.length; i++) v.setUint8(off + i, s.charCodeAt(i)); };
+  writeStr(0, 'RIFF');
+  v.setUint32(4, 36 + dataLen, true);
+  writeStr(8, 'WAVE');
+  writeStr(12, 'fmt ');
+  v.setUint32(16, 16, true);
+  v.setUint16(20, 1, true);
+  v.setUint16(22, nc, true);
+  v.setUint32(24, sr, true);
+  v.setUint32(28, sr * nc * 2, true);
+  v.setUint16(32, nc * 2, true);
+  v.setUint16(34, 16, true);
+  writeStr(36, 'data');
+  v.setUint32(40, dataLen, true);
+  
+  let off = 44;
+  for (let i = ss; i < se; i++) {
+    for (let c = 0; c < nc; c++) {
+      const s = Math.max(-1, Math.min(1, channels[c][i]));
+      v.setInt16(off, s < 0 ? s * 0x8000 : s * 0x7FFF, true);
+      off += 2;
+    }
+  }
+  
+  return new Uint8Array(buffer);
+}
+
+// ===== SIMPLE ZIP (STORE, no compression) =====
+class SimpleZip {
+  constructor() { this.files = []; }
+  
+  addFile(name, data) {
+    this.files.push({ name: new TextEncoder().encode(name), data, crc: crc32(data) });
+  }
+  
+  generate() {
+    const parts = [];
+    const centralDir = [];
+    let offset = 0;
+    
+    for (const f of this.files) {
+      // Local file header
+      const lh = new ArrayBuffer(30 + f.name.length);
+      const lv = new DataView(lh);
+      lv.setUint32(0, 0x04034b50, true); // sig
+      lv.setUint16(4, 20, true); // version
+      lv.setUint16(6, 0, true); // flags
+      lv.setUint16(8, 0, true); // compression: store
+      lv.setUint16(10, 0, true); // mod time
+      lv.setUint16(12, 0, true); // mod date
+      lv.setUint32(14, f.crc, true);
+      lv.setUint32(18, f.data.length, true); // compressed
+      lv.setUint32(22, f.data.length, true); // uncompressed
+      lv.setUint16(26, f.name.length, true);
+      lv.setUint16(28, 0, true); // extra
+      new Uint8Array(lh).set(f.name, 30);
+      
+      parts.push(new Uint8Array(lh));
+      parts.push(f.data);
+      
+      // Central dir entry
+      const cd = new ArrayBuffer(46 + f.name.length);
+      const cv = new DataView(cd);
+      cv.setUint32(0, 0x02014b50, true);
+      cv.setUint16(4, 20, true);
+      cv.setUint16(6, 20, true);
+      cv.setUint16(8, 0, true);
+      cv.setUint16(10, 0, true);
+      cv.setUint16(12, 0, true);
+      cv.setUint16(14, 0, true);
+      cv.setUint32(16, f.crc, true);
+      cv.setUint32(20, f.data.length, true);
+      cv.setUint32(24, f.data.length, true);
+      cv.setUint16(28, f.name.length, true);
+      cv.setUint16(30, 0, true);
+      cv.setUint16(32, 0, true);
+      cv.setUint16(34, 0, true);
+      cv.setUint16(36, 0, true);
+      cv.setUint32(38, 0, true);
+      cv.setUint32(42, offset, true);
+      new Uint8Array(cd).set(f.name, 46);
+      centralDir.push(new Uint8Array(cd));
+      
+      offset += 30 + f.name.length + f.data.length;
+    }
+    
+    const cdOffset = offset;
+    let cdSize = 0;
+    for (const cd of centralDir) { parts.push(cd); cdSize += cd.length; }
+    
+    // EOCD
+    const eocd = new ArrayBuffer(22);
+    const ev = new DataView(eocd);
+    ev.setUint32(0, 0x06054b50, true);
+    ev.setUint16(4, 0, true);
+    ev.setUint16(6, 0, true);
+    ev.setUint16(8, this.files.length, true);
+    ev.setUint16(10, this.files.length, true);
+    ev.setUint32(12, cdSize, true);
+    ev.setUint32(16, cdOffset, true);
+    ev.setUint16(20, 0, true);
+    parts.push(new Uint8Array(eocd));
+    
+    return new Blob(parts, { type: 'application/zip' });
+  }
+}
+
+function crc32(data) {
+  let crc = 0xFFFFFFFF;
+  for (let i = 0; i < data.length; i++) {
+    crc ^= data[i];
+    for (let j = 0; j < 8; j++) crc = (crc >>> 1) ^ (crc & 1 ? 0xEDB88320 : 0);
+  }
+  return (crc ^ 0xFFFFFFFF) >>> 0;
+}
+
+// ===== KEYBOARD =====
+document.addEventListener('keydown', e => {
+  if (!audioBuffer) return;
+  if (e.key === ' ') {
+    e.preventDefault();
+    if (playingSource) stopPlayback();
+    else if (selectedIdx >= 0) playRegion(selectedIdx);
+  }
+  if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
+    e.preventDefault();
+    if (selectedIdx < regions.length - 1) {
+      selectedIdx++;
+      draw(); highlightSentence(selectedIdx); updateSidePanel();
+    }
+  }
+  if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
+    e.preventDefault();
+    if (selectedIdx > 0) {
+      selectedIdx--;
+      draw(); highlightSentence(selectedIdx); updateSidePanel();
+    }
+  }
+});
+
+// ===== INIT =====
+resizeCanvas();
+</script>
+</body>
+</html>
