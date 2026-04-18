@@ -1,24 +1,4 @@
 utterance_id	text
-s1_calib_002	Ááááááááá
-s1_calib_003	Ééééééééé
-s1_calib_004	Ẹ́ẹ́ẹ́ẹ́ẹ́ẹ́ẹ́ẹ́
-s1_calib_005	Ííííííííí
-s1_calib_006	Óóóóóóóóó
-s1_calib_007	Ọ́ọ́ọ́ọ́ọ́ọ́ọ́ọ́
-s1_calib_008	Úúúúúúúúú
-s1_calib_009	Aaaaaaaa
-s1_calib_010	Eeeeeeee
-s1_calib_011	Ẹẹẹẹẹẹẹẹ
-s1_calib_012	Iiiiiiii
-s1_calib_013	Oooooooo
-s1_calib_014	Ọọọọọọọọ
-s1_calib_015	Uuuuuuuu
-s1_calib_016	Àààààààà
-s1_calib_017	Èèèèèèèè
-s1_calib_018	Ẹ̀ẹ̀ẹ̀ẹ̀ẹ̀ẹ̀ẹ̀ẹ̀
-s1_calib_020	Òòòòòòòò
-s1_calib_021	Ọ̀ọ̀ọ̀ọ̀ọ̀ọ̀ọ̀ọ̀
-s1_calib_022	Ùùùùùùùù
 s1_calib_023	Oókan, Eéjì, Ẹẹ́ta, Ẹẹ́rin, Aàrún
 s1_calib_024	Ẹẹ̀fá, Eèje, Ẹẹ̀jọ, Ẹẹ̀sán, Ẹẹ̀wá
 s1_calib_025	Ọkànlá, Èjìlá, Ẹtàlá, Ẹrinlá, Ẹẹ́dọ́gún
@@ -39,3 +19,4693 @@ s1_calib_039	Ọkànlélọ́gọ́rin, Èjìlélọ́gọ́rin, Ẹtàlélọ́
 s1_calib_040	Ẹrìndínláàdọ́rùn-ún, Ẹtàdínláàdọ́rùn-ún, Èjìdínláàdọ́rùn-ún, Ọkàndínláàdọ́rùn-ún, Àádọ́rùn-ún
 s1_calib_041	Ọkànlélàádọ́rùn-ún, Èjìlélàádọ́rùn-ún, Ẹtàlélàádọ́rùn-ún, Ẹrinlélàádọ́rùn-ún, Ẹẹ́dọ́ọ̀rùn-ún
 s1_calib_042	Ẹrìndínlọ́gọ́rùn-ún, Ẹtàdínlọ́gọ́rùn-ún, Èjìdínlọ́gọ́rùn-ún, Ọkàndínlọ́gọ́rùn-ún, Ọgọ́rùn-ún
+s1_num_001	Ọ̀kan péré
+s1_num_002	Mo ní bata méjì
+s1_num_003	Àwọn ènìyàn mẹ́ta wà níbí
+s1_num_004	Fún mi ní ìwé mẹ́rin
+s1_num_005	Ọmọ márùn-ún
+s1_num_006	Aago mẹ́fà
+s1_num_007	Ọjọ́ méje
+s1_num_008	Ẹranko mẹ́jọ
+s1_num_009	Ọ̀gẹ̀dẹ̀ mẹ́sàn-án
+s1_num_010	Ìka mẹ́wàá
+s1_num_011	Ọmọ ọkànlá ni wọn
+s1_num_012	Mo ra ẹyin èjìlá
+s1_num_013	Ọdún ẹtàlá ló ti kọjá
+s1_num_014	Wọ́n jókòó ní ìjókòó ẹrinlá
+s1_num_015	Ẹẹ́dọ́gún náírà ló kù
+s1_num_016	Ọmọdé ẹrìndínlógún ni ó wà ní ìpàdé
+s1_num_017	Ó jẹ ọdún ẹtàdínlógún
+s1_num_018	Ó jẹ ọdún èjìdínlógún
+s1_num_019	Ọkàndínlógún ọjọ́ ló kù
+s1_num_020	Ọkànlélógún ènìyàn ló wá
+s1_num_021	Ẹẹ́dọ́gbọ̀n ọmọ ni wọ́n kọ́
+s1_num_022	Ẹrìndínlọ́gbọ̀n náírà ni mo san
+s1_num_023	Ẹtàdínlọ́gbọ̀n ènìyàn ni wọ́n pè
+s1_num_024	Èjìdínlọ́gbọ̀n ọjọ́ ló kọjá
+s1_num_025	Ọkàndínlọ́gbọ̀n ìṣẹ́jú ló kù
+s1_num_026	Ẹẹ́dọ́gójì ọdún ló gbé ibẹ̀
+s1_num_027	Ẹrìndínlógójì ọmọ wà ní ìdílé
+s1_num_028	Ẹtàdínlógójì náírà ló kù nínú àpò
+s1_num_029	Èjìdínlógójì ènìyàn ló dé
+s1_num_030	Ọkàndínlógójì ọjọ́ ló kọjá
+s1_num_031	Ẹẹ́dọ́ta ènìyàn ni wọ́n kà
+s1_num_032	Ẹrìndínláàdọ́ta náírà ló sọ
+s1_num_033	Ẹtàdínláàdọ́ta ọmọ ni wọ́n jẹ
+s1_num_034	Èjìdínláàdọ́ta ọjọ́ ló kù
+s1_num_035	Ọkàndínláàdọ́ta náírà ló san
+s1_num_036	Ẹẹ́dọ́gọ́ta ọdún ló gbé ní ìlú náà
+s1_num_037	Ẹrìndínlọ́gọ́ta ìṣẹ́jú ló kù
+s1_num_038	Ẹtàdínlọ́gọ́ta ọmọ ni wọn
+s1_num_039	Èjìdínlọ́gọ́ta náírà ni mo san
+s1_num_040	Ọkàndínlọ́gọ́ta ọjọ́ ló kọjá
+s1_num_041	Ẹẹ́dọ́rin ìṣẹ́jú ló kù
+s1_num_042	Ẹrìndínláàdọ́rin ènìyàn ni wọ́n kà
+s1_num_043	Ẹtàdínláàdọ́rin ọmọ ni wọ́n kọ́
+s1_num_044	Èjìdínláàdọ́rin ọdún ló gbé
+s1_num_045	Ọkàndínláàdọ́rin náírà ló kù
+s1_num_046	Ẹẹ́dọ́gọ́rin ọdún ló jẹ
+s1_num_047	Ẹrìndínlọ́gọ́rin ènìyàn ló dé
+s1_num_048	Ẹẹ́dọ́rùn-ún náírà ló kù
+s1_num_049	Ẹrìndínláàdọ́rùn-ún ọjọ́ ló kọjá
+s1_num_050	Ọkàndínlọ́gọ́rùn-ún ènìyàn wà níbí
+s1_time_001	Kí ni aago sọ?
+s1_time_002	Aago méjì owúrọ̀
+s1_time_003	Aago mẹ́ta ọ̀sán
+s1_time_004	Aago mẹ́rin ìrọ̀lẹ́
+s1_time_005	Aago méje alẹ́
+s1_time_006	Aago méjìlá òru
+s1_time_007	Ó ti pẹ́!
+s1_time_008	A ti pẹ́ síbi iṣẹ́
+s1_time_009	Mo jí ní kùtùkùtù
+s1_time_010	Oòrùn ti wọ̀
+s1_time_011	Oòrùn ń yọ
+s1_time_012	Ọ̀sán gangan
+s1_time_013	Ní agogo márùn-ún
+s1_time_014	Ààbọ̀ aago mẹ́ta
+s1_time_015	Ìṣẹ́jú mẹ́wàá sẹ́yìn
+s1_time_016	Wákàtí kan
+s1_time_017	Máa bọ̀ ní àkókò
+s1_time_018	A kò ní àkókò
+s1_time_019	Àkókò ń sáré
+s1_time_020	Dúró fún ìṣẹ́jú kan
+s1_time_021	Lónìí ni ọjọ́ Ajé
+s1_time_022	Ọ̀la ni ọjọ́ Ìṣẹ́gun
+s1_time_023	Àná ni ọjọ́ Àìkú
+s1_time_024	Mo lọ sí ilé ìwé lónìí
+s1_time_025	A máa pàdé lọ́la
+s1_time_026	Ọ̀túnla ni ọjọ́ ayọ̀
+s1_time_027	Ìjẹ́ta la ríra
+s1_time_028	Ọ̀sẹ̀ tó ń bọ̀
+s1_time_029	Oṣù tó kọjá
+s1_time_030	Ọdún yìí
+s1_time_031	Ọjọ́ wo ni ò ń lọ?
+s1_time_032	Ní òpin ọ̀sẹ̀
+s1_time_033	Láàárín ọ̀sẹ̀
+s1_time_034	Ọjọ́ míràn
+s1_time_035	Lọ́jọọ́jọ́
+s1_time_036	Mo máa ń lọ sí ṣọ́ọ̀ṣì lọ́sọ̀ọ̀sẹ̀
+s1_time_037	Ọjọ́ ayẹyẹ náà ti sún mọ́lé
+s1_time_038	Kò pẹ́ rárá
+s1_time_039	Láti ọdún méjì
+s1_time_040	Ọjọ́ wo lo dé?
+s1_time_041	Ó pẹ́ títí
+s1_time_042	Mo ti ń dúró
+s1_time_043	Lẹ́ẹ̀kan ṣoṣo
+s1_time_044	Lẹ́ẹ̀mejì
+s1_time_045	Nígbà gbogbo
+s1_time_046	Lẹ́ẹ̀kọ̀ọ̀kan
+s1_time_047	Kò ṣẹlẹ̀ rí
+s1_time_048	Nígbà àtijọ́
+s1_time_049	Láyé àtijọ́
+s1_time_050	Ní báyìí
+s1_time_051	Láìpẹ́
+s1_time_052	Títí láé
+s1_time_053	Láti òwúrọ̀ dálẹ́
+s1_time_054	Gbogbo ọjọ́
+s1_time_055	Ayé ń yí
+s1_time_056	Àkókò kò dúró de ẹnìkan
+s1_time_057	Mo lo wákàtí méjì
+s1_time_058	Ṣé yóò pẹ́?
+s1_time_059	Kò ní pẹ́
+s1_time_060	Mo ṣẹ̀ṣẹ̀ dé
+s1_time_061	Ó ti lọ
+s1_time_062	Wọ́n ti wà níbí pẹ́
+s1_time_063	Mo ń kánjú
+s1_time_064	Fi ara balẹ̀
+s1_time_065	Nígbà wo?
+s1_time_066	Ní ọdún tó ń bọ̀
+s1_time_067	Lẹ́yìn ìgbà díẹ̀
+s1_time_068	Ní kíá
+s1_time_069	Díẹ̀díẹ̀
+s1_time_070	Mo rí i lánàá
+s1_time_071	Ó tó ọdún mẹ́wàá
+s1_time_072	Ìgbà wo lo máa padà?
+s1_time_073	Mo ń bọ̀
+s1_time_074	Nísisìyí
+s1_time_075	Ní alẹ́ ọjọ́ náà
+s1_time_076	Àárọ̀ kùtùkùtù
+s1_time_077	Àkókò tí ó tọ́
+s1_time_078	Má fòní dónìí
+s1_time_079	Ọjọ́ lọ
+s1_time_080	Mo ní àkókò fún ẹ
+s8_pro_001	Mo ti tán
+s8_pro_002	Mo ti tán, ẹbẹ̀ mi kò ṣiṣẹ́
+s8_pro_003	Ṣé mo ti tán gan-an ni?
+s8_pro_004	Mo ti tán, ẹ jẹ́ kí n sá!
+s8_pro_005	Mo ti tán o, Ọlọ́run ọpẹ́!
+s8_pro_006	Báwo ni, ṣé àárọ̀ rẹ dára?
+s8_pro_007	Báwo ni ó ṣe ṣẹlẹ̀ bẹ́ẹ̀?
+s8_pro_008	Báwo ni! Ó ti parí!
+s8_pro_009	Báwo ni, mo rẹ̀wẹ̀sì gan-an
+s8_pro_010	Báwo ni ó ṣe lè ṣẹlẹ̀ bẹ́ẹ̀!
+s8_pro_011	Dákẹ́, jẹ́ kí a gbọ́ ohun rẹ̀
+s8_pro_012	Dákẹ́ ẹnu rẹ, oò mọ̀ nǹkan!
+s8_pro_013	Ó dákẹ́, kò sọ ọ̀rọ̀ kan mọ́
+s8_pro_014	Dákẹ́ ni wọ́n ṣe ń sọ?
+s8_pro_015	Dákẹ́ o, má bá ara rẹ jẹ!
+s8_pro_016	Oúnjẹ ti wà, ẹ wá jẹ
+s8_pro_017	Oúnjẹ ti wà, ebi pa mi tan!
+s8_pro_018	Oúnjẹ ti wà bí? Tó tó gbogbo wa?
+s8_pro_019	Oúnjẹ ti wà, àmọ́ kò tó tẹ ẹni
+s8_pro_020	Oúnjẹ ti wà, ẹ yára wá kí ó má tutù!
+s8_pro_021	Ó ti lọ, ó padà sí ilé rẹ̀
+s8_pro_022	Ó ti lọ, ó sì fi mi sílẹ̀ nìkan
+s8_pro_023	Ó ti lọ pẹ̀lú owó mi
+s8_pro_024	Ó ti lọ àbí? Láìsọ ọ̀rọ̀ kan?
+s8_pro_025	Ó ti lọ o, màá padà wá mọ́!
+s8_pro_026	Mo nífẹ̀ẹ́ rẹ, ìyẹn ni òtítọ́
+s8_pro_027	Mo nífẹ̀ẹ́ rẹ, o mú inú mi dùn!
+s8_pro_028	Mo nífẹ̀ẹ́ rẹ, àmọ́ o ti lọ jìnnà
+s8_pro_029	Ṣé mo nífẹ̀ẹ́ rẹ tàbí ìbẹ̀rù ló jẹ́?
+s8_pro_030	Mo nífẹ̀ẹ́ rẹ, bẹ́ẹ̀ ni mo ti nífẹ̀ẹ́ rẹ
+s8_pro_031	Wá síbí, jẹ́ kí a sọ̀rọ̀ jẹ̀jẹ̀
+s8_pro_032	Wá síbí ní báyìí, mo ní ọ̀rọ̀ fún ẹ!
+s8_pro_033	Wá síbí, má jẹ́ kí wọ́n gbọ́ ọ
+s8_pro_034	Ṣé o mà wá síbí ni tàbí ofẹ́ kí n wà sí ọ̀dọ̀ rẹ?
+s8_pro_035	Wá síbí kíákíá, ọmọ náà ń sunkún!
+s8_pro_036	Irọ́ ni, ìyẹn kò ṣẹlẹ̀
+s8_pro_037	Irọ́ ni o, mo rí i pẹ̀lú ojú mi!
+s8_pro_038	Irọ́ ni àbí? Ṣó ṣe é ṣe?
+s8_pro_039	Irọ́ ni, ẹ má gbàgbọ́ nǹkan tó sọ!
+s8_pro_040	Irọ́ ni, àmọ́ mo wà níbẹ̀ mo sì gbọ́ ọ̀rọ̀ rẹ̀
+s8_nas_001	Nǹkan púpọ̀ ni mo fẹ́ sọ fún ẹ
+s8_nas_002	Gbogbo nǹkan ni Ọlọ́run dá
+s8_nas_003	Ọmọ náà ń sunkún kíkankíkan
+s8_nas_004	Mo fẹ́ gba ìpín tèmi lónìí
+s8_nas_005	Ìyìn àti ọpẹ́ ni fún Olúdùmarè
+s8_nas_006	Ẹ̀nà ni a fi ń dá nǹkan mọ̀
+s8_nas_007	Ìmọ́tótó ni oògùn àrùn gbogbo
+s8_nas_008	Inú mi dùn sí ire tí o ṣe
+s8_nas_009	Gbàngbà igi náà ti nípọn gan-an
+s8_nas_010	Pípé ni iṣẹ́ ọwọ́ rẹ rí
+s8_nas_011	Gbìyànjú láti jẹ́ olóòótọ́ èèyàn
+s8_nas_012	Iná ń jóná nínú ilé ìdáná
+s8_nas_013	Kùtùkùtù ni àwọn àgbẹ̀ ń lọ sí oko
+s8_nas_014	Mo ń gbọ́ ohùn àwọn ẹyẹ
+s8_nas_015	Agbára ńlá ni Ọlọ́run ní
+s8_nas_016	Máṣe jẹ́ kí ìmọ́lẹ̀ rẹ kú
+s8_nas_017	Pàápàá, jọ̀wọ́ tẹ́tí sílẹ̀
+s8_nas_018	Ìpínlẹ̀ Èkó jẹ́ ibùgbé ayọ̀
+s8_nas_019	Mo fẹ́ ra kálámù tuntun lónìí
+s8_nas_020	Ìrònúpìwàdà ni ọ̀nà ìgbàlà
+s8_twi_001	Àpò tòpò lẹ́rù tòpò nínú kọ̀mpútà tòpò
+s8_twi_002	Alágẹmọ lágẹmọ lágẹmọ títí ó fi gẹmọ
+s8_twi_003	Òpòlópò òpòlò ló ń bẹ nínú kòtò tí kò ní omi
+s8_twi_004	Ìgbín kì í fọwọ́ kàn iná, iná kì í fọwọ́ kàn ìgbín
+s8_twi_005	Bàbá Alágbede ń lu irin lórí irin pẹ̀lú agbára irin
+s8_twi_006	Kòkòrò kékeré kọlu koto kankan lẹ́bàá ọ̀nà
+s8_twi_007	Ṣìgìdì ń fẹ́ àtúnṣe, àtúnṣe ń fẹ́ ṣìgìdì
+s8_twi_008	Ọmọ oní mọ́tò ń wa mọ́tò nínú tìrífíìkì mọ́tò
+s8_twi_009	Gbogbo gban-gban ni a gbé gungun gidi
+s8_twi_010	Olówó ń na owó, tálákà ń wá owó láti na owó
+s8_twi_011	Igi ìrókò kò ṣeé gun, ẹni tó bá gùn ún á bọ́ sílẹ̀
+s8_twi_012	Ẹyẹ ń fò, ẹja ń lúwẹ̀ẹ́, èèyàn ń rìn, gbogbo wa ń ṣiṣẹ́
+s8_twi_013	Pàápàá jùlọ, pípé ni ohun tí a ń fẹ́ láràárọ̀
+s8_twi_014	Àpótí funfun lórí àpótí funfun tí ó kún fún iṣu funfun
+s8_twi_015	Ìyá mi ra ìṣáru rírọ̀ ní ọjà rírọ̀
+s8_twi_016	Kùtùkùtù òwúrọ̀ ni mo jí láti lọ sí oko
+s8_twi_017	Ọ̀gẹ̀dẹ̀ àgbagbà pọ́n lórí igi ọ̀gẹ̀dẹ̀ àgbagbà
+s8_twi_018	Ìró gangan ń dún nínú igbó gangan gangan
+s8_twi_019	Máṣe jẹ́ kí ẹ̀fọn jẹ ẹ́ nígbà tí o bá ń sùn
+s8_twi_020	Gban-gban ni a ó mọ ẹni tí ó gbọ́n jù
+s8_gap_001	Ṣùgbọ́n ohun gbogbo ni ó dára
+s8_gap_002	Àtipé mo nífẹ̀ẹ́ sí i
+s8_gap_003	Nítorí kí ni o fi ṣe bẹ́ẹ̀? 
+s8_gap_004	Láìsí àníàní, yóò ṣẹlẹ̀
+s8_gap_005	Bí ó tilẹ̀ jẹ́ pé ó nira
+s8_gap_006	Kí ló dé tí o fi kùnà? 
+s8_gap_007	Ẹ̀rín músẹ́ kò ní tán lẹ́nu
+s8_gap_008	Ọmọ-oní-nǹkan ni alágẹmọ
+s8_gap_009	Àṣìlò ẹ̀rọ kì í ṣe ohun rere
+s8_gap_010	Ó dìgbà tí a ó tún ríra
+s1_body_001	Orí ni ọba ara
+s1_body_002	Ojú mi ń ríran
+s1_body_003	Etí mi ń gbọ́rọ̀
+s1_body_004	Imú wà fún mímí
+s1_body_005	Ẹnu mi wà fún jíjẹun
+s1_body_006	Eyín mi funfun
+s1_body_007	Ahọ́n mi pupa
+s1_body_008	Ọrùn mi gùn
+s1_body_009	Èjìká mi fè
+s1_body_010	Ọwọ́ mi méjèèjì pé
+s1_body_011	Mo ní ìka mẹ́wàá
+s1_body_012	Àyà mi ń lu kìì-kìì
+s1_body_013	Inú mi kò dùn
+s1_body_014	Ẹ̀yìn mi ń ro mí
+s1_body_015	Ẹsẹ̀ mi rìn jìnà
+s1_body_016	Orúnkún mi ń dùn mí
+s1_body_017	Àwọ̀ ara mi dúdú
+s1_body_018	Irun orí mi gùn
+s1_body_019	Ẹ̀jẹ̀ ń ṣàn nínú ara
+s1_body_020	Egungun ara mi le
+s1_body_021	Ara mi kò yá rárá
+s1_body_022	Orí ń fọ́ mi
+s1_body_023	Ibà ń ṣe mí
+s1_body_024	Otútù ń mú mi
+s1_body_025	Ikọ̀ ń yọ mí lẹ́nu
+s1_body_026	Mo ń sín
+s1_body_027	Inú ń run mí
+s1_body_028	Ebi ń pa mí
+s1_body_029	Òǹgbẹ ń gbé mi
+s1_body_030	Mo rẹ̀wẹ̀sì
+s1_body_031	Ojú mi ń yi
+s1_body_032	Mo fẹ́ bí
+s1_body_033	Ara mi ń gbon
+s1_body_034	Mo ní egbò ní ẹsẹ̀
+s1_body_035	Ọwọ́ mi ti wú
+s1_body_036	Ara ń ni mí
+s1_body_037	Mi ò lè sùn
+s1_body_038	Mo ní àìsàn ibà
+s1_body_039	Èémí mi ń ge
+s1_body_040	Ọ̀fun mi ń dun mí
+s1_body_041	Mo nílò láti rí dókítà
+s1_body_042	Ẹ gbé e lọ sí ilé ìwòsàn
+s1_body_043	Dókítà ti dé
+s1_body_044	Lo oògùn rẹ
+s1_body_045	Mo ti gba abẹ́rẹ́
+s1_body_046	Ṣé o ti lo oògùn?
+s1_body_047	Máa sinmi dáadáa
+s1_body_048	Jeun kí o tó lo oògùn
+s1_body_049	A ó ṣe àyẹ̀wò ẹ̀jẹ̀
+s1_body_050	Àbájáde àyẹ̀wò ti dé
+s1_body_051	Kò sí ewu
+s1_body_052	Àìsàn náà ti lọ
+s1_body_053	Mo ti ń padà bọ̀ sípò
+s1_body_054	Ilé oògùn wà ní tòsí
+s1_body_055	Nọ́ọ̀sì náà jẹ́ onínúure
+s1_body_056	Owó ìwòsàn náà pọ̀
+s1_body_057	A nílò ẹ̀jẹ̀
+s1_body_058	Wọ́n ṣe iṣẹ́ abẹ fún un
+s1_body_059	Ẹ kú ìtọ́jú
+s1_body_060	Ọlọ́run a fun ní àlàáfíà
+s1_body_061	Ìlera ni ọrọ̀
+s1_body_062	Máa wẹ̀ nígbà gbogbo
+s1_body_063	Fọ ọwọ́ rẹ pẹ̀lú ọṣẹ
+s1_body_064	Jẹ oúnjẹ aṣaralóore
+s1_body_065	Mu omi púpọ̀
+s1_body_066	Yẹra fún ọtí àmujù
+s1_body_067	Máa ṣe eré ìmárale
+s1_body_068	Sùn fún wákàtí mẹ́jọ
+s1_body_069	Ìmọ́tótó ló lè ṣẹ́gun àrùn
+s1_body_070	Má jẹun ní ìta
+s1_body_071	Dabòbò ara rẹ
+s1_body_072	Àìsàn kò ní kan wa
+s1_body_073	Ara líle ni oògùn ọrọ̀
+s1_body_074	Mo dúpẹ́ fún ìlera
+s1_body_075	Àlàáfíà ọlọ́run wà pẹ̀lú mi
+s1_body_076	Kò sí ohun tó dàbí ìlera
+s1_body_077	Mo jí pẹ̀lú agbára
+s1_body_078	Ẹ máa tọ́jú ara yín
+s1_body_079	Jẹ́ kí n sinmi
+s1_body_080	Mo fẹ́ rìn kí ara fúyẹ́
+s1_body_081	Àrùn náà ti pẹ́
+s1_body_082	Ó ní àrùn àtọ̀gbẹ
+s1_body_083	Ipa ẹ̀jẹ̀ rẹ̀ ga
+s1_body_084	Wọ́n gbe lọ sí yàrá pàjáwìrì
+s1_body_085	Ó nílò ìtọ́jú pàtàkì
+s1_body_086	Ara rẹ̀ kò gba oògùn
+s1_body_087	Ó dákú lánàá
+s1_body_088	A ń gbàdúrà fún ìwòsàn
+s1_body_089	Kò lè rìn mọ́
+s1_body_090	Ojú rẹ̀ ti fọ́
+s1_body_091	Ẹ má sọ̀rètí nù
+s1_body_092	Ọlọ́run nìkan ló lè wo san
+s1_body_093	A nílò owó fún iṣẹ́ abẹ
+s1_body_094	Ó ti sùn ré
+s1_body_095	Ẹ kú ìpadàbọ̀
+s1_body_096	Kí ọlọ́run fún un ní ìsinmi
+s1_body_097	Àìsàn náà kò lárùn
+s1_body_098	Ó jẹ́ àrùn tí ń ràn
+s1_body_099	Ẹ bo imú àti ẹnu yín
+s1_body_100	Ìlera rẹ ni àbò rẹ
+s1_fam_001	Bàbá mi jẹ́ àgbẹ̀
+s1_fam_002	Ìyá mi ni olùkọ́ mi
+s1_fam_003	Mo fẹ́ràn àwọn òbí mi
+s1_fam_004	Ẹgbọ́n mi ọkùnrin ga gan-an
+s1_fam_005	Àbúrò mi obìnrin lẹ́wà
+s1_fam_006	Ọkọ mi lọ sí ibi iṣẹ́
+s1_fam_007	Ìyàwó mi ń se oúnjẹ
+s1_fam_008	Àwọn ọmọ mi ń ṣeré
+s1_fam_009	Akọ́bí mi ti wọ ilé ìwé
+s1_fam_010	Àbígbẹ̀yìn wa fẹ́ràn oúnjẹ
+s1_fam_011	Ìdílé mi wà ní ìṣọ̀kan
+s1_fam_012	Arákùnrin yẹn jẹ́ ìbátan mi
+s1_fam_013	Arábìnrin yìí jẹ́ ará ilé wa
+s1_fam_014	Bàbá ńlá mi sọ ìtàn fún wa
+s1_fam_015	Ìyá ńlá mi ń tọ́jú wa
+s1_fam_016	Mo ní ọmọ mẹ́ta
+s1_fam_017	Èjìrẹ́ ni wọ́n
+s1_fam_018	Orúkọ ọmọ mi ni Ayọ̀
+s1_fam_019	A ń gbé pẹ̀lú àwọn ẹbí
+s1_fam_020	Ilé wa kún fún ayọ̀
+s1_fam_021	Bàbá kékeré mi wà ní Èkó
+s1_fam_022	Ìyá ńlá mi lọ sí ọjà
+s1_fam_023	Àbúrò bàbá mi fún mi lówó
+s1_fam_024	Ẹgbọ́n ìyá mi bínú
+s1_fam_025	Ọmọ ẹ̀gbọ́n mi ń sunkún
+s1_fam_026	Àna mi wá kí wa
+s1_fam_027	Bàbá ọkọ mi ni olórí ẹbí
+s1_fam_028	Ìyá ìyàwó mi ṣe dáadáa
+s1_fam_029	A lọ sí ilé àwọn àna
+s1_fam_030	Ẹbí ọkọ mi pọ̀ gan-an
+s1_fam_031	Ìyàwó àbúrò mi ti lóyún
+s1_fam_032	Àwọn ọmọ ẹ̀gbọ́n mi wá sílé
+s1_fam_033	Ìbátan ni wá
+s1_fam_034	Kò sí ìjà láàárín wa
+s1_fam_035	A máa ń ṣe ìpàdé ẹbí
+s1_fam_036	Olórí ẹbí pe gbogbo wa
+s1_fam_037	A ó pín ogún ilé náà
+s1_fam_038	Ìyá wa jẹ́ aláàánú
+s1_fam_039	Bàbá wa kọ́ wa ní iṣẹ́
+s1_fam_040	Ẹbí ni òpó ilé
+s1_fam_041	Ọ̀rẹ́ mi tòótọ́ ni ọ́
+s1_fam_042	A ti mọra láti kékeré
+s1_fam_043	Aládùúgbò mi ni
+s1_fam_044	A jọ ń ṣiṣẹ́ pọ̀
+s1_fam_045	Olùkọ́ mi ní sùúrù
+s1_fam_046	Àwọn akẹ́kọ̀ọ́ mi gbọ́n
+s1_fam_047	Mo ní ọ̀rẹ́ tuntun
+s1_fam_048	Maa ṣe ọ̀rẹ́ pẹ̀lú rẹ̀
+s1_fam_049	A kì í ṣe ọ̀tá
+s1_fam_050	Ìbáṣepọ̀ wa lágbára
+s1_fam_051	Mo fọkàn tán ẹ
+s1_fam_052	O jẹ́ ènìyàn pàtàkì fún mi
+s1_fam_053	A jọ máa ń rìn pọ̀
+s1_fam_054	Alábàáṣiṣẹ́ mi ni
+s1_fam_055	Ẹlẹ́gbẹ́ mi ni
+s1_fam_056	Mo pàdé rẹ̀ ní ọjà
+s1_fam_057	A kò tíì mọ ara wa
+s1_fam_058	Ṣé a lè di ọ̀rẹ́?
+s1_fam_059	Inú mi dùn sí ẹ
+s1_fam_060	O jẹ́ olóòótọ́ ọ̀rẹ́
+s1_fam_061	A ní ìgbéyàwó ní ọ̀sẹ̀ yìí
+s1_fam_062	Gbogbo ẹbí ló péjọ
+s1_fam_063	A se oúnjẹ púpọ̀
+s1_fam_064	Inú ìyàwó dùn púpọ̀
+s1_fam_065	Ọkọ ìyàwó jó dáadáa
+s1_fam_066	A sọ ọmọ ní orúkọ
+s1_fam_067	Ayẹyẹ náà kún fún àwọ̀
+s1_fam_068	A ń ṣerántí òkú
+s1_fam_069	A gbọ́dọ̀ bu ọlá fún àgbà
+s1_fam_070	Ọjọ́ ìbí bàbá sún mọ́lé
+s1_fam_071	A ra ẹ̀bùn fún màmá
+s1_fam_072	Ìdílé wa tóbi
+s1_fam_073	A fẹ́ràn láti máa yọ̀
+s1_fam_074	Kò sí ìbànújẹ́ nínú ilé wa
+s1_fam_075	A ń gbaradì fún ọdún
+s1_fam_076	Àwọn ọmọdé wọ aṣọ tuntun
+s1_fam_077	A gbọ́ orin, a sì jó
+s1_fam_078	Ìyá àgbà pa àlọ́ fún wa
+s1_fam_079	Bàbá àgbà súre fún wa
+s1_fam_080	A jẹ, a mu, a yó
+s1_fam_081	Ẹ má ṣe jà
+s1_fam_082	Èdèkòyédè wà láàárín wọn
+s1_fam_083	A ti parí ọ̀rọ̀ náà
+s1_fam_084	Ẹ dáríjì ara yín
+s1_fam_085	Ìjà kò dára
+s1_fam_086	Ẹ jẹ́ kí àlàáfíà jọba
+s1_fam_087	Bàbá bínú sí ọmọ rẹ̀
+s1_fam_088	Ọmọ náà tọrọ àforíjìn
+s1_fam_089	A kò gbọ́dọ̀ pa àṣírí ẹbí
+s1_fam_090	Ìfẹ́ ló lè wo gbogbo nǹkan sàn
+s1_fam_091	Má ṣe sọ̀rọ̀ òdì sí ẹ̀gbọ́n
+s1_fam_092	Tẹ́tí sí ìmọ̀ràn àwọn òbí
+s1_fam_093	Ọmọ tí kò gbọ́n a pa ẹbí lára
+s1_fam_094	A nílò láti sọ̀rọ̀ papọ̀
+s1_fam_095	Ẹ máa ṣe sùúrù
+s1_fam_096	Ohun tó ṣẹlẹ̀ ti kọjá
+s1_fam_097	Ẹ jẹ́ kí a tẹ̀síwájú
+s1_fam_098	Ẹbí ni agbára wa
+s1_fam_099	Kò sí ẹni tó dàbí ìyá
+s1_fam_100	Ilé làbọ̀ sinmi oko
+s1_food_001	Mo fẹ́ jẹ iyán àti ẹ̀fọ́
+s1_food_002	Àmàlà àti ewédu dùn
+s1_food_003	Mo fẹ́ràn ẹbà púpọ̀
+s1_food_004	Fún mi ní ìrẹsì jọ̀lọ́fù
+s1_food_005	Mọ́ínmọ́ín yìí gbóná
+s1_food_006	Àkàrà àti ẹ̀kọ lo wà
+s1_food_007	Ẹ̀wà àgọ̀yìn ni mo fẹ́
+s1_food_008	Ọbẹ̀ egusi wà nínú ìkòkò
+s1_food_009	Gbegiri ti kún
+s1_food_010	Ata rodo ń jóná
+s1_food_011	Fi iyọ̀ díẹ̀ sí i
+s1_food_012	Epo pupa wà fún ọbẹ̀
+s1_food_013	Adìẹ dídín wà
+s1_food_014	Mo fẹ́ jẹ ẹja
+s1_food_015	Ẹran màlúù yìí le
+s1_food_016	Wàrà àti buredi
+s1_food_017	Dòdò fẹ́lẹ́fẹ́lẹ́
+s1_food_018	Iṣu sísè àti ẹyin
+s1_food_019	Ọ̀gẹ̀dẹ̀ ti pọ́n
+s1_food_020	Àgbàdo sísun
+s1_food_021	Èso igi wà lórí tábìlì
+s1_food_022	Omi tútù wà nínú firíìjì
+s1_food_023	Mo fẹ́ mu kókò
+s1_food_024	Ọtí yìí koro
+s1_food_025	Oyin dùn
+s1_food_026	Ilá yìí yọ̀
+s1_food_027	Ẹ̀fọ́ tẹ̀tẹ̀
+s1_food_028	Àlùbọ́sà ń mú oúnjẹ dùn
+s1_food_029	Tomato yìí pọ́n
+s1_food_030	Ẹja gbígbẹ ń rùn
+s1_food_031	Màmá ń se ọbẹ̀
+s1_food_032	Mo ń gun iyán
+s1_food_033	Dín àkàrà yẹn
+s1_food_034	Bọ̀ iṣu náà
+s1_food_035	Gé ẹran náà sí wẹ́wẹ́
+s1_food_036	Lọ ata yẹn lórí ọlọ
+s1_food_037	Fi omi sí i
+s1_food_038	Ru ọbẹ̀ náà
+s1_food_039	Jẹ́ kí ó hó
+s1_food_040	Oúnjẹ ti jóná
+s1_food_041	Mo ń po iyẹ̀fun
+s1_food_042	Dá iná sí ààrò
+s1_food_043	Pa Gáàsì náà
+s1_food_044	Oúnjẹ ti pọ́n
+s1_food_045	Gbọ́ oúnjẹ wá
+s1_food_046	Fọ ìkòkò náà
+s1_food_047	Mo fi magí sí i
+s1_food_048	Tọ́ ọbẹ̀ náà wò
+s1_food_049	Ó ní iyọ̀ púpọ̀
+s1_food_050	Kò ní iyọ̀
+s1_food_051	Ó ti sè
+s1_food_052	Mo yí ẹ̀bà
+s1_food_053	Mú omi wá
+s1_food_054	Fi sí inú àwo
+s1_food_055	Gbé e sílẹ̀
+s1_food_056	Ebi ń pa mí gan-an
+s1_food_057	Inú mi ń hó
+s1_food_058	Ṣé oúnjẹ ti wà?
+s1_food_059	Mo fẹ́ jẹun
+s1_food_060	Ẹ wá jẹun
+s1_food_061	Mo ti yó
+s1_food_062	Oúnjẹ yìí dùn
+s1_food_063	Oúnjẹ náà kò dùn
+s1_food_064	Ó gbóná jù
+s1_food_065	Ó tutù jù
+s1_food_066	Ó ta
+s1_food_067	Mo gbádùn oúnjẹ náà
+s1_food_068	Fún mi ní omíràn
+s1_food_069	Kò tó
+s1_food_070	Ó pọ̀ jù
+s1_food_071	Mi ò lè jẹ ẹ́ tán
+s1_food_072	Mo ti jẹun láràárọ̀
+s1_food_073	A jọ jẹun nínú àwo kan
+s1_food_074	Ọwọ́ ni mo fi jẹun
+s1_food_075	Lo ṣíbí
+s1_food_076	Má sọ̀rọ̀ nígbà tí ò ń jẹun
+s1_food_077	Fọ ọwọ́ rẹ
+s1_food_078	Oúnjẹ alẹ́ ti ṣe
+s1_food_079	Kí ni a máa jẹ?
+s1_food_080	Èmi kì í jẹ ẹlẹ́dẹ̀
+s1_food_081	Mo jẹ́ aniwèjẹ
+s1_food_082	Ẹran yẹn dùn
+s1_food_083	Omi bọ́bọ́
+s1_food_084	Mo mu omi díẹ̀
+s1_food_085	Oògùn ni oúnjẹ jẹ́
+s1_food_086	Mo ń lọ sí ọjà
+s1_food_087	Kí lo fẹ́ ra?
+s1_food_088	Mo fẹ́ ra ẹran
+s1_food_089	Eló ni ata yìí?
+s1_food_090	Ó wọ́n jù
+s1_food_091	Dín owó kù
+s1_food_092	Ṣe kò sí èlé?
+s1_food_093	Oúnjẹ ọjà ti wọ́n
+s1_food_094	Apo ìrẹsì kan
+s1_food_095	Ẹja tútù wà
+s1_food_096	Ẹ kú ọjà
+s1_food_097	Ajé á wọ
+s1_food_098	Mo ra gbogbo èròjà
+s1_food_099	Ọjà náà kún
+s1_food_100	Máa ra oúnjẹ tó dára
+s1_food_101	Ẹ fún mi ní change mi
+s1_food_102	Owó mi kò pé
+s1_food_103	Mo ti náwó tán
+s1_food_104	A máa jẹun dáadáa lónìí
+s1_food_105	Ọlọ́run a pèsè fún wa
+s1_food_106	Wàrà kíìní
+s1_food_107	Àgbọn
+s1_food_108	Èso ọ̀pẹ
+s1_food_109	Mo fẹ́ mu ọtí
+s1_food_110	Omi òrombo
+s1_food_111	Isu dídín
+s1_food_112	Bọ̀lì ati ẹpa
+s1_food_113	Gúgúrú
+s1_food_114	Omi ẹran
+s1_food_115	Ẹ̀dọ̀
+s1_food_116	Ìfun
+s1_food_117	Pọ̀mọ́
+s1_food_118	Ọ̀rìṣirìṣi
+s1_food_119	Oúnjẹ ìbílẹ̀
+s1_food_120	A kú igbádùn
+s1_greet_001	Ẹ káàárọ̀ o
+s1_greet_002	Ṣé àlàáfíà ni ẹ wà?
+s1_greet_003	Ẹ kú òwúrọ̀, bàbá mi
+s1_greet_004	Ẹ kú àárọ̀, ìyá mi
+s1_greet_005	Báwo ni ilé?
+s1_greet_006	Ṣé ẹ sùn dáadáa?
+s1_greet_007	Ṣé o jí dáadáa?
+s1_greet_008	Kí ni àwọn ọmọ ń ṣe?
+s1_greet_009	Ẹ kú ojúmọ́
+s1_greet_010	Olúwa a bọ̀ yín lójú
+s1_greet_011	Ire ayọ̀ ni a ó fi rí yín
+s1_greet_012	Ẹ kú ìpalẹ̀mọ́ iṣẹ́
+s1_greet_013	Káàárọ̀ ọ̀rẹ́ mi
+s1_greet_014	Ṣé kò sí nǹkan?
+s1_greet_015	Àlàáfíà ni mo bá yín
+s1_greet_016	Ẹ kú ìlera
+s1_greet_017	Báwo ni iṣẹ́ òwúrọ̀?
+s1_greet_018	Ẹ jẹ́ kí á bẹ̀rẹ̀ ọjọ́ pẹ̀lú ayọ̀
+s1_greet_019	Ojúmọ́ rere ni fún wa
+s1_greet_020	Ẹ máa gbádùn òwúrọ̀ yín
+s1_greet_021	Ṣé ẹ ti jẹun àárọ̀?
+s1_greet_022	Mo nírètí pé ọjọ́ yín yóò dára
+s1_greet_023	Ẹ kú ìtọ́jú ilé
+s1_greet_024	Kí Ọlọ́run ṣọ́ wa lónìí
+s1_greet_025	Àárọ̀ yín á san yín
+s1_greet_026	Ẹ káàsán o
+s1_greet_027	Ẹ kú ọ̀sán
+s1_greet_028	Báwo ni iṣẹ́ ń lọ?
+s1_greet_029	Ẹ kú ooru
+s1_greet_030	Ṣé ẹ ń gbádùn ọ̀sán yín?
+s1_greet_031	Ẹ pẹ̀lẹ́ o, ẹ kú iṣẹ́
+s1_greet_032	Ṣé ebi ń pa yín?
+s1_greet_033	Ẹ wá jẹun ọ̀sán
+s1_greet_034	Oòrùn mú gan-an lónìí
+s1_greet_035	Ẹ kú ìjókòó
+s1_greet_036	Ẹ kú iṣẹ́ agbára
+s1_greet_037	Ṣé ẹ ti sinmi díẹ̀?
+s1_greet_038	Ẹ má ṣe wàhálà ara yín
+s1_greet_039	Ọ̀sán yìí yóò dára
+s1_greet_040	Ẹ kú ìdúró
+s1_greet_041	Ẹ kú ìrọ̀lẹ́
+s1_greet_042	Ẹ káalẹ́ o
+s1_greet_043	Ṣé ẹ ti dé ilé?
+s1_greet_044	Ẹ kú àbọ̀
+s1_greet_045	Báwo ni ọjọ́ yín rí?
+s1_greet_046	Ṣé kò sí wàhálà lójú ọ̀nà?
+s1_greet_047	Ẹ bọ́ sínú ilé
+s1_greet_048	Ẹ lọ wẹ̀ kí ẹ sinmi
+s1_greet_049	Oúnjẹ alẹ́ ti késẹ́
+s1_greet_050	Ẹ kú òru
+s1_greet_051	Ó dí àárọ̀
+s1_greet_052	Ẹ sùn dáadáa
+s1_greet_053	Kí Ọlọ́run jí wa ní àlàáfíà
+s1_greet_054	Ẹ má jẹ́ kí ẹfọn jẹ yín
+s1_greet_055	Àlá ayọ̀ ni kí ẹ lá
+s1_greet_056	Ẹ kú oríire!
+s1_greet_057	Inú mi dùn fún yín
+s1_greet_058	Ẹ kú ìgbéyàwó
+s1_greet_059	Ẹ kú ọjọ́ ìbí
+s1_greet_060	Ọlọ́run a dá àwọn ọmọ sí
+s1_greet_061	Ẹ kú ayẹyẹ
+s1_greet_062	Ẹ kú ọdún
+s1_greet_063	Ẹ kú ọ̀fọ̀
+s1_greet_064	Ẹ kú ará fẹ́rakù
+s1_greet_065	Ọlọ́run a tù yín nínú
+s1_greet_066	Ẹ kú ìwòsàn
+s1_greet_067	Pẹ̀lẹ́, ara yóò yá
+s1_greet_068	Ẹ kú ewú ọmọ
+s1_greet_069	A kú oríire barakú
+s1_greet_070	Ẹ kú ilé kíkọ́
+s1_greet_071	Ẹ kú ìrìn
+s1_greet_072	Ẹ kú ewu ọ̀nà
+s1_greet_073	Ẹ rọra o
+s1_greet_074	Ẹ pẹ̀lẹ́ ìyá
+s1_greet_075	Agba yín á dálẹ́
+s1_greet_076	Kábíyèsí o
+s1_greet_077	Ẹ kú ìjọba
+s1_greet_078	Mò ń júbà o
+s1_greet_079	Ẹ jọ̀wọ́, ẹ gba mi láàyè
+s1_greet_080	Ẹ ṣáànú mi
+s1_greet_081	Mo dúpẹ́ lọ́wọ́ yín
+s1_greet_082	A dúpẹ́ púpọ̀
+s1_greet_083	Kò tọ́pẹ́
+s1_greet_084	Ẹ má bínú sí mi
+s1_greet_085	Mo tọrọ gáfárà
+s1_greet_086	Ṣé mo lè wọlé?
+s1_greet_087	Ẹ wọlé wá
+s1_greet_088	Ẹ jókòó sínú àga
+s1_greet_089	Ẹ máa lọ ní àlàáfíà
+s1_greet_090	A ó pàdé láìpẹ́
+s1_greet_091	Mo gbàdúrà fún ẹ
+s1_greet_092	Ṣé ẹ nílò ìrànlọ́wọ́?
+s1_greet_093	Ta ni ẹ ń wá?
+s1_greet_094	Mo wá kí yín ni
+s1_greet_095	Inú mi dùn láti rí ẹ
+s1_greet_096	Ọjọ́ pẹ́ tí a ti ríra
+s1_greet_097	Ṣé ẹ wà nílé?
+s1_greet_098	Bẹ́ẹ̀ni, mo wà nílé
+s1_greet_099	Rárá, mi ò sí nílé
+s1_greet_100	Ẹ jẹ́ ká sọ̀rọ̀
+s1_greet_101	Mo ní ìròyìn ayọ̀
+s1_greet_102	Etí mi ń gbọ́ yín
+s1_greet_103	Ẹ máa ro rere
+s1_greet_104	Ọ̀nà á là
+s1_greet_105	Ẹ kú ìmúrasílẹ̀
+s1_greet_106	A kò ní fi ibi san ore
+s1_greet_107	A ó jẹun pọ̀
+s1_greet_108	Ẹ kú ìnáwó
+s1_greet_109	Ọlọ́run a wà pẹ̀lú wa
+s1_greet_110	Ẹ ṣeun o, ọ̀rẹ́ mi
+s1_greet_111	Ẹ kò ní rí ìjàbá
+s1_greet_112	Àwọn ọmọ ilé ńkọ́?
+s1_greet_113	Wọ́n wà dáadáa
+s1_greet_114	Mo kí gbogbo ilé
+s1_greet_115	Ẹ gbé mi lárugẹ
+s1_greet_116	Mo mọrírì rẹ
+s1_greet_117	Ẹ jọ̀wọ́, ẹ dáríjì mi
+s1_greet_118	Kò burú
+s1_greet_119	Ó dára
+s1_greet_120	Ó dìgbà
+s1_home_001	Mo wọlé sínú yàrá
+s1_home_002	Ilé ìdáná wa mọ́ tónítóní
+s1_home_003	Mo lọ sí balùwẹ̀ láti wẹ̀
+s1_home_004	Yàrá ìjókòó náà tóbi
+s1_home_005	Mo jókòó sí ọ̀dẹ̀dẹ̀
+s1_home_006	Mo jí ní àárọ̀ kánkán ṣáájú gbogbo ènìyàn
+s1_home_007	Ariwo ìgboro gbé mi jí
+s1_home_008	Mo gbàdúrà kí n tó bẹ̀rẹ̀ ọjọ́ mi
+s1_home_009	Omi tútù ni mo fi wẹ̀ ní òwúrọ̀
+s1_home_010	Mo wẹ̀ yára yára nítorí pé mo ń yára
+s1_home_011	Mo bu ehín, mo sì fọ ahọn mi mọ́
+s1_home_012	Mo fi òróró sí orí mi kí irun má gbẹ
+s1_home_013	Mo wọ aṣọ mi, mo sì di bàtà mi
+s1_home_014	Bàbá ti jí ṣáájú kí àárọ̀ tó mọ́
+s1_home_015	Màmá ń tan iná ìdáná ní àárọ̀ kánkán
+s1_home_016	Oúnjẹ àárọ̀ ti ṣetan, ẹ wá jẹ
+s1_home_017	A jẹ àkàrà àti ogi ní àárọ̀
+s1_home_018	Mo máa ń mu tì ní àárọ̀ ṣáájú iṣẹ́
+s1_home_019	Àwọn ọmọ tún sùn, mi ò gbé wọn jí
+s1_home_020	Mo mu omi gbígbóná kí n tó jẹun
+s1_home_021	Ẹyẹ ń kọrin lóde, ọ̀sán ń mọ́
+s1_home_022	Wọ́n ń rọ mí láti jí, mi ò fẹ́
+s1_home_023	Mo ń wá ìgò omi mi tí mo fi ṣáájú sùn
+s1_home_024	Bọ́ọ̀sì ọmọ ti dé, ẹ yára jáde
+s1_home_025	Mo múra tán, mo ń dúró de àwọn ẹlòmíràn
+s1_home_026	Igi ẹyẹ kọrin jade, ọjọ́ dára
+s1_home_027	Mo wẹ ojú mi mọ́ pẹ̀lú omi tutù
+s1_home_028	Mo gbẹ ojú mi pẹ̀lú àṣọ mimọ́
+s1_home_029	Mo ṣàwárí pé omi kò sí mọ́, owó ni ìgbọ̀nsẹ̀
+s1_home_030	Ìgbẹ́ ìdọ̀tí kún, ẹ gbé e jáde kí ẹ tó ṣe nǹkan
+s1_home_031	Mo jí mo sì rí oorun tí ó mọ́
+s1_home_032	Ọjọ́ ojò ni lóni, kò dára fún iṣẹ́
+s1_home_033	Ojò ń rọ̀ lápápọ̀, a kò lè jáde
+s1_home_034	Màmá gbé ìgbá omi sórí orí rẹ̀ lọ sí ọjà
+s1_home_035	Mo kọ̀wé àkọsílẹ̀ àárọ̀ mi kí n tó jáde
+s1_home_036	Mo gbàgbé bàtà mi, mo padà wálé rè é
+s1_home_037	Ẹ̀fọ̀n gbé mi lálẹ́, orí mi ń gbó
+s1_home_038	Mo jí mo sì rí pé iná ti lọ
+s1_home_039	Ó di àárọ̀, jẹ́nìrétọ̀ ti pa
+s1_home_040	Mo ń wò ọjọ́ wò, kò rẹ̀wẹ̀sì rárá
+s1_home_041	Mo fẹ́ gba ilẹ̀
+s1_home_042	Fọ àwo yẹn kí o tó lò ó
+s1_home_043	Mo nílò ọ̀bẹ láti gé ẹran
+s1_home_044	Mo fẹ́ lọ ilọ ata
+s1_home_045	A ń sè oúnjẹ alẹ́
+s1_home_046	Mo ń dín ẹja nínú epo pupa
+s1_home_047	Ìkòkò obẹ̀ ń gbóná lórí ẹrọ gáàsì
+s1_home_048	Ìrú ń rùn dáadáa, obẹ̀ ó dára
+s1_home_049	Mo gbẹ́ ẹfọ́ ṣáájú kí n tó bẹ̀rẹ̀ sísè
+s1_home_050	Ata yìí gbóná púpọ̀, ẹ jọ̀wọ́ má fi ọwọ́ pa ojú
+s1_home_051	Mo lọ ilọ ata lẹ́gbẹ̀ ọmọbìnrin mi
+s1_home_052	Ẹran ti gbóná tó, ó ti jẹ
+s1_home_053	Fi omi sínú ìkòkò kí oúnjẹ má jó
+s1_home_054	Obẹ̀ egúsí ni mo ń ṣe fún alẹ́ lóni
+s1_home_055	Epo pupa ti tán, à bá ra mìíràn
+s1_home_056	Mo fi ìrú sínú obẹ̀ díẹ̀ díẹ̀
+s1_home_057	Iyán dára tán, ó tí níkọ́
+s1_home_058	Màmá ń gbẹ̀ iyán fún wa nínú odó
+s1_home_059	A ń sè àmàlà àti obẹ̀ gbẹ̀gìrì fún alẹ́
+s1_home_060	Obẹ̀ ẹ̀fọ́ rírò ń rùn dáadáa nínú ilé
+s1_home_061	Kò sí ata nínú ilé, ẹ lọ ra ní ìta
+s1_home_062	Màmá fi ẹ̀gbọ̀ wẹ́wẹ́ sínú obẹ̀
+s1_home_063	Ẹ jẹ́ kí oúnjẹ gbóná kí a tó jẹ, kò dára pé tútù
+s1_home_064	Ẹrọ gáàsì kò fún mọ́, gáàsì ti tán
+s1_home_065	A máa ń sè lórí ẹrọ igi nígbà tí gáàsì bá tán
+s1_home_066	Ṣíbí igi ni mo fẹ́ rú obẹ̀ pẹ̀lú
+s1_home_067	Mo gbọ́dọ̀ ra ìyọ̀ tuntun, èyí ti tán pátápátá
+s1_home_068	A ń dín àkàrà fún àárọ̀ ọmọ
+s1_home_069	Mo ṣe ìdáná, epo tí mo fi gbóná
+s1_home_070	Ìkòkò yẹn dọ̀tí jù, fi ọṣẹ fọ mọ́
+s1_home_071	Mo fọ ẹ̀wà kí n tó gbẹ̀ e
+s1_home_072	Obẹ̀ àdìẹ ni wọ́n fẹ́ jẹ lóni
+s1_home_073	Mo gé ewébẹ̀ kéékéé fún obẹ̀
+s1_home_074	Ogèdè ògòdò ṣe dáadáa fún pọ̀njọ̀
+s1_home_075	A fi ọbẹ̀ omi tó ṣe àgbàdo yẹn
+s1_home_076	Màmá ń yọ egungun kúrò nínú ẹja fún ọmọ kékeré
+s1_home_077	Mo fi àkàrà kún ìgbá fún àárọ̀
+s1_home_078	Àgbàdo gbígbóná jẹ ohun tí mo fẹ́ràn jù
+s1_home_079	Obẹ̀ ẹ̀fọ́ yìí ní ẹran tó pọ̀
+s1_home_080	Gáàsì mi ti tán ní aago mẹ́fà àárọ̀
+s1_home_081	Àgbàlá wa kún fún ewé
+s1_home_082	A ní ilé ìgbọ̀nsẹ̀ méjì nínú àgbàlá
+s1_home_083	Tan tẹlifíṣàn kí n wo ìwòsàn
+s1_home_084	Mo fi aṣọ sí inú àpótí aṣọ
+s1_home_085	Aṣọ ìbora yìí nipọn jù fún ooru
+s1_home_086	Mo tẹ́ ẹní sílẹ̀ fún ọmọ
+s1_home_087	Àwòrán tuntun wà lára ògiri yàrá
+s1_home_088	Mo ra àga tuntun, ó jókòó rọ̀
+s1_home_089	Ibùsùn mi rọ̀ dáadáa, mo nífẹ̀ẹ́ sùn níbẹ̀
+s1_home_090	Mo ń kùn ilé náà lárà ní ìrọ̀lẹ́
+s1_home_091	Ẹran àgùntàn ni mo ra fún àjọyọ̀
+s1_home_092	Bẹ́ẹ̀ ni a ń fi ogèdè se pọ̀njọ̀ ní ìlú wa
+s1_home_093	Mo fọ ìkòkò àgbàdo jẹ fún àárọ̀
+s1_home_094	Mo fi epo sínú ẹ̀jẹ̀ kí ó má kó
+s1_home_095	Mo bọ ọmọ lára láìsọ̀rọ̀
+s1_home_096	Ipanu kékeré wà nínú àpótí, ẹ jẹ
+s1_home_097	Ọmọ mi fẹ́ jẹ àgbàdo nìkan, kò fẹ́ ohun èlòmíràn
+s1_home_098	Ebi ń pa mí gidigidi, kín lẹ́ sè?
+s1_home_099	Ẹbà pẹ̀lú obẹ̀ ẹ̀fọ́ ni mo fẹ́ jẹ alẹ́
+s1_home_100	A dúpẹ́ fún oúnjẹ tí a jẹ
+s1_home_101	A jókòó pọ̀ jẹun, kò sí ẹni tó jẹ ní yàrá rẹ̀
+s1_home_102	Ọmọ yìí kò fẹ́ jẹun rárá lóni
+s1_home_103	Jẹun kí o tó lọ, ọ̀nà jìnnà, àìjẹun ò dára
+s1_home_104	Oúnjẹ yìí dára jù, ẹni tó ṣè é mọ ìṣẹ́
+s1_home_105	Mo jẹ títí tó fi pọn mi dáadáa
+s1_home_106	Kò sí nǹkan tó dára bí obẹ̀ tí ó gbóná lẹ́yìn ìṣẹ́
+s1_home_107	Ẹja nínú obẹ̀ yẹn gún mi lẹ́nu, mo fẹ́rẹ̀ gún
+s1_home_108	Omi jẹ́ nǹkan tó ṣe pàtàkì fún ara ènìyàn
+s1_home_109	Oúnjẹ àárọ̀ kò gbọ́dọ̀ jẹ ohun tó wúwo jù
+s1_home_110	Màmá ń jẹun dáná, ó ń gbádùn gbogbo ọrọ̀ rẹ̀
+s1_home_111	Ẹja tí a ra ní ọjà lóni dára jù ti tẹlẹ̀
+s1_home_112	Ọ̀gẹ̀dẹ̀ ogede jẹ ohun tí mo fẹ́ràn lẹ́yìn iyán
+s1_home_113	Mo fún ọmọ mi ní ẹ̀pà láti jẹ kí ó dúró
+s1_home_114	A jẹ àgbàdo pẹ̀lú ọ̀gẹ̀dẹ̀ ogede ní alẹ́, ó dára
+s1_home_115	Bẹ̀rẹ̀ sí jẹ ṣáájú kí oúnjẹ bá tutù, ó ò dára
+s1_home_116	Omi ìbẹ̀rẹ̀ jẹ ohun tí a ń pọ̀n àlejò ní ilé wa
+s1_home_117	Ọ̀bẹ̀ yìí ní ọ̀gbọ̀rọ̀ tó pọ̀ jù, ó túká
+s1_home_118	Ilé wa, gbogbo wa máa ń jẹun papọ̀ ní alẹ́
+s1_home_119	Ẹran malu ni mo fẹ́ jẹ lóni, kò sí àgùntàn
+s1_home_120	Obẹ̀ tí o ṣe gún mi lẹ́nu, ata púpọ̀ jù
+s1_home_121	Mo fẹ́ jẹ ẹran mẹ́ta, má fún mi ní kan péré
+s1_home_122	Ọmọ yìí jẹ bí ojó, kò sọ ẹran rẹ̀ sílẹ̀
+s1_home_123	Màmá fi àpáta àgbàdo bọ ọ̀gbọ̀
+s1_home_124	Mo mu omi tó tó lẹ́yìn oúnjẹ
+s1_home_125	Ẹ má jẹun ní dúdú, ẹ tú iná
+s1_home_126	Obẹ̀ tó kù yìí fún owó alẹ́ ọ̀la
+s1_home_127	Mo fi omi ṣan ọwọ́ mi ṣáájú kí n tó jẹun
+s1_home_128	Oúnjẹ tó kù lẹ́yìn ìjẹun, a kò sọ nù
+s1_home_129	Mo tẹ̀ mọlẹ̀ kí n tó jẹun, mo ṣeun fún Ọlọ́run
+s1_home_130	Ọmọ mi fẹ́ràn pẹlẹbẹ ìgbín, ó jẹ ẹ gún
+s1_home_131	Àgbọ̀n ìyẹ̀ ni mo fi gbé oúnjẹ lọ sí ọkọ mi
+s1_home_132	Ọkọ mi ń dúpẹ́ pé mo rántí rẹ̀ pẹ̀lú oúnjẹ
+s1_home_133	Mo jẹ ẹ̀wà alẹ́, inú mi dára
+s1_home_134	Abẹlẹ̀ pẹ̀lú ẹwà jẹ oúnjẹ ìlú wa
+s1_home_135	A ti jẹun tán, ẹ jọ̀wọ́ fọ àwo
+s1_home_136	Mo fọ ọwọ́ mi, mo sì jókòó sí ìsinmi
+s1_home_137	Ẹran tó wà nínú fírídìgì ti tutù jù, ẹ gbóná a
+s1_home_138	Omi àgbàdo ni ọmọ mi ń fẹ́ mu
+s1_home_139	Ẹ jẹ́ kí a má jẹun kí oúnjẹ bá ṣetan
+s1_home_140	Mo jẹ díẹ̀ péré, inú mi kò tẹ́, ebi ṣì ń pa mí
+s1_home_141	Màmá fi ọ̀gẹ̀dẹ̀ ogede dín pọ̀njọ̀ pẹ̀lú ẹ̀wà
+s1_home_142	Mo mú àpọ̀n sínú, obẹ̀ ó gbóná tó
+s1_home_143	Obẹ̀ ọkà ni a ń jẹ ní ìlú mi
+s1_home_144	Mo ra egusi tuntun ní ọjà, yóò dára fún obẹ̀
+s1_home_145	A fi ogi tútù gbé ọmọ ru, ó sùn
+s1_home_146	Oúnjẹ ọsan kà pàtàkì nínú ilé wa
+s1_home_147	Mo jẹun bẹ́ẹ̀ ni mo rántí pé mo gbàgbé nǹkan
+s1_home_148	Ẹ dúrò kí n tó pín oúnjẹ fún gbogbo wa
+s1_home_149	Àwọn ọmọ kì í máa wà nígbà tí a bá ń pín oúnjẹ
+s1_home_150	Mo jẹun mo sùn, owúrọ̀ ni mo wú sí
+s1_home_151	Oúnjẹ mẹ́ta ló yẹ ní ọjọ́ kan
+s1_home_152	Ọjọ́ kan ni mo padà jẹun ní àárọ̀, ọsan, àti alẹ́
+s1_home_153	Kò sí ohun bí oúnjẹ tí a ṣe nílé, oúnjẹ ọjà jẹ èkejì
+s1_home_154	Mo nílò igi ìjẹun tuntun, èyí ti fọ́
+s1_home_155	Ẹ jọ̀wọ́ má jẹun ní ìta, wá jẹ nínú ilé
+s1_home_156	Mo mú oúnjẹ mi padà sínú firiji
+s1_home_157	Ẹ máa gbádùn oúnjẹ yìí, mo ṣe rẹ̀ pẹ̀lú ọkàn mi
+s1_home_158	Ọ̀bẹ̀ tó kù lẹ́nu mi, mo fi sínú fírídìgì
+s1_home_159	A fi epo agbon ṣe oúnjẹ yìí, ó dára fún ara
+s1_home_160	Àárọ̀ ni wọ́n jẹ ẹ̀wà nínú ilé yìí
+s1_home_161	Mo ti parí iṣẹ́ ilé mi tán
+s1_home_162	Mo gbá ilé náà mọ́ tán ṣáájú àárọ̀
+s1_home_163	Mo wẹ ilẹ̀ pẹ̀lú ọṣẹ àti omi ìṣan
+s1_home_164	Aṣọ gbígbẹ mi ti gba sí tán
+s1_home_165	Mo kó aṣọ tí ó gbẹ kúrò lọ́dẹ ṣáájú ojò
+s1_home_166	Ìkòkò yìí dọ̀tí pátápátá, fi ọṣẹ fọ mọ́
+s1_home_167	Wọ́n ti gbá àgbàlá tán
+s1_home_168	Mo fọ fèrèsé pẹ̀lú omi àti àṣọ gbígbẹ
+s1_home_169	Ẹ jọ̀wọ́ má tẹ bọ̀bọ̀ lórí ilẹ̀ tí mo ṣẹ̀ṣẹ̀ fọ
+s1_home_170	Màmá ń ṣèdájọ́ iṣẹ́ ilé fún gbogbo wa
+s1_home_171	Ẹlòmíràn yóò gba, ẹlòmíràn yóò fọ àwo
+s1_home_172	Mo gé ewé oko tó ti gbòòrò nínú àgbàlá
+s1_home_173	Mo yọ eruku kúrò lórí gbogbo àga nínú yàrá
+s1_home_174	Ìgò omi ti ṣubú ó sì fọ́ sínú yàrá
+s1_home_175	Ihò wà lórí ògiri, a gbọ́dọ̀ tún un ṣe ṣáájú ojò
+s1_home_176	Mo tọ́jú ẹrọ mi dáadáa kí ó má bàjẹ́ yára
+s1_home_177	Ilé yìí nílò àwọ̀ tuntun, àwọ̀ tẹ́lẹ̀ ti gbó
+s1_home_178	Ẹ̀mọ́ àpáta ti jẹ igi tẹtẹ, a gbọ́dọ̀ mú e
+s1_home_179	Mo fi amo tún ògiri tó ti gbó ṣe
+s1_home_180	Fèrèsé yẹn kò ṣí mọ́, àgbẹ̀dẹ̀ ni a ń pè
+s1_home_181	Ọwọ́ ìlẹ̀kùn ti ṣubú, a gbọ́dọ̀ rà tuntun
+s1_home_182	Àkọ̀ ìlẹ̀kùn ní ìsàlẹ̀ jẹ, omi máa ń wọlé nígbà ojò
+s1_home_183	Ẹrọ atẹ̀gùn yìí kò ṣiṣẹ́ mọ́
+s1_home_184	A gbọ́dọ̀ ra tọ̀ọ̀bù tuntun, èyí ti bàjẹ́
+s1_home_185	Ẹ̀rọ amúlétutù ń ṣàn omi púpọ̀ lóde
+s1_home_186	Mo pe ògbólógbò ṣiṣẹ́ ẹ̀rọ, fírídìgì ti bàjẹ́
+s1_home_187	Owó ìtúnṣe ilé ti pọ̀ jù lóṣù yìí
+s1_home_188	Eégún òrùlé ti gbó, ojò ń wọ̀ wọlé
+s1_home_189	Mo gba igbó ní ẹ̀yìn ilé, ó mọ́
+s1_home_190	Ìdọ̀tí náà kún, ẹ gbé e wọ sínú apo ìdọ̀tí
+s1_home_191	Mo ná omi fún àgbàlá kí ewé tó gbẹ
+s1_home_192	Aṣọ tí a máa ń fi wẹ ilẹ̀ ti bàjẹ́, a gbọ́dọ̀ ra tuntun
+s1_home_193	Mo ra ọṣẹ tuntun àti kankan fún ilé
+s1_home_194	Kẹmíkà tí a fi pa àwọn kòkòrò gbígbóná
+s1_home_195	Mo wọ àpòsùn bàtà ṣáájú kí n tó gbá
+s1_home_196	Omi ojò tó kún sínú ìgbà wà nínú àgbàlá
+s1_home_197	Àgbàlá yìí kún fún ahùn àti ìgbín
+s1_home_198	Mo fi aṣọ ifọsọ fọ àwo nígbà tí kankan kò sí
+s1_home_199	Mo wọ ibọ̀wọ́ ìgbọ̀nsẹ̀ kí n tó fọ ìgbọ̀nsẹ̀
+s1_home_200	Ìgbọ̀nsẹ̀ náà mọ́ tán, ó rùn dáadáa
+s1_home_201	Mo da omi kẹmíkà sínú ìgbọ̀nsẹ̀ kí kòkòrò má wọ
+s1_home_202	Ẹ má gbàgbé fọ àwọn ìgbá omi tó wà ní balùwẹ̀
+s1_home_203	Mo fi kankan fọ ogiri balùwẹ̀, ó mọ́
+s1_home_204	Àwọn ọmọ pín iṣẹ́ ilé, gbogbo wa ṣe ara wa
+s1_home_205	Mo tún ilẹ̀ ṣe lẹ́yìn tí omi ojò bà á jẹ
+s1_home_206	Ẹ máa fi bọọ̀tù sínú apo pẹ̀lú ìdọ̀tí
+s1_home_207	Ilé wa mọ́, kòsí ìdòtí níbí
+s1_home_208	Mo fi omi tuntun mọ fèrèsé, ó tan
+s1_home_209	Mo yan ọjọ́ mẹ́ta fún fọ aṣọ nínú ọ̀sẹ̀
+s1_home_210	Omi tó wà nínú ìgbà fún aṣọ fìfọ́ ti ṣetan
+s1_home_211	NEPA ti gba iná wọn padà lẹ́ẹ̀kan si
+s1_home_212	Jẹ́nìrétọ̀ ń jẹ epo púpọ̀ jù, a gbọ́dọ̀ dín e nù
+s1_home_213	Jẹ́nìrétọ̀ kò fà mọ́, kò tíì gbóná
+s1_home_214	A gbọ́dọ̀ pèsè epo ṣáájú kí alẹ́ tó dé
+s1_home_215	Iná ti padà! Ẹ yára pa jẹ́nìrétọ̀ kí a má fi owó ṣòfò!
+s1_home_216	Jẹ́nìrétọ̀ ń ṣe ariwo tó ń dá àwọn aládùúgbò jẹ
+s1_home_217	Wọ́n gé iná wa nítorí owó tí a kò san
+s1_home_218	Mo ti san owó NEPA fún oṣù mẹ́ta
+s1_home_219	Ìnvátà wa ti kún tán, iná rẹ̀ máa ń wà
+s1_home_220	Batiri ìnvátà wa ti bàjẹ́, kò gba iná mọ́
+s1_home_221	NEPA kò ní irú ojú tí yóò fi wo wa
+s1_home_222	Iná máa ń wà fún wákàtí kan péré ní ọjọ́ mẹ́ta
+s1_home_223	Ẹ jẹ́ kí a lo jẹ́nìrétọ̀ ní alẹ́ kúlẹ̀ péré, kì í ṣe gbogbo ọjọ́
+s1_home_224	Mo gbé epo sínú gallon àárọ̀ kánkán
+s1_home_225	Jẹ́nìrétọ̀ wà níta, ariwo rẹ̀ kò gbọdọ̀ dé inú
+s1_home_226	A gbé jẹ́nìrétọ̀ pa nígbà tí owó epo tó
+s1_home_227	Àmúlétutù ń jẹ iná púpọ̀ jù, jẹ́nìrétọ̀ máa ń gbóná
+s1_home_228	Owó iná ti pọ̀ jù, NEPA kò ń rọ̀ wọlé
+s1_home_229	Mo máa ń san owó iná ní ìbẹ̀rẹ̀ oṣù
+s1_home_230	Ẹrọ ìmọ́lẹ̀ wa fà lẹ́yìn ìgbà tí ojò rọ̀
+s1_home_231	Mo pa àmúlétutù kí n tó sùn
+s1_home_232	A ń lo iná NEPA àti jẹ́nìrétọ̀ ní alẹ́ yìí
+s1_home_233	Ẹrọ ìmọ́lẹ̀ ti pé ó pé, àwọn ẹ̀yà rẹ̀ ti gbó
+s1_home_234	Mo ra epo ìmọ́lẹ̀ mẹ́rin ní ìdúnjóbé
+s1_home_235	Àti wípé iná jẹ́ iṣòro tó tóbi ní Nàìjíríà
+s1_home_236	Ẹ fi iná pa kí epo má jẹ
+s1_home_237	Atupa àkísà ni a ń fi fún ọmọ tí ó bá fẹ́ ka ìwé
+s1_home_238	Àbẹ́là ń ran mi lọ́wọ́ nígbà tí iná bá lọ
+s1_home_239	Ẹ ra baatiri kí àmúlétutù ba lè tutù si
+s1_home_240	Aago tí ń fún ìmọ́lẹ̀ ìsọjáde ti bàjẹ́
+s1_home_241	Owó ìtúnṣe jẹ́nìrétọ̀ jẹ àárọ̀ mí
+s1_home_242	Ẹ má gbàgbé tú epo nínú ẹrọ ìmọ́lẹ̀ kí ó to tán
+s1_home_243	Jẹ́nìrétọ̀ ń gbóná, má ṣe wà nítòsí rẹ̀
+s1_home_244	A gbé jẹ́nìrétọ̀ sí ẹhin ilé kí eefín má wọlé
+s1_home_245	Ẹ pa àmúlétutù tí a kò ń lo, iná ń jẹ
+s1_home_246	Iná díẹ̀ péré ni a ń gbà fún oṣù mẹ́rin
+s1_home_247	Ẹ bọ̀ wọn wò, kò sí owó NEPA
+s1_home_248	Jẹ́nìrétọ̀ tuntun yìí dára jù, ó tútù ótú dákẹ́
+s1_home_249	Ẹ jọ̀wọ́ ṣayẹwo epo ṣáájú kí ẹ to sùn
+s1_home_250	Àwọn orílẹ̀ èdè míràn kò mọ ìlòkulo jẹ́nìrétọ̀
+s1_home_251	Omi kò sí nínú tọ̀ọ̀bù lẹ́ẹ̀kan si
+s1_home_252	Mo gbé omi kúrò nínú kànga pẹ̀lú garawa
+s1_home_253	Bọ́ọ́hoò ti bàjẹ́ lẹ́ẹ̀kan si, ẹ jọ̀wọ́
+s1_home_254	Tánkà omi ń bọ̀, ẹ yára ṣetan pẹ̀lú àwọn ìgbá
+s1_home_255	A ti kún gbogbo àwọn ìgbá àti àgbọ̀n omi
+s1_home_256	Omi tí a tọ́jú ti tán pátápátá
+s1_home_257	Ẹ máa fipamọ́ omi, kò pọ̀ ní agbègbè yìí
+s1_home_258	Omi yìí kò mọ́, kò yẹ kí a mu rárá
+s1_home_259	Mo fi káún yọ eruku kúrò nínú omi kànga
+s1_home_260	Omi kànga tútù dára fún ooru, a ń gbádùn rẹ̀
+s1_home_261	Ojò rọ̀, a kó omi sínú garawa àti àgbọ̀n
+s1_home_262	Paipu omi ti fọ́, omi ń jáde pátápátá
+s1_home_263	A gbọ́dọ̀ pe amódi fún paipu ti bàjẹ́
+s1_home_264	Omi ilẹ̀ yìí mọ́ jù ti àwọn ìta, a ń lo rẹ̀
+s1_home_265	Omi àpò tí mo ra ti tán, a gbọ́dọ̀ ra mìíràn
+s1_home_266	Gáàsì wa ti tán nígbà tí a fẹ́ sè
+s1_home_267	Epo kẹrosíìní wọ́n púpọ̀ jù lóṣù yìí
+s1_home_268	Ẹrọ agbègbè ń pariwo, a kò lè sùn
+s1_home_269	Ìdọ̀tí ti kún ní ẹhin, ẹ yára kó
+s1_home_270	Ooru mú nínú ilé pátápátá, àmúlétutù kò ṣiṣẹ́
+s1_home_271	Afẹ́fẹ́ ń fẹ́ dáadáa, ó tutù ẹ
+s1_home_272	Omi ojò ti kún gbogbo kòtò ní àgbàlá
+s1_home_273	Mo fẹ́ gba iná sí fóònù mi
+s1_home_274	Kò sí netiwọ́ọ̀kì rárá, fóònù mi kò ṣiṣẹ́
+s1_home_275	Ilé ń rùn lọ̀nà ìkọlù, a gbọ́dọ̀ wá ohun tó ń ṣe bẹ́ẹ̀
+s1_home_276	Ẹja tó bàjẹ́ nínú fírídìgì ni ó ń jẹ kí ilé rùn
+s1_home_277	Oòrùn dídùn dín fẹ́ kún ilé lẹ́yìn ìgbàsọ́
+s1_home_278	Èkúté wà nínú ilé, a gbọ́dọ̀ fi ohun kan pa á
+s1_home_279	Mo pa ẹfọn mẹ́ta ní ìrọ̀lẹ́ yìí
+s1_home_280	Ilé yìí ti gbó gan-an, àmọ́ a ṣì ń gbé níbẹ̀
+s1_home_281	Àwọn ọmọ ń rán mi létí pé omi ti tán
+s1_home_282	Mo ra ìgò omi àpò mẹ́wàá fún ọ̀sẹ̀
+s1_home_283	A máa ń fipamọ́ omi nínú ìgbá nla
+s1_home_284	Omi bọ́ọ́hoò dára jù ti kànga, ó mọ́ sí
+s1_home_285	Tánkà omi jẹ ìsòró wa níbí, owó rẹ̀ pọ̀
+s1_home_286	Mo ń lo ìmọ̀, kò pọ̀
+s1_home_287	Omi tó wà ní kànga tutù dára fún wẹ̀ alẹ́
+s1_home_288	A fi pàìpù tuntun ṣe omi mọ
+s1_home_289	Omi ojò ni a fi ń fọ mótò àti àgbàlá
+s1_home_290	Ìgbà omi kan bá tán, a máa ń mú ẹlòmíràn fún omi
+s1_home_291	Ọmọ mi kò fẹ́ wọ aṣọ ìwé rẹ̀ ní àárọ̀
+s1_home_292	Mo ń wá bàtà ọmọ, kò sí ibikíbi nínú ilé
+s1_home_293	Àwọn ọmọ ń jà pẹ̀lú ara wọn lẹ́ẹ̀kan si lóni
+s1_home_294	Ẹ máa jà, ẹ ṣe bí àwọn ọmọ ẹ̀gbọ́n àti àbúrò
+s1_home_295	Ọmọ yìí ń hùwà tí kò dára ní ìsẹ̀yìn
+s1_home_296	Bàbá fún ọmọ ní ìtọ́ni fún ìgbà pípẹ́
+s1_home_297	Mo sọ fún ọmọ mi pé kí ó tọ̀ àgbàlagbà lọ́wọ́ dáadáa
+s1_home_298	Ọmọ náà ń sunkún lẹ́yìn tí ó ṣubú ní àgbàlá
+s1_home_299	Jọ̀wọ́ má sunkún, kò bàjẹ́, o kò ríra
+s1_home_300	Àbúrò yìí mọ̀ sí ẹ̀gbọ́n rẹ̀ lọ, ó yà mí lẹ́nu
+s1_home_301	Ọmọ mi ṣẹ̀ṣẹ̀ bẹ̀rẹ̀ sí rìn, ó mú inú mi dùn
+s1_home_302	A máa ń jókòó papọ̀ lẹ́yìn oúnjẹ alẹ́
+s1_home_303	Bàbá ń sọ ìtàn àti ìjìnlẹ̀ fún àwọn ọmọ
+s1_home_304	Màmá ń rọ ọmọ sùn pẹ̀lú orin
+s1_home_305	Àwọn ọmọ kò fẹ́ sùn, wọ́n ń bẹbẹ fún ìṣeré
+s1_home_306	Ọmọ mi ya àwòrán dáadáa, ó wú mi lọ́rí
+s1_home_307	Mo ń kọ́ ọmọ mi bí a ṣe ń sè àti bí a ṣe ń gbá ilé
+s1_home_308	Ọmọ mi mọ̀ bí a ṣe ń fọ abọ́ dáadáa
+s1_home_309	Mo kọ ọmọ mi pé kí a ma fọwọ́ ṣáájú oúnjẹ
+s1_home_310	Ọmọ mi padà wálé lẹ́yìn ìwé, ó rẹ̀wẹ̀sì
+s1_home_311	Mo ṣe àyẹ̀wò iṣẹ́ ilé rẹ̀ ṣáájú kí ó tó jẹun
+s1_home_312	Ó kọ́ iṣẹ́ ilé rẹ̀ tán ṣáájú kí ó tó ṣeré
+s1_home_313	Ọmọ mi fẹ́ jẹun àti ṣeré nìkan, kò fẹ́ ìwé
+s1_home_314	Mo san owó ìwé rẹ̀ tán fún ìmísí rẹ̀
+s1_home_315	Ọkọ mi ń ran ọmọ lọ ṣùwọ̀n ní àgbàlá
+s1_home_316	Ọmọ mi wọn aṣọ tuntun, ó dára jù
+s1_home_317	Mo ra bàtà tuntun fún ọmọ mi nítorí ìmúrasílẹ̀
+s1_home_318	Àwọn ọmọ ń ṣeré bọọ̀lù ní ìta, àìsàn kò pa wọn
+s1_home_319	Ìdílé wa máa ń ṣe àjọyọ̀ ọjọ́ ìbí papọ̀
+s1_home_320	Ọmọ mi ìyá kò gbépo rẹ̀ jẹun ní ọjọ́ yẹn
+s1_home_321	Màmá pé gbogbo ọmọ pọ̀ ṣáájú kí wọ́n tó sùn
+s1_home_322	Ẹ máa fọ ehín, ẹ tọ́jú ara yín
+s1_home_323	Ọmọ ṣubú ní ilé ìwé, ó gbọgbẹ́ díẹ̀
+s1_home_324	Mo kó ọmọ mi lọ sí àgbàlá ìlera
+s1_home_325	Àwọn ọmọ ń jẹ àwọn ẹ̀pà tí a ra ní ọjà
+s1_home_326	Àbúrò mi ń bọ̀ wálé fún ìsinmi
+s1_home_327	Ẹ̀gbọ́n mi dé pẹ̀lú ìdílé rẹ̀
+s1_home_328	Mo pín iṣẹ́ fún àbúrò mi nínú ilé
+s1_home_329	Ẹ̀gbọ́n mi jẹ́ apẹẹrẹ tó dára fún wa gbogbo
+s1_home_330	A papọ̀ ṣe iṣẹ́ ilé, gbogbo wa rí àánú
+s1_home_331	Bàbá fún wa ní owó fún oúnjẹ ṣáájú kí wón tó jáde
+s1_home_332	Màmá sùn tí ó rẹ̀ àárọ̀ jù
+s1_home_333	Ọmọ ìdílé mi dé látọkàn, mo yọ
+s1_home_334	Ìyá mi pè mi ní fóònù láti ilé abúlé
+s1_home_335	Mo rántí baba mi pẹ̀lú ẹ̀kún nígbà tí n bá ri fọ́tò rẹ̀
+s1_home_336	Àwọn àgbàlagbà nílò ìtọ́jú àti ọwọ̀
+s1_home_337	Mo ń tọ́jú àgbàgbà mi nínú ilé
+s1_home_338	Ẹni tó bá tọ́jú àgbàlagbà yóò rí ojú rere
+s1_home_339	Bàbá mi ti dàgbà, ẹsẹ̀ rẹ̀ ń fa
+s1_home_340	Mo fún bàbá mi ní ọ̀págun kí ó lè rìn
+s1_home_341	Ìyá mi máa ń jókòó ní ọ̀dẹ̀dẹ̀ ní ìrọ̀lẹ́
+s1_home_342	Mo jókòó lẹ́gbẹ̀ ìyá mi, a ń sọ̀rọ̀ nígbà pípẹ́
+s1_home_343	Ọkọ mi padà wálé pẹ̀kípẹ̀kí lóni
+s1_home_344	Ìyàwó mi ṣe oúnjẹ alẹ́ tó dára
+s1_home_345	A dúrọ̀ papọ̀ lẹ́yìn ìwọ̀lù alẹ́ ṣáájú kí a tó sùn
+s1_home_346	Emí àtí ọkọ mi, a ń sọ̀rọ̀ nípa ọjọ́ iwájú
+s1_home_347	Ìdílé wa máa ń jókòó papọ̀ ní Ọjọ́ Àìkú
+s1_home_348	Mo fẹ́ràn nígbà tí gbogbo ìdílé wà papọ̀
+s1_home_349	Ìdílé tó bá jọ gbé pọ̀ máa ń rí àánú
+s1_home_350	Kò sí ìdílé tí kò ní ìṣòro, ẹ dúrọ̀ papọ̀
+s1_home_351	Aládùúgbò wa ń rán wa létí pẹ̀lú ìró eró ìbánísọ̀rọ̀
+s1_home_352	A pín omi pẹ̀lú aládùúgbò wa nígbà tí wọ́n nílò
+s1_home_353	Ìdílé tuntun ti gbé wọlé sínú àgbàlá, a kí wọn
+s1_home_354	Ariwo tó wà nínú àgbàlá yìí pọ̀ jù, a kò lè sùn
+s1_home_355	Ẹ jọ̀wọ́ ẹ dín iná rédíò nù, alẹ́ ni
+s1_home_356	Ọmọ aládùúgbò wa ṣubú ó sì gbọgbẹ́ nínú àgbàlá
+s1_home_357	Ẹni kan nínú àgbàlá wa ṣe àjọyọ̀ ìgbéyàwó
+s1_home_358	Wọ́n pín oúnjẹ àjọyọ̀ fún gbogbo wa nínú àgbàlá
+s1_home_359	Ó ya mi lẹ́nu pé ìdílé Adébíṣì ti ní ọmọ tuntun
+s1_home_360	A lọ kí ìyàwó tuntun nínú àgbàlá wa
+s1_home_361	Ẹni tó ń gbé yàrá ìsàlẹ̀ ń kọrin rẹ̀rẹ̀rẹ̀ lòru
+s1_home_362	Ẹni tó wà lókè ń rìn bì ẹni tó ń gbé àgbàdo
+s1_home_363	Ẹ jẹ́ kí a mọ bí a ṣe ń gbé pẹ̀lú ara wọn nínú àgbàlá
+s1_home_364	Aládùúgbò wa jẹ́ olóòótọ́ àti ìtara
+s1_home_365	A máa ń ṣe ìpàdé àgbàlá ní ìbẹ̀rẹ̀ oṣù
+s1_home_366	Ìpàdé àgbàlá wà nípa omi àti ìmọ́tótó
+s1_home_367	A pín owó omi tánkà fún gbogbo yàrá
+s1_home_368	Àgbàlá wa kò mọ́, gbogbo wa ni ó yẹ kí a gbá
+s1_home_369	Ẹni tó ń gbé yàrá ìwájú kò san owó omi rẹ̀
+s1_home_370	A máa ń ṣe ìwènùmó àgbàlá ní ọ̀kọ̀ọ̀kan lẹ́yìn èkejì
+s1_home_371	Mo rin lọ kí aládùúgbò mi wò nígbà tí ó ṣàìsàn
+s1_home_372	Wọ́n mú oúnjẹ wá fún mi nígbà tí n bá ṣàìsàn
+s1_home_373	Aládùúgbò kan ní àgbàlá wa jí ní àárọ̀ kùtùkùtù
+s1_home_374	Ariwo àgbàlá yi ó máa ń di líle ní ìrọ̀lẹ́
+s1_home_375	Mo béèrè nípa àjọyọ̀ tó ń ṣẹlẹ̀ nínú àgbàlá
+s1_home_376	Àgbàlá wa kún fún àwọn ọmọ tó ń ṣeré
+s1_home_377	Ẹni tó ń gbé yàrá ẹ̀yìn fẹ́ gbé jáde
+s1_home_378	Amódi ń wa owó yàrá lóni
+s1_home_379	Owó yàrá ti lọ òkè, amódi gbé e sókè
+s1_home_380	Amódi sọ pé kí a kó jáde ní oṣù kan
+s1_home_381	A ń wá yàrá tuntun nínú agbègbè yìí
+s1_home_382	Ẹ jọ̀wọ́ ẹ máa dé ilé ṣáájú alẹ́ kúlẹ̀
+s1_home_383	A ma ń ti ìlẹ̀kùn àgbàlá ní aago mẹ́wàá alẹ́
+s1_home_384	Tí olè bá wọlé ní alẹ́, a gbọ́dọ̀ ṣọ̀ra
+s1_home_385	Àwọn aládùúgbò gbọ́ pariwo ó jí
+s1_home_386	Olè gbé nǹkan díẹ̀ lọ, wọ́n lé wọn lọ
+s1_home_387	A fi títíìpa tuntun ṣe ìlẹ̀kùn àgbàlá
+s1_home_388	Olùṣọ́ àgbò wà nínú àgbàlá wa
+s1_home_389	A ṣe ìgbéjọ́ fún olè tí a mú
+s1_home_390	Àgbàlá yìí ní àlàáfíà, kò sí ìṣòro
+s1_home_391	Oòrùn ti wọ̀, ó di alẹ́ kékeré
+s1_home_392	A ń jókòó lọ́dẹ ní ìrọ̀lẹ́, ó jẹ àṣà wa
+s1_home_393	Màmá ń gba ìfọkànbalẹ̀ lẹ́yìn iṣẹ́ ọjọ́ rẹ̀
+s1_home_394	Mo ń ka àkọsílẹ̀ mi ṣáájú kí n tó sùn
+s1_home_395	Àwọn ọmọ ti sùn pátápátá, ilé ti dákẹ́
+s1_home_396	Ìró ẹfọn ń bí mi nínú, kò jẹ́ kí n sùn
+s1_home_397	Mo fi àgọ ẹfọn sórí ibùsùn mi ṣáájú sùn
+s1_home_398	Kọ́íìlì ẹfọn kò ṣiṣẹ́ mọ́, ẹfọn ń jẹ mi
+s1_home_399	Bàbá ti padà wálé, oúnjẹ ṣetan fún un
+s1_home_400	Oúnjẹ alẹ́ ṣetan, ẹ jọ̀wọ́ wá jẹ ṣáájú kí ó tó tutù
+s1_home_401	A máa ń gbàdúrà papọ̀ ṣáájú kí a tó sùn
+s1_home_402	Mo wé ọmọ pẹ̀lú aṣọ ìbora kí ó má tutù ní alẹ́
+s1_home_403	Mo ti tiì gbogbo àwọn ilẹ̀kùn àti fèrèsé fún alẹ́
+s1_home_404	Ẹ máa gbára, àárọ̀ ó jẹ ọjọ́ tuntun
+s1_home_405	Mo ń lá àlá tó dára ní alẹ́ yẹn
+s1_home_406	Mo lá àlá ìdẹrùbà, mo ta jí pẹ̀lú ìbẹ̀rù
+s1_home_407	Ó di òru, gbogbo ilé ti dákẹ́
+s1_home_408	Ariwo ìgboro ń ṣe mi léjìlógún lòru
+s1_home_409	Mo ń gbọ́ ìró àjèjì lọ́dẹ, ó ń dẹ́rù bà mí
+s1_home_410	Kò sí nǹkan, ẹranko lásán ni
+s1_home_411	Mo ṣáájú sùn, mo ka ìwé àti gbàdúrà
+s1_home_412	Mo jí ní ìgbà òru, mo gbẹ omi mu
+s1_home_413	Ooru mú mi kúrò nínú ibùsùn ní alẹ́
+s1_home_414	Mo jade ni alẹ́ láti gba afẹ́fẹ́ kékeré
+s1_home_415	Ìtùpọ̀ ọjọ́ yẹn jẹ ohun ìṣòro fún mi
+s1_home_416	Mo sùn bí òkú nígbà tí mo rẹ̀wẹ̀sì
+s1_home_417	Mo wú sí àárọ̀ pẹ̀lú àlàáfíà
+s1_home_418	Alẹ́ kúlẹ̀ ni mo sùn tán lẹ́yìn rírọ lọ
+s1_home_419	Ọmọ mi ń sùn kún kún, kò tíì ji
+s1_home_420	Mo pa iná yàrá kí a tó sùn
+s1_home_421	Mo ṣí fèrèsé díẹ̀ kí afẹ́fẹ́ wọlé ní alẹ́
+s1_home_422	Ó tutù jù ní alẹ́, mo fi aṣọ ìbora ṣe ara mi
+s1_home_423	Màmá jí ní alẹ́ kúlẹ̀ láti ṣayẹ̀wò àwọn ọmọ
+s1_home_424	Ó rí i pé gbogbo wa sùn dáadáa, ó padà sùn
+s1_home_425	Àárọ̀ ń mọ́, àwọn ẹyẹ bẹ̀rẹ̀ sí kọrin
+s1_home_426	Ọjọ́ tuntun wà níwájú wa, ẹ bẹ̀rẹ̀ rẹ̀ pẹ̀lú àánú
+s1_home_427	Mo ji pẹ̀lú ẹ̀rín, ọjọ́ dáadáa ni
+s1_home_428	Ìsinmi alẹ́ dára, ara rẹ dúró pẹ̀lú rẹ̀
+s1_home_429	Tí a bá ṣiṣẹ́ líle, a gbọ́dọ̀ sùn dáadáa
+s1_home_430	Mo ti rẹ̀wẹ̀sì ní ìrọ̀lẹ́, iṣẹ́ ọjọ́ ò rọrùn
+s1_home_431	Mo gbé ẹrù wọlé, mo sì jókòó kí n tó sùn
+s1_home_432	Ó ń jókòó jẹ́jẹ́ ní ìrọ̀lẹ́, ò fẹ́ ṣé nǹkan
+s1_home_433	Ìrọ̀lẹ́ ni àkókò ìfọkànbalẹ̀ nínú ilé wa
+s1_home_434	A máa ń fi àkókò alẹ́ sọ̀rọ̀ ìdílé
+s1_home_435	Ìrọ̀lẹ́ ó dára fún ìsọ̀rọ̀ àti ìjókòó papọ̀
+s1_home_436	Mo gbàdúrà ní alẹ́ kí Ọlọ́run tọ́jú gbogbo wa
+s1_home_437	Pẹ̀pẹ̀ ìjókòó ìrọ̀lẹ́ wa wà ní ọ̀dẹ̀dẹ̀
+s1_home_438	Mo ń wo ìràwọ̀ ní alẹ́, ó dára
+s1_home_439	Oṣùpá ń tàn, alẹ́ yìí ní ìmọ́lẹ̀
+s1_home_440	Mo ji àárọ̀ kùtùkùtù pẹ̀lú àlàáfíà àti ìdúpẹ́
+s1_home_441	Àlejò dé, ẹ yára tọ ilé ṣe
+s1_home_442	A gbọ́dọ̀ fi oúnjẹ lọ àlejò, ìyẹn ni àṣà wa
+s1_home_443	Màmá ń ṣe àbójútó àlejò dáadáa
+s1_home_444	Àlejò yìí ti gbé pẹ̀ jù, ó yẹ kí ó padà
+s1_home_445	A máa ń jẹun pẹ̀lú àlejò wa ṣáájú kí wọ́n tó padà
+s1_home_446	Ẹ jọ̀wọ́ jókòó, má sínú, ilé yìí jẹ́ ti yín
+s1_home_447	Àna wa wọlé síbí, a gbọ́dọ̀ pọ́n wọn le
+s1_home_448	A pọ̀n omi fún àlejò ṣáájú ohun èlòmíràn
+s1_home_449	Bàbá ń bọ̀ àlejò nípa ọjọ́ ìpadàbọ̀ rẹ̀
+s1_home_450	Ẹ máa bọ̀ wá o, ilé yìí ṣí fún yín
+s1_home_451	Mo ṣe oúnjẹ pàtàkì nítorí àlejò
+s1_home_452	Àlejò fẹ́ràn oúnjẹ mi, ó dúpẹ́ pọ̀
+s1_home_453	Mo fi àga tí ó dára jù fún àlejò nítorí ọwọ̀
+s1_home_454	Àlejò ló máa ń jẹ ohun tó dára jù nínú ilé wa
+s1_home_455	A rán àlejò lọ pẹ̀lú nǹkan kékeré fún ọ̀nà
+s1_home_456	Àlejò ti lọ, ilé tutù sí
+s1_home_457	Mo rin pẹ̀lú àlejò sí ìdúnjóbé
+s1_home_458	A gbé ìpele àlejò sínú yàrá tí o mọ́
+s1_home_459	Àlejò sùn nínú yàrá àlejò wa ní alẹ́
+s1_home_460	Mo tọ́jú àlejò mi bí ẹni tó jẹ ẹbí
+s1_home_461	Àlejò pẹ̀lú ọmọ rẹ̀ dé, a pèsè fún gbogbo wọn
+s1_home_462	Mo ṣe ìgbàpadà àlejò pẹ̀lú inú ìdùnnú
+s1_home_463	Mo fún àlejò ni omi ìwẹ̀, ó wẹ̀ ṣáájú oúnjẹ
+s1_home_464	Àlejò mu omi, ó jẹun, ó ṣeun
+s1_home_465	A ń dúpẹ́ fún àlejò tó ṣe ìbẹ̀wò wálé
+s1_home_466	Àlejò ti lọ, ó sọ pé ó yóò padà
+s1_home_467	Ẹ jọ̀wọ́ kí wọn fún mi, n kò sí níbí
+s1_home_468	Mo ran ìkílọ̀ sí ẹbí mi pé mo ń bọ̀
+s1_home_469	Wọ́n mú oúnjẹ wá sínú ìgbá fún àlejò
+s1_home_470	Ó yẹ kí a máa kí àlejò dáadáa, ìyẹn ni ẹ̀wà ìlú
+s1_home_471	Ẹ dide kí àlejò jókòó, kò dára láti jókòó ní iwájú rẹ̀
+s1_home_472	Mo ra bìsíkítì àti ọṣọ̀ fún àlejò kékeré
+s1_home_473	Ó jẹ́ àṣà ilé wa pé a ní kí àlejò jẹun ṣáájú
+s1_home_474	A ń mú oúnjẹ tì lọ sí ilé àlejò wa nígbà ìsinmi
+s1_home_475	Kò sí ọmọlúàbí tí kò ní ẹnu inú fún àlejò
+s1_home_476	Ó sọ pé ó tún wà ní àárọ̀ ìkọjá, mi ò sí ń bẹ̀
+s1_home_477	Ìgbà tí o bá bọ̀ wá, jọ̀wọ́ kọ̀kọ̀ fi ifìránsé ránṣẹ́ sí mi
+s1_home_478	A pé àlejò lọ sí ìpàdé ìdílé wa
+s1_home_479	Ẹ máa tẹ̀síwájú sí ìbẹ̀wò, a máa ń rántí yín
+s1_home_480	Àlejò lọ pẹ̀lú ayọ̀, ìyẹn ni àṣeyọrí ìkíni
+s1_home_481	Ilé la ti ń kọ́ ẹ̀ṣọ́ ròde
+s1_home_482	Kò sí ibi tí ó dàbí ilé, ayé ò gbọdọ̀ ṣe o gbàgbé
+s1_home_483	Ìlé ni ààbò, kò sí ààbò bí ilé
+s1_home_484	Àjọyọ̀ tí ó dára jù ni àjọyọ̀ ilé
+s1_home_485	Ilé ayé ni ilé ẹ̀kọ́, a máa ń kọ́ nínú rẹ̀ dé
+s1_home_486	Ìdílé tó bá jọ gbé pọ̀ máa ń rí àánú Ọlọ́run
+s1_home_487	Kò sí ìdílé tí kò ní ìṣòro, ohun pàtàkì ni ìfaradà
+s1_home_488	Ẹ̀kọ́ tí a bá kọ́ nínú ilé ló máa ń tọ ni lọ ní ìta
+s1_home_489	Ẹni tó bá tọ́jú àgbàlagbà rẹ̀ yóò rí ọjọ́ inú ìdùnnú
+s1_home_490	Ayé ń lọ, a ń tẹ̀lé e, àmọ́ ilé wa ń dúró
+s1_home_491	Ibùgbé dára ni orùn, àmọ́ ilé ni a ń pín
+s1_home_492	Oúnjẹ tí a jẹ papọ̀ dára jù ti ìnikan
+s1_home_493	Ìmọ́tótó jẹ́ apá kan ìgbàgbọ́, jẹ́ kí ilé wa mọ́
+s1_home_494	Ẹ máa jókòó papọ̀, àwọn tó jókòó papọ̀ kò túká
+s1_home_495	A dúpẹ́ fún ibùgbé, kì í ṣe gbogbo ènìyàn ló ni ilé
+s1_home_496	Ẹ máa tọ́jú ilé, ilé yóò tọ́jú yín padà
+s1_home_497	Ilé tó mọ́ ni ara inú ìdùnnú ń gbé
+s1_home_498	A ń kọ́lé tuntun pẹ̀lú owó tí a tọ́jú
+s1_home_499	Ilé náà ófẹ̀, a ń dúpẹ́ fún Ọlọ́run
+s1_home_500	A dúpẹ́ fún gbogbo ohun tí ilé ti fún wa
+s2_act_001	Dìde dúró
+s2_act_002	Jókòó jẹ́jẹ́
+s2_act_003	Wá síbí
+s2_act_004	Lọ síbẹ̀
+s2_act_005	Sáré wá
+s2_act_006	Rìn lọ
+s2_act_007	Fò sókè
+s2_act_008	Bẹ̀rẹ̀ sílẹ̀
+s2_act_009	Dùbúlẹ̀
+s2_act_010	Yí padà
+s2_act_011	Wọlé
+s2_act_012	Jáde
+s2_act_013	Gùn ún
+s2_act_014	Sọ̀kalẹ̀
+s2_act_015	Dúró
+s2_act_016	Tẹ̀síwájú
+s2_act_017	Padà sẹ́yìn
+s2_act_018	Yà sí apá ọ̀tún
+s2_act_019	Yà sí apá òsì
+s2_act_020	Rìn tààrà
+s2_act_021	Mo ń rìn
+s2_act_022	Ó ń sáré
+s2_act_023	Wọn ń jó
+s2_act_024	Mo ń lúwẹ̀ẹ́
+s2_act_025	Ó subú
+s2_act_026	Mo dìde
+s2_act_027	Ó ń rákò
+s2_act_028	Mo ń gbòkè
+s2_act_029	Ó ń bọ̀
+s2_act_030	Mo ti dé
+s2_act_031	Gbé e sókè
+s2_act_032	Gbé e sílẹ̀
+s2_act_033	Tì í síwájú
+s2_act_034	Fà á sẹ́yìn
+s2_act_035	Sọ ọ́ sí mi
+s2_act_036	Gbà á
+s2_act_037	Mu ú
+s2_act_038	Fi sílẹ̀
+s2_act_039	Kó o
+s2_act_040	Tú u
+s2_act_041	Gbé ẹrù náà
+s2_act_042	Fi pamọ́
+s2_act_043	Wá a
+s2_act_044	Rí i
+s2_act_045	Fọ́ ọ
+s2_act_046	Tún un ṣe
+s2_act_047	Ṣí i
+s2_act_048	Dé e
+s2_act_049	Gbe kọ́
+s2_act_050	Wọ̀ ọ́
+s2_act_051	Jọ̀wọ́, ràn mí lọ́wọ́
+s2_act_052	Mo lè gbé e
+s2_act_053	Ó wúwo jù
+s2_act_054	Ó fúyẹ́
+s2_act_055	Fọwọ́ kàn án
+s2_act_056	Má fọwọ́ kàn án
+s2_act_057	Gba bọ́ọ̀lù
+s2_act_058	Lu ilẹ̀kùn
+s2_act_059	Pa ilẹ̀kùn dé
+s2_act_060	Tan fìtílà
+s2_act_061	Bẹ̀rẹ̀ iṣẹ́
+s2_act_062	Parí iṣẹ́
+s2_act_063	Gbìyànjú
+s2_act_064	Kùnà
+s2_act_065	Ṣe àṣeyọrí
+s2_act_066	Ronú
+s2_act_067	Rántí
+s2_act_068	Gbàgbé
+s2_act_069	Kọ́
+s2_act_070	Kọ́ni
+s2_act_071	Kọ̀
+s2_act_072	Gbà
+s2_act_073	Bèrè
+s2_act_074	Dáhùn
+s2_act_075	Pe
+s2_act_076	Kígbe
+s2_act_077	Sọ̀rọ̀
+s2_act_078	Dákẹ́
+s2_act_079	Rẹ́rìn-ín
+s2_act_080	Sunkún
+s2_act_081	Bínú
+s2_act_082	Yọ̀
+s2_act_083	Má bẹ̀rù
+s2_act_084	Fẹ́ràn
+s2_act_085	Kórìíra
+s2_act_086	Bojúwò
+s2_act_087	Wádìí
+s2_act_088	Ṣàlàyé
+s2_act_089	Gbọ́
+s2_act_090	Gbọ́ràn
+s2_act_091	Ṣọ́ra!
+s2_act_092	Kúrò níbẹ̀!
+s2_act_093	Má ṣe bẹ́ẹ̀
+s2_act_094	Tẹ̀lé mi
+s2_act_095	Fetí sílẹ̀
+s2_act_096	Múra sí i
+s2_act_097	Má dẹ́kun
+s2_act_098	Jẹ́ kí n wò ó
+s2_act_099	Fún mi
+s2_act_100	Gba èyí
+s2_act_101	Wá wò ó
+s2_act_102	Dúró de mi
+s2_act_103	Má lọ
+s2_act_104	Ká lọ
+s2_act_105	Yára!
+s2_act_106	Jẹ́ kí n kọjá
+s2_act_107	Panumọ́
+s2_act_108	Sọ òtítọ́
+s2_act_109	Má purọ́
+s2_act_110	Ṣe é nísisìyí
+s2_act_111	Mo ń kàwé
+s2_act_112	Mo ń kọ̀wé
+s2_act_113	Mo ń ya àwòrán
+s2_act_114	Mo ń ṣírò
+s2_act_115	Mo ń ràn
+s2_act_116	Mo ń hun aṣọ
+s2_act_117	Mo ń gbẹ́ igi
+s2_act_118	Mo ń mọlé
+s2_act_119	Mo ń wa mọ́tò
+s2_act_120	Mo ń wa kẹ̀kẹ́
+s2_act_121	Mo ń ta ọjà
+s2_act_122	Mo ń ra nǹkan
+s2_act_123	Mo ń sanwó
+s2_act_124	Mo ń gbowó
+s2_act_125	Mo ń fi pamọ́
+s2_act_126	Mo ń náwó
+s2_act_127	Mo ń ṣiṣẹ́
+s2_act_128	Mo ń sinmi
+s2_act_129	Mo ń gbàdúrà
+s2_act_130	Mo ń ronú pìwàdà
+s2_act_131	Mo ń ṣe ìtọrẹ
+s2_act_132	Mo ń ṣe ìrànlọ́wọ́
+s2_act_133	Mo ń kọ́ ilé
+s2_act_134	Mo ń gbin igi
+s2_act_135	Mo ń wa ilẹ̀
+s2_act_136	Mo ń kórè
+s2_act_137	Mo ń pẹja
+s2_act_138	Mo ń dẹdẹ
+s2_act_139	Mo ń dá iná
+s2_act_140	Mo ń pa iná
+s2_act_141	Mo ń wẹ aṣọ
+s2_act_142	Mo ń lọ ata
+s2_act_143	Mo ń gun iyán
+s2_act_144	Mo ń pọn omi
+s2_act_145	Mo ń gé igi
+s2_act_146	Mo ń di ẹrù
+s2_act_147	Mo ń tú ẹrù
+s2_act_148	Mo ń to ilé
+s2_act_149	Mo ń nu ilẹ̀
+s2_act_150	Mo ń ṣe ẹ̀ṣọ́
+s2_comm_001	Mo fẹ́ sọ̀rọ̀
+s2_comm_002	Sọ̀rọ̀ sókè
+s2_comm_003	Má pariwo
+s2_comm_004	Ó ń sọ̀rọ̀ kẹ́lẹ́kẹ́lẹ́
+s2_comm_005	A jọ ń sọ̀rọ̀
+s2_comm_006	Kí lo sọ?
+s2_comm_007	Mi ò gbọ́ ẹ
+s2_comm_008	Tún un sọ
+s2_comm_009	Sọ fún mi
+s2_comm_010	Má sọ fún ẹnikẹ́ni
+s2_comm_011	Ó ń sọ òtítọ́
+s2_comm_012	Irọ́ ni
+s2_comm_013	Mo ṣèlérí
+s2_comm_014	Ó bú mi
+s2_comm_015	Mo dáríjì ẹ
+s2_comm_016	A ń jiròrò
+s2_comm_017	Gbólóhùn yìí gùn
+s2_comm_018	Lo èdè tó mọ́
+s2_comm_019	Mo ti sọ tẹ́lẹ̀
+s2_comm_020	Ọ̀rọ̀ náà wọ̀ mí lára
+s2_comm_021	Sọ̀rọ̀ pẹ̀lẹ́
+s2_comm_022	Ó ń kálọ́
+s2_comm_023	Ó ń sọ̀rọ̀ òdì
+s2_comm_024	Àlàyé rẹ kò yé mi
+s2_comm_025	Ṣé o gbọ́ Yorùbá?
+s2_comm_026	Mo gbọ́ díẹ̀
+s2_comm_027	Ó mọ̀rọ̀ sọ
+s2_comm_028	Ẹnu rẹ̀ kò kì í dákẹ́
+s2_comm_029	Ọ̀rọ̀ awo ni
+s2_comm_030	A ti parí ọ̀rọ̀
+s2_comm_031	Mo gbọ́ ọ yé
+s2_comm_032	Ṣé ó yé ẹ?
+s2_comm_033	Ó yé mi
+s2_comm_034	Kò yé mi
+s2_comm_035	Tẹ́tí sílẹ̀
+s2_comm_036	Mo fẹ́ kí o gbọ́ tèmi
+s2_comm_037	Má ṣe dí mi lọ́wọ́
+s2_comm_038	Mo ń tẹ̀lé ẹ
+s2_comm_039	Ó wọ etí ọ̀tún, ó jáde ní òsì
+s2_comm_040	Etí mi kún
+s2_comm_041	Mo gba ohun tó sọ
+s2_comm_042	Mi ò fohùn sí i
+s2_comm_043	Ó jọ bẹ́ẹ̀
+s2_comm_044	Kò rí bẹ́ẹ̀
+s2_comm_045	Bẹ́ẹ̀ni
+s2_comm_046	Rárá
+s2_comm_047	Bóyá
+s2_comm_048	Dájúdájú
+s2_comm_049	Láìsí àníàní
+s2_comm_050	Mi ò rò bẹ́ẹ̀
+s2_comm_051	Kí ló dé?
+s2_comm_052	Nítorí kí ni?
+s2_comm_053	Ta ni?
+s2_comm_054	Níbo?
+s2_comm_055	Báwo?
+s2_comm_056	Kí ni orúkọ rẹ?
+s2_comm_057	Níbo lo ń lọ?
+s2_comm_058	Kí lo ń ṣe?
+s2_comm_059	Ṣé o wà nílé?
+s2_comm_060	Ṣé o ti jẹun?
+s2_comm_061	Èwo lo fẹ́?
+s2_comm_062	Eló ni?
+s2_comm_063	Kí ni ìtumọ̀ èyí?
+s2_comm_064	Ṣé òtítọ́ ni?
+s2_comm_065	Nígbà wo lo dé?
+s2_comm_066	Kí ló ṣẹlẹ̀?
+s2_comm_067	Ṣé àlàáfíà ni?
+s2_comm_068	Ṣé mo lè béèrè ọ̀rọ̀ kan?
+s2_comm_069	Ta ló ni èyí?
+s2_comm_070	Ṣé o mọ ọ̀nà?
+s2_comm_071	Kí ló ń bí ẹ nínú?
+s2_comm_072	Ṣé o ní ìfẹ́ mi?
+s2_comm_073	Ṣé o ti parí?
+s2_comm_074	Ṣé a lè lọ?
+s2_comm_075	Kí ni wọ́n sọ?
+s2_comm_076	Kí ló wà nínú àpótí?
+s2_comm_077	Ṣé o rántí mi?
+s2_comm_078	Ta ló wà níbẹ̀?
+s2_comm_079	Kí ni iṣẹ́ rẹ?
+s2_comm_080	Ṣé o gbadùn?
+s2_comm_081	Èrò tèmi nìyẹn
+s2_comm_082	Mi ò gba ìyẹn láàyè
+s2_comm_083	O ti ṣèje
+s2_comm_084	Ọ̀rọ̀ rẹ kò tọ̀nà
+s2_comm_085	Mo tako èrò yẹn
+s2_comm_086	Jẹ́ kí n parí ọ̀rọ̀ mi
+s2_comm_087	Kò yẹ kó rí bẹ́ẹ̀
+s2_comm_088	O ń sọ̀rọ̀ bó ṣe wù ẹ
+s2_comm_089	Kò sí ẹnìkan tó lè dá mi lẹ́kun
+s2_comm_090	Mo dúró lórí ọ̀rọ̀ mi
+s2_comm_091	Ìyẹn kò kàn mí
+s2_comm_092	Maa ṣe bí o ṣe sọ
+s2_comm_093	A nílò ìfọwọ́sowọ́pọ̀
+s2_comm_094	Ọ̀rọ̀ lasán kò tó
+s2_comm_095	Fi ìwà rẹ hàn
+s2_comm_096	Sìgidi ń fẹ́ àtúnṣe
+s2_comm_097	Ẹjọ́ wà nílẹ̀
+s2_comm_098	A ti pinnu
+s2_comm_099	Kò sí àríyànjiyàn
+s2_comm_100	Ó ti di òfin
+s2_comm_101	Ó dàbọ̀
+s2_comm_102	Ó dìgbà kan
+s2_comm_103	Ẹ máa tọ́jú ara
+s2_comm_104	Kílé ó dára
+s2_comm_105	Mo ń lọ nísisìyí
+s2_comm_106	Máa pè mí
+s2_comm_107	A ó ríra
+s2_comm_108	Ẹ kí àwọn ènìyàn
+s2_comm_109	Kò sí wàhálà
+s2_comm_110	Gbogbo rẹ̀ dára
+s2_comm_111	Inú mi dùn láti bá ẹ sọ̀rọ̀
+s2_comm_112	O ṣeun fún àkókò rẹ
+s2_comm_113	Jọ̀wọ́, má gbàgbé
+s2_comm_114	Mo gbọ́dọ̀ lọ
+s2_comm_115	Kí Ọlọ́run wà pẹ̀lú ẹ
+s2_comm_116	Ẹ kú ìlàdọ̀
+s2_comm_117	Ọ̀rọ̀ yìí dùn mọ́ mi nínú
+s2_comm_118	A ti sọ̀rọ̀ púpọ̀
+s2_comm_119	Ọ̀rọ̀ rẹ ní ìwọ̀n
+s2_comm_120	Ó tán níbí
+s2_mkt_001	Ẹ káàbọ̀ sí ọjà
+s2_mkt_002	Ọjà náà kún fún èrò
+s2_mkt_003	Ariwo pọ̀ níbí
+s2_mkt_004	Ẹ wá wo ọjà mi
+s2_mkt_005	Ọjà gidi nìyí
+s2_mkt_006	Kò sí èyíkéyìí
+s2_mkt_007	Mo ń wá aṣọ
+s2_mkt_008	Mo fẹ́ ra bàtà
+s2_mkt_009	Ibo ni wọ́n ti ń ta ẹja?
+s2_mkt_010	Tẹ̀lé mi lọ síbẹ̀
+s2_mkt_011	Ọ̀nà ọjà jìn
+s2_mkt_012	A ti dé ọjà Bodija
+s2_mkt_013	Ọjà Alábata wà lónìí
+s2_mkt_014	Àwọn oníbàárà ń wá
+s2_mkt_015	Ọjà ti tú
+s2_mkt_016	Mo padà dé láti ọjà
+s2_mkt_017	Ẹrù pọ̀ lọ́wọ́ mi
+s2_mkt_018	Gbé ẹrù yìí fún mi
+s2_mkt_019	Alágbàtà
+s2_mkt_020	Ìyá lọ́jà
+s2_mkt_021	Bàbá lọ́jà
+s2_mkt_022	Ẹ má tà á ní owó pọ́ọ́kú
+s2_mkt_023	Ọjà wọ́n lónìí
+s2_mkt_024	Ọjà pọ̀ lónìí
+s2_mkt_025	Kò sí ọjà
+s2_mkt_026	Wọ́n ń ta ìrẹsì
+s2_mkt_027	Wọ́n ń ta epo
+s2_mkt_028	Èmi kì í ṣe olè
+s2_mkt_029	Ṣọ́ àpò rẹ
+s2_mkt_030	Ẹ máa wá nígbà gbogbo
+s2_mkt_031	Eló ni èyí?
+s2_mkt_032	Eló lo máa san?
+s2_mkt_033	Owó yẹn kéré
+s2_mkt_034	Ó wọ́n jù
+s2_mkt_035	Dín owó kù
+s2_mkt_036	Jẹ́ kí n san ogún náírà
+s2_mkt_037	Mi ò tà
+s2_mkt_038	Gba tìẹ
+s2_mkt_039	Kò sí èrè lórí rẹ̀
+s2_mkt_040	Mo ti dín in kù
+s2_mkt_041	Kò le dín kù mọ́
+s2_mkt_042	Owó ìgbẹ̀yìn
+s2_mkt_043	Fi sílẹ̀
+s2_mkt_044	Maa sanwó
+s2_mkt_045	Ṣé o máa gba owó títà?
+s2_mkt_046	Owó ọwọ́
+s2_mkt_047	Mi ò ní ṣéǹjì
+s2_mkt_048	Wá gba ṣéǹjì rẹ
+s2_mkt_049	Ṣé o fẹ́ ra nǹkan míì?
+s2_mkt_050	Kò tán
+s2_mkt_051	Jọ̀wọ́, ta á fún mi
+s2_mkt_052	O ti fẹ́rẹ̀ẹ́ parí
+s2_mkt_053	Ra méjì, gba ẹyọ kan
+s2_mkt_054	Èyí dára jù
+s2_mkt_055	Òrìjíinà ni
+s2_mkt_056	Kò ní bàjẹ́
+s2_mkt_057	Ẹ fún mi láàyè
+s2_mkt_058	Ẹ má tì mí
+s2_mkt_059	Ta ló ní tábìlì yìí?
+s2_mkt_060	Mo ń dúró de oníbàárà
+s2_mkt_061	Aṣọ yìí dára
+s2_mkt_062	Bàtà yìí kì í ṣe saíìsì mi
+s2_mkt_063	Mo fẹ́ ra aago ọwọ́
+s2_mkt_064	Èso tútù wà
+s2_mkt_065	Ẹran tútù
+s2_mkt_066	Ẹja gbígbẹ
+s2_mkt_067	Iyẹ̀fun
+s2_mkt_068	Èròjà ọbẹ̀
+s2_mkt_069	Ohun èlò ilé
+s2_mkt_070	Ohun èlò ìdáná
+s2_mkt_071	Ohun ọ̀ṣọ́
+s2_mkt_072	Ìlẹ̀kẹ̀ ọrùn
+s2_mkt_073	Bàtà ẹsẹ̀
+s2_mkt_074	Fìlà ọkùnrin
+s2_mkt_075	Gèlè obìnrin
+s2_mkt_076	Aṣọ òkè
+s2_mkt_077	Aṣọ àńkárá
+s2_mkt_078	Pọ́ọ̀sì owó
+s2_mkt_079	Àpò ẹ̀yìn
+s2_mkt_080	Foonu alágbèéká
+s2_mkt_081	Ṣí ṣíbí
+s2_mkt_082	Abọ́ oúnjẹ
+s2_mkt_083	Ọṣẹ ìwẹ̀
+s2_mkt_084	Ipara
+s2_mkt_085	Òróró ìdin
+s2_mkt_086	Epo pupa
+s2_mkt_087	Ìyọ̀
+s2_mkt_088	Ṣúgà
+s2_mkt_089	Wàrà
+s2_mkt_090	Oyin gidi
+s2_mkt_091	Alábàárà
+s2_mkt_092	Oníṣòwò
+s2_mkt_093	Èlé
+s2_mkt_094	Hà, èlé kò sí o
+s2_mkt_095	Gbèsè
+s2_mkt_096	Ẹni tí mo jẹ ní gbèsè
+s2_mkt_097	Àwìn
+s2_mkt_098	Mi ò ta àwìn
+s2_mkt_099	Owó iwájú
+s2_mkt_100	Sanwó díẹ̀
+s2_mkt_101	Ṣe àyẹ̀wò ọjà rẹ
+s2_mkt_102	Ọjà tí a ta, kò ní ìpadà
+s2_mkt_103	Mo fẹ́ dá ọjà padà
+s2_mkt_104	Ó ti bàjẹ́
+s2_mkt_105	Ó ti ja
+s2_mkt_106	Kò ṣiṣẹ́
+s2_mkt_107	Ẹ pààrọ̀ rẹ̀
+s2_mkt_108	Èrè kékeré
+s2_mkt_109	Èrè gbuu
+s2_mkt_110	Òwò náà kò lọ
+s2_mkt_111	Ajé wọlé
+s2_mkt_112	Kí ọjà tà
+s2_mkt_113	Olówó layé mọ̀
+s2_mkt_114	Ìwà lẹwà ọjà
+s2_mkt_115	Sùúrù ni baba ìwà
+s2_mkt_116	Maa wá lọ́la
+s2_mkt_117	Ti ilẹ̀ kù
+s2_mkt_118	Ṣe kò sí àbùkù?
+s2_mkt_119	O dára gan-an
+s2_mkt_120	Ó wà ní ipò tó dára
+s2_mon_001	Náírà
+s2_mon_002	Kọ́bọ̀
+s2_mon_003	Owó
+s2_mon_004	Mo fẹ́ yọ owó
+s2_mon_005	Mo fẹ́ fi owó pamọ́
+s2_mon_006	Lọ sí ilé ìfowópamọ́
+s2_mon_007	Ẹ̀rọ ATM
+s2_mon_008	Tẹ nọ́ńbà rẹ
+s2_mon_009	Gba owó rẹ
+s2_mon_010	Owó ti tán lórí ẹ̀rọ
+s2_mon_011	Wọ́n ti gbe owó mi
+s2_mon_012	Kò sí owó nínú àpò mi
+s2_mon_013	Mo fẹ́ ṣí àkádà
+s2_mon_014	Mo nílò láti fọwọ́ sí ìwé yìí
+s2_mon_015	Owó èlé
+s2_mon_016	Mo gba owó dídá
+s2_mon_017	Dá owó
+s2_mon_018	Owó oṣù
+s2_mon_019	Owó ọ̀yà
+s2_mon_020	Mo ti sanwó
+s2_mon_021	Mi ò rí owó náà
+s2_mon_022	Ṣe gbigbe owó
+s2_mon_023	Mo ti gba àtẹjíṣẹ́
+s2_mon_024	Owó náà pé
+s2_mon_025	Èyí jẹ́ owó ayédèrú
+s2_mon_026	Kò ní láárí
+s2_mon_027	Owó ilẹ̀ òkè
+s2_mon_028	Dọ́là
+s2_mon_029	Pọ́ùndi
+s2_mon_030	Ṣé o ní ṣéǹjì?
+s2_mon_031	Olówó ni bàbá mi
+s2_mon_032	Ó ní ọrọ̀ púpọ̀
+s2_mon_033	Ilé rẹ̀ kún fún owó
+s2_mon_034	Tálákà ni mí
+s2_mon_035	Mi ò ní nǹkan kan
+s2_mon_036	Fún mi ní owó
+s2_mon_037	Ràn mí lọ́wọ́
+s2_mon_038	Mo jẹ gbèsè
+s2_mon_039	Wọ́n wá béèrè owó
+s2_mon_040	Mi ò lè san án
+s2_mon_041	Fi sùúrù gba a
+s2_mon_042	Màá san án lọ́la
+s2_mon_043	Máa na owó rẹ dáadáa
+s2_mon_044	Owó kì í ṣe gbogbo nǹkan
+s2_mon_045	Ìfọ̀kànbalẹ̀ ju owó lọ
+s2_mon_046	Owó ń fò
+s2_mon_047	Ṣiṣẹ́ kára láti rówó
+s2_mon_048	Mo fẹ́ di olówó
+s2_mon_049	Àṣeyọrí ń bọ̀
+s2_mon_050	Ọlọ́run yóò pèsè
+s2_mon_051	Ìnáwó
+s2_mon_052	Ìsúná
+s2_mon_053	Ètò ọrọ̀ ajé
+s2_mon_054	Ilé iṣẹ́
+s2_mon_055	Ọjà
+s2_mon_056	Ìpolówó ọjà
+s2_mon_057	Ìpín
+s2_mon_058	Olùdókòwò
+s2_mon_059	Àjọ
+s2_mon_060	Esusu
+s2_mon_061	Kọ́ntirátì
+s2_mon_062	Owó ìfẹ̀yìntì
+s2_mon_063	Owó orí
+s2_mon_064	San owó orí rẹ
+s2_mon_065	Ìjọba
+s2_mon_066	Lónìí ni ọjọ́ ìsanwó
+s2_mon_067	Mo ti ná gbogbo owó mi
+s2_mon_068	Mo ń pa owó mọ́ fún ọjọ́ iwájú
+s2_mon_069	Owó kò dúró sọ́dọ̀ ẹnìkan
+s2_mon_070	Aje ni ìyá
+s2_mon_071	Owó la fi ń wá owó
+s2_mon_072	Mo fẹ́ ya owó
+s2_mon_073	Èlé pọ̀ lórí rẹ̀
+s2_mon_074	Ìwé ẹ̀rí ìsanwó
+s2_mon_075	Fún mi ní risíìtì
+s2_mon_076	Kò sí risíìtì
+s2_mon_077	Mo pàdánù àpò owó mi
+s2_mon_078	Ẹni tí ó ṣiṣẹ́ ló yẹ kí ó jẹun
+s2_mon_079	Owó wà nílẹ̀
+s2_mon_080	Ọrọ̀ títí láé
+s2_mon_081	Ìnáwó burúkú
+s2_mon_082	Owó kò kọ ọmọdé
+s2_mon_083	Mo ra ilẹ̀
+s2_mon_084	Mo kọ́ ilé
+s2_mon_085	Mo ra mọ́tò
+s2_mon_086	Ohun ìní
+s2_mon_087	Owó tó sọnù
+s2_mon_088	Mo rí owó lónìí
+s2_mon_089	Ọ̀la ni yóò dára
+s2_mon_090	A dúpẹ́
+s2_sch_001	Mo ń lọ sí ilé ìwé
+s2_sch_002	Mo ti ṣe tán fún ilé ìwé
+s2_sch_003	Olùkọ́ wa dé
+s2_sch_004	Dìde fún olùkọ́
+s2_sch_005	Ẹ káàárọ̀, olùkọ́
+s2_sch_006	Jókòó
+s2_sch_007	Gbé ìwé rẹ jáde
+s2_sch_008	Kí ni a máa kọ́ lónìí?
+s2_sch_009	A máa kọ́ èdè Yorùbá
+s2_sch_010	Mo fẹ́ràn ìṣirò
+s2_sch_011	Èdè Gẹ̀ẹ́sì le
+s2_sch_012	Kọ èyí sínú ìwé rẹ
+s2_sch_013	Má pariwo ní kíláàsì
+s2_sch_014	Tẹ́tí sí olùkọ́
+s2_sch_015	Mo ní ìbéèrè
+s2_sch_016	Gbé ọwọ́ rẹ sókè
+s2_sch_017	Dáhùn ìbéèrè yìí
+s2_sch_018	O gbìyànjú
+s2_sch_019	Ọ̀pọlọ rẹ̀ pé
+s2_sch_020	Ó ń kọ̀wé
+s2_sch_021	Aago ìsinmi ti lù
+s2_sch_022	Àkókò eré
+s2_sch_023	Mo fẹ́ jẹun ní ilé ìwé
+s2_sch_024	Àwọn ọmọ ilé ìwé ń ṣeré
+s2_sch_025	A wọ aṣọ ilé ìwé
+s2_sch_026	Ìmọ̀ sáyẹ́ǹsì
+s2_sch_027	Ìtàn ilẹ̀ wa
+s2_sch_028	Jọ́gíráfì
+s2_sch_029	A-B-D
+s2_sch_030	Kà á sókè
+s2_sch_031	Mo mọ̀ ọ́ kà
+s2_sch_032	Mi ò mọ̀ ọ́ kọ
+s2_sch_033	Kọ́ ọ sórí
+s2_sch_034	Ṣe iṣẹ́ ilé rẹ
+s2_sch_035	Iṣẹ́ àṣetiléwá
+s2_sch_036	Mo ti ṣe iṣẹ́ mi
+s2_sch_037	Mo gbàgbé ìwé mi
+s2_sch_038	Yá mi ní ìkọ̀wé rẹ
+s2_sch_039	Pénísùlù mi ti kán
+s2_sch_040	Gbálẹ̀ kíláàsì
+s2_sch_041	Pa pátákó rẹ́
+s2_sch_042	Olórí ẹgbẹ́
+s2_sch_043	Ìbáwí wà fún ẹnì tó pẹ́
+s2_sch_044	Má ṣe èèwọ̀
+s2_sch_045	Ìwé ni ìmọ̀
+s2_sch_046	Kàwé dáadáa
+s2_sch_047	Ọjọ́ iwájú
+s2_sch_048	A fẹ́ di èèyàn ńlá
+s2_sch_049	Ilé ìwé gíga
+s2_sch_050	Ayẹyẹ ìkẹ́kọ̀ọ́gboyè
+s2_sch_051	Ìdánwò ń bọ̀
+s2_sch_052	Mo nílò láti kàwé
+s2_sch_053	Ìdánwò náà le
+s2_sch_054	Ó rọrùn
+s2_sch_055	Mo kọjá
+s2_sch_056	Ó félù
+s2_sch_057	Èsì ìdánwò ti jáde
+s2_sch_058	Mo gba ipò kìíní
+s2_sch_059	Àwọn òbí mi yóò yọ̀
+s2_sch_060	Olùkọ́ yìn mí
+s2_sch_061	Wọ́n fún mi ní ẹ̀bùn
+s2_sch_062	Kò kọjá ìdánwò
+s2_sch_063	Ó ní láti tún un ṣe
+s2_sch_064	Má wo ìwé ẹlòmíràn
+s2_sch_065	Ìjẹ́gaba ìdánwò
+s2_sch_066	Wọ́n lé e kúrò
+s2_sch_067	San owó ilé ìwé
+s2_sch_068	Kò tíì sanwó
+s2_sch_069	Mo gba sikọ́láṣíìpù
+s2_sch_070	Ẹ̀kọ́ ọ̀fẹ́
+s2_sch_071	Ẹ̀kọ́ dára
+s2_sch_072	Ìmọ̀ làgbára
+s2_sch_073	Ẹni tí kò kàwé padà
+s2_sch_074	Ẹ̀kọ́ ló lè sọ ọ́ dọ̀gá
+s2_sch_075	Fi ara silẹ̀ fún ẹ̀kọ́
+s2_sch_076	Ilé ìwé ni ipìlẹ̀
+s2_sch_077	Bọ̀wọ̀ fún olùkọ́ rẹ
+s2_sch_078	Kí la kọ́ lónìí?
+s2_sch_079	Mo kọ́ nǹkan tuntun
+s2_sch_080	Ìwé ni ọ̀rẹ́ mi
+s2_sch_081	Mo fẹ́ di dókítà
+s2_sch_082	Mo fẹ́ di lọ́yà
+s2_sch_083	Ìrètí wà
+s2_sch_084	Máa tẹ̀síwájú
+s2_sch_085	Gbogbo wa la ó yege
+s2_sch_086	Ẹ̀kọ́ ilé
+s2_sch_087	Ọmọlúàbí
+s2_sch_088	Ìwà lẹwà
+s2_sch_089	Bí o bá kàwé, wà á dàmọ̀ràn
+s2_sch_090	A kò ní fi ìwé ṣeré
+s2_sch_091	Ilé ìwé alákọ̀ọ́bẹ̀rẹ̀
+s2_sch_092	Ilé ìwé sẹ́kọ́ńdírì
+s2_sch_093	Yàrá ìkàwé
+s2_sch_094	Pápá ìṣeré
+s2_sch_095	Aṣọ ìdárayá
+s2_sch_096	Bọ́ọ̀sì ilé ìwé
+s2_sch_097	Ọ̀rẹ́ ilé ìwé
+s2_sch_098	Yunifásítì
+s2_sch_099	A jọ kàwé pọ̀
+s2_sch_100	Ẹ̀kọ́ kò lópin
+s2_work_001	Dókítà ń tọ́jú aláìsàn
+s2_work_002	Olùkọ́ ń kọ́ni ní ilé ìwé
+s2_work_003	Àgbẹ̀ ń roko
+s2_work_004	Ọlọ́pàá mú olè
+s2_work_005	Oníṣòwò ń ta ọjà
+s2_work_006	Akọ̀wé ń tẹ kọ̀mpútà
+s2_work_007	Mẹ́káníkì ń tún mọ́tò ṣe
+s2_work_008	Káfíntà ń kan àga
+s2_work_009	Wòlíì ń sọ àsọtẹ́lẹ̀
+s2_work_010	Adájọ́ dá ẹjọ́
+s2_work_011	Awakọ̀ ń wa bọ́ọ̀sì
+s2_work_012	Akọrin ń kọrin
+s2_work_013	Oníbàárà ni ọba
+s2_work_014	Ọ̀gá ilé iṣẹ́ dé
+s2_work_015	Àwọn òṣìṣẹ́ ń ṣiṣẹ́
+s2_work_016	Olùṣọ́ ń ṣọ́ ilé
+s2_work_017	Apẹja ń pẹja
+s2_work_018	Ọdẹ ń dẹgbó
+s2_work_019	Alátà ń ta ata
+s2_work_020	Alágbẹ̀dẹ ń lu irin
+s2_work_021	Onírun ń di irun
+s2_work_022	Bàbá ń gé irun
+s2_work_023	Fọ́tò ń ya àwòrán
+s2_work_024	Olùtọ́jú ń tọ́jú ọmọ
+s2_work_025	Òṣèrè ń ṣeré
+s2_work_026	Onímọ̀ ẹ̀rọ
+s2_work_027	Amòfin
+s2_work_028	Oníwòsàn
+s2_work_029	Olùkọ́ ilé ìwé gíga
+s2_work_030	Iṣẹ́ ìjọba
+s2_work_031	Mo gba iṣẹ́ tuntun
+s2_work_032	Mo ti kọ̀wé fi iṣẹ́ sílẹ̀
+s2_work_033	Wọ́n le kúrò lẹ́nu iṣẹ́
+s2_work_034	Mo ń wá iṣẹ́
+s2_work_035	Iṣẹ́ yìí le
+s2_work_036	Mo ti gba owó oṣù
+s2_work_037	Wọ́n pọ́n mi lé
+s2_work_038	A ní ìpàdé lónìí
+s2_work_039	Múra sí iṣẹ́ rẹ
+s2_work_040	Má ṣe ọ̀lẹ
+s2_work_041	Mo ń lọ sí ibi iṣẹ́
+s2_work_042	Mo ń ṣiṣẹ́ àṣekára
+s2_work_043	Mo fẹ́ gba ìsinmi
+s2_work_044	Iṣẹ́ àjùmọ̀ṣe ni
+s2_work_045	Ta ló ni iṣẹ́ yìí?
+s2_work_046	Mo dá iṣẹ́ sílẹ̀
+s2_work_047	Èrè iṣẹ́ náà pọ̀
+s2_work_048	Pàdánù wà nínú òwò
+s2_work_049	Mo ń kọ́ iṣẹ́
+s2_work_050	Ọ̀gá mi le
+s2_work_051	Mo ti dómìnira
+s2_work_052	Iṣẹ́ ọwọ́ mi ni
+s2_work_053	Kò sí owó iṣẹ́
+s2_work_054	Sanwó mi
+s2_work_055	Mo ń ṣiṣẹ́ fún ìjọba
+s2_work_056	Iṣẹ́ àdáni ni mo ń ṣe
+s2_work_057	Wọ́n ń wá òṣìṣẹ́
+s2_work_058	Kò tóókùn
+s2_work_059	Ó ní ìwé ẹ̀rí
+s2_work_060	Iṣẹ́ lóògùn ìṣẹ́
+s2_work_061	Iṣẹ́ pọ̀ lónìí
+s2_work_062	Ara ti ni mí
+s2_work_063	Kò sí iná láti ṣiṣẹ́
+s2_work_064	Ẹ̀rọ náà ti bàjẹ́
+s2_work_065	Mo ti ṣàṣeyọrí
+s2_work_066	Iṣẹ́ náà ti parí
+s2_work_067	Ó gba àmì ẹ̀yẹ
+s2_work_068	Wọ́n ń ṣe ìyànsílódì
+s2_work_069	Owó oṣù kò tó
+s2_work_070	A nílò irinṣẹ́
+s2_work_071	Ó padà sílé pẹ̀lú òfo
+s2_work_072	Ọjà náà kò tà
+s2_work_073	Mo ní láti tún un ṣe
+s2_work_074	Ó jẹ́ aláápọn
+s2_work_075	Ọ̀lẹ ni ọ́
+s2_work_076	Máa ṣiṣẹ́ bí erin
+s2_work_077	Jẹun bí èèrà
+s2_work_078	Iṣẹ́ kékeré, owó ńlá
+s2_work_079	Àtòrìṣe ni iṣẹ́ wa
+s2_work_080	Kí iṣẹ́ ó yọrí sí rere
+s2_work_081	Mo nífẹ̀ẹ́ iṣẹ́ mi
+s2_work_082	Iṣẹ́ náà nira
+s2_work_083	Mo ti fẹ̀yìntì
+s2_work_084	Owó fẹ̀yìntì
+s2_work_085	Iṣẹ́ àgbẹ̀ le
+s2_work_086	Kò sí iṣẹ́, kò sí oúnjẹ
+s2_work_087	Wọ́n fún mi ní ìwé
+s2_work_088	Mo ń kọ ìròyìn
+s2_work_089	Ṣe iṣẹ́ rẹ ní àkókò
+s2_work_090	Má fi iṣẹ́ ṣeré
+s2_work_091	Mo fẹ́ da ilé iṣẹ́
+s2_work_092	Owó orí
+s2_work_093	Èrè
+s2_work_094	Àdánù
+s2_work_095	Olówó
+s2_work_096	Tálákà
+s2_work_097	Iṣẹ́ aje
+s2_work_098	A jọ dunnú iṣẹ́
+s2_work_099	Kò sanwó iṣẹ́
+s2_work_100	Iṣẹ́ ń lọ déédé
+s2_work_101	Mo ní àdéhùn
+s2_work_102	Iṣẹ́ kọ́ntirátì
+s2_work_103	Wọ́n ti fọwọ́ sí i
+s2_work_104	Kò tíì fọwọ́ sí i
+s2_work_105	Wá ní aago mẹ́jọ
+s2_work_106	Mo wà ní ibi iṣẹ́
+s2_work_107	Iṣẹ́ yìí gba agbára
+s2_work_108	Ó jẹ́ iṣẹ́ ọpọlọ
+s2_work_109	Ìrírí iṣẹ́
+s2_work_110	Ọdún méjì ní iṣẹ́
+s2_work_111	Iṣẹ́ kò sí ní ìgboro
+s2_work_112	Ẹ jẹ́ ká parapo ṣiṣẹ́
+s2_work_113	Ọ̀gá ń pe ẹ
+s2_work_114	Mo fẹ́ tọrọ ààyè
+s2_work_115	Mo ń lọ sí ìpàdé
+s2_work_116	Ìwé àkọsílẹ̀
+s2_work_117	Kọ orúkọ rẹ síbí
+s2_work_118	Iṣẹ́ yìí ti su mí
+s2_work_119	Ọjọ́ ayọ̀ ń bọ̀
+s2_work_120	Iṣẹ́ ni oògùn ìṣẹ́
+s3_ang_001	Kúrò níbẹ̀!
+s3_ang_002	Ṣé o ń ya wèrè ni?
+s3_ang_003	Má sún mọ́ mi!
+s3_ang_004	Ta ló fún ẹ ní àyè?
+s3_ang_005	Mo sọ pé kí o dákẹ́!
+s3_ang_006	O ti ń pọ̀ jù!
+s3_ang_007	Mi ò fẹ́ rí ẹ mọ́!
+s3_ang_008	Jáde kúrò nílé mi!
+s3_ang_009	Kí ló ń ṣe ẹ́?
+s3_ang_010	Ṣé o kò gbọ́ràn ni?
+s3_ang_011	O jẹ́ aláìgbọ̀ràn!
+s3_ang_012	Maa fìyà jẹ ẹ́!
+s3_ang_013	Mo bínú gan-an!
+s3_ang_014	O dà mí lójú!
+s3_ang_015	Èyí jẹ́ ìwà òmùgọ̀!
+s3_ang_016	Kí nìdí tí o fi ṣe bẹ́ẹ̀?
+s3_ang_017	O ti ba nǹkan jẹ́
+s3_ang_018	Mo ti sọ fún ẹ lọ́pọ̀ ìgbà
+s3_ang_019	Mi ò ní àkókò fún èyí
+s3_ang_020	Ó ti su mí!
+s3_ang_021	Ariwo yìí pọ̀ jù
+s3_ang_022	Dẹ́kun rẹ̀
+s3_ang_023	Kò tẹ́ mi lọ́rùn
+s3_ang_024	O ń fi mí ṣeré
+s3_ang_025	O jẹ́ òsìkà ènìyàn
+s3_ang_026	Mi ò fẹ́ gbọ́
+s3_ang_027	Gbogbo rẹ̀ jẹ́ irọ́
+s3_ang_028	O kò ní ẹ̀tọ́
+s3_ang_029	Fi mí sílẹ̀
+s3_ang_030	Má bẹ̀rẹ̀ o!
+s3_ang_031	Ṣọ́ra fún mi
+s3_ang_032	Èyí ni ìkìlọ̀ ìkẹyìn
+s3_ang_033	O máa kábàámọ̀
+s3_ang_034	Maa fi ọlọ́pàá mú ẹ
+s3_ang_035	Má dán an wò
+s3_ang_036	Ojú ẹ máa ríbi
+s3_ang_037	Mi ò bá ẹ ṣeré
+s3_ang_038	Kò sí àwáwí
+s3_ang_039	Dúró níbẹ̀
+s3_ang_040	Má sọ̀rọ̀ bí aṣiwèrè
+s3_ang_041	O kò ní ẹ̀kọ́
+s3_ang_042	Ta ni ẹ́?
+s3_ang_043	Mo kórìíra ìwà yẹn
+s3_ang_044	O ti kùnà
+s3_ang_045	Gba ẹnu ẹ sọ̀rọ̀
+s3_ang_046	Mo ń gbìyànjú láti ní sùúrù
+s3_ang_047	Ara ń fu mi
+s3_ang_048	Inú ń ru mi
+s3_ang_049	Mi ò fẹ́ sọ̀rọ̀
+s3_ang_050	Wo ojú mi
+s3_ang_051	Kò dára
+s3_ang_052	Èmi kọ́ ni ẹgbẹ́ ẹ
+s3_ang_053	Mo ti pinnu
+s3_ang_054	Kò gba agbára
+s3_ang_055	Èéṣe?
+s3_ang_056	Kò jọjú
+s3_ang_057	Aláìnírònú
+s3_ang_058	Ọ̀dẹ̀
+s3_ang_059	Olè!
+s3_ang_060	Bàbàrà!
+s3_con_001	Ọkàn mi kò balẹ̀
+s3_con_002	Ẹrù ń bà mí
+s3_con_003	Kí ló máa ṣẹlẹ̀?
+s3_con_004	Mo ń wárìrì
+s3_con_005	Àyà mi ń já
+s3_con_006	Kò sí àlàáfíà
+s3_con_007	Ogun bọ̀
+s3_con_008	A wà nínú ewu
+s3_con_009	Mo ti pàdánù
+s3_con_010	Kò sí ọ̀nà àbájáde
+s3_con_011	Mo ti ṣìnà
+s3_con_012	Kò sí ẹni tó ràn mí lọ́wọ́
+s3_con_013	Ojú ti dúdú
+s3_con_014	Ara mi kò yá
+s3_con_015	Ikú ń rọ̀ dẹ̀dẹ̀
+s3_con_016	Ṣé ara rẹ yá?
+s3_con_017	Má bẹ̀rù
+s3_con_018	Jọ̀wọ́, ṣọ́ra
+s3_con_019	Mo wà pẹ̀lú rẹ
+s3_con_020	Má sunkún mọ́
+s3_con_021	Jẹun díẹ̀
+s3_con_022	Sinmi díẹ̀
+s3_con_023	Kò sí wàhálà
+s3_con_024	Gbogbo rẹ̀ yóò dára
+s3_con_025	Mo nífẹ̀ẹ́ rẹ
+s3_con_026	Pẹ̀lẹ́ ọmọ mi
+s3_con_027	Ta ló pọ́n ẹ lójú?
+s3_con_028	Má ro èrò burúkú
+s3_con_029	Fi ọkàn balẹ̀
+s3_con_030	Ọlọ́run yóò ṣe é
+s3_emp_001	Dájúdájú, ó máa ṣẹlẹ̀
+s3_emp_002	Mo sọ bẹ́ẹ̀
+s3_emp_003	Kò sí àníàní
+s3_emp_004	Láìsí iyèméjì
+s3_emp_005	Mo dúró lórí ọ̀rọ̀ mi
+s3_emp_006	Èmi ni mo sọ ọ́
+s3_emp_007	Bẹ́ẹ̀ni, mo ṣe é
+s3_emp_008	Rárá, mi ò ṣe é
+s3_emp_009	Òtítọ́ koro
+s3_emp_010	A gbọ́dọ̀ lọ
+s3_emp_011	Èyí ni òpin
+s3_emp_012	Mo kọ̀ jálẹ̀
+s3_emp_013	Kò ṣeé ṣe
+s3_emp_014	Mo ti pinnu
+s3_emp_015	Mo mọ̀ ohun tí mo ń ṣe
+s3_emp_016	Kò sí ẹni tó dàbí mi
+s3_emp_017	Mo ti sọ tẹ́lẹ̀
+s3_emp_018	Gbọ́ mi dáadáa
+s3_emp_019	Èyí ni òtítọ́
+s3_emp_020	Kò sí àyè fún irọ́
+s3_emp_021	Rárá, kì í ṣe bẹ́ẹ̀
+s3_emp_022	Ó lòdì sí òfin
+s3_emp_023	Tún un sọ
+s3_emp_024	Ṣe é nísisìyí
+s3_emp_025	Dúró níbẹ̀
+s3_emp_026	Máa lọ
+s3_emp_027	Wá síbí
+s3_emp_028	Jókòó
+s3_emp_029	Dìde
+s3_emp_030	Fún mi
+s3_emp_031	Gba èyí
+s3_emp_032	Má fọwọ́ kàn án
+s3_emp_033	Ṣọ́ra
+s3_emp_034	Fetí sílẹ̀
+s3_emp_035	Panumọ́
+s3_emp_036	Sọ̀rọ̀
+s3_emp_037	Kúrò
+s3_emp_038	Wọlé
+s3_emp_039	Jáde
+s3_emp_040	Yára
+s3_hap_001	Inú mi dùn púpọ̀ lónìí!
+s3_hap_002	Mo ti ṣàṣeyọrí!
+s3_hap_003	Ayọ̀ kún ọkàn mi
+s3_hap_004	Mo gba ìròyìn ayọ̀
+s3_hap_005	Ọlọ́run ti ṣe é fún mi
+s3_hap_006	Mo borí ogun náà
+s3_hap_007	Ọjọ́ yìí dára gan-an
+s3_hap_008	Ẹ̀rín ayọ̀ kò ní tán lẹ́nu mi
+s3_hap_009	Mo ní àlááfíà
+s3_hap_010	Ohun gbogbo ń lọ déédé
+s3_hap_011	Mo ti ra ọkọ̀ ayọ́kẹ́lẹ́ tuntun
+s3_hap_012	Ilé wa kún fún ẹ̀rín
+s3_hap_013	Mo ti rí iṣẹ́ gidi
+s3_hap_014	Ara mi yá gágá
+s3_hap_015	Mo ń jó, mo ń yọ̀
+s3_hap_016	Ire ti wọlé
+s3_hap_017	Mo nífẹ̀ẹ́ ayé mi
+s3_hap_018	Ògo ni fún Ọlọ́run
+s3_hap_019	Mo pàdé olólùfẹ́ mi
+s3_hap_020	Orí mi ti bura
+s3_hap_021	Ẹ kú oríire o!
+s3_hap_022	A ń ṣe ayẹyẹ lónìí
+s3_hap_023	Ẹ wá bá wa yọ̀
+s3_hap_024	Ilù ń dún, inú ń dùn
+s3_hap_025	O ṣeun gan-an!
+s3_hap_026	O kare!
+s3_hap_027	Ọmọ dáradára!
+s3_hap_028	O ti ṣe ohun ribiribi
+s3_hap_029	Ẹ̀bùn ńlá nìyí
+s3_hap_030	A dupẹ́ pé a rí ọjọ́ òní
+s3_hap_031	Ọdún ayọ̀ la ó ṣe
+s3_hap_032	Aṣọ yìí lẹ́wà púpọ̀
+s3_hap_033	Oúnjẹ náà dùn mọ́ mi
+s3_hap_034	Inú mi dùn sí ẹ
+s3_hap_035	Ìgbéyàwó yìí yóò dùn
+s3_hap_036	Ọ̀rẹ́ mi ti bímọ
+s3_hap_037	Gbogbo ìlú ń yọ̀
+s3_hap_038	Ìròyìn ayọ̀ ò ní tán nílé yín
+s3_hap_039	Ẹlẹ́yọ̀ ni mí
+s3_hap_040	Ayọ̀ àbámọ́lẹ́
+s3_hap_041	Hàhàhà, ó pa mí lẹ́rìn-ín!
+s3_hap_042	Ìwọ yìí ti panilẹ́rìn-ín jù
+s3_hap_043	Ẹ̀rín rẹ̀ ń mú inú mi dùn
+s3_hap_044	Ẹ wá ká ṣeré
+s3_hap_045	Eré ọmọdé dùn
+s3_hap_046	Mo kàn ń fi ẹ́ ṣeré ni
+s3_hap_047	Má bínú, eré la ń ṣe
+s3_hap_048	Ó ń rẹ́rìn-ín músẹ́
+s3_hap_049	Ojú rẹ ń dán
+s3_hap_050	Ìfẹ́ rẹ ń pa mí bí ọtí
+s3_hap_051	Gbogbo wa la ó jọ yọ̀
+s3_hap_052	Àkókò ń lọ nínú ayọ̀
+s3_hap_053	Mo gbọ́ orin dídùn
+s3_hap_054	Jẹ́ kí n gbá ẹ mọ́ra
+s3_hap_055	O ti dàgbà o
+s3_hap_056	Ọmọ dáradára
+s3_hap_057	Ó yẹ ọ́
+s3_hap_058	O ṣeun fún ẹ̀bùn
+s3_hap_059	Mo mọrírì rẹ
+s3_hap_060	Ayé dùn jẹ
+s3_hap_061	Ọ̀la ń bọ̀ wá dára
+s3_hap_062	Ìmọ́lẹ̀ wà ní òpin ọ̀nà
+s3_hap_063	Mo nírètí ńlá
+s3_hap_064	Ohun rere ń bọ̀
+s3_hap_065	A ó borí
+s3_hap_066	Ọjọ́ ayọ̀ sún mọ́lé
+s3_hap_067	Máa retí ire
+s3_hap_068	Ọ̀nà ti ṣí
+s3_hap_069	Àdúrà wa ti gba
+s3_hap_070	Oòrùn ayọ̀ yóò yọ
+s3_hap_071	Mo gbàgbọ́ pé ó ṣeé ṣe
+s3_hap_072	Ẹkún yóò di ẹ̀rín
+s3_hap_073	Ìbẹ̀rẹ̀ rere
+s3_hap_074	Òpin rere
+s3_hap_075	Mo ń lọ sí ibi ayọ̀
+s3_hap_076	Ayọ̀ kò ní fi ilé rẹ sílẹ̀
+s3_hap_077	Gbogbo ènìyàn fẹ́ràn rẹ
+s3_hap_078	O jẹ́ ìbùkún
+s3_hap_079	Mo ní ayọ̀ àìlópin
+s3_hap_080	Yóò dára fún wa
+s3_mix_001	Háà! Èmi náà ni?
+s3_mix_002	Mi ò mọ̀ pé ó rí báyìí!
+s3_mix_003	O dé lójijì!
+s3_mix_004	Kò sí ẹni tó lè gbàgbọ́!
+s3_mix_005	Ṣé èrè mi nìyí?
+s3_mix_006	O ti dàgbà tó báyìí!
+s3_mix_007	Mo borí lọ́nà ìyanu!
+s3_mix_008	Irú fẹ̀rẹ̀ wo nìyí?
+s3_mix_009	Ọ̀rọ̀ yìí dun mọ́ mi lẹ́nu!
+s3_mix_010	Ayọ̀ àbámọ́lẹ́!
+s3_mix_011	Ó ti lọ, kò sí àtúnṣe
+s3_mix_012	Ayé ló mọ̀
+s3_mix_013	A kò lè yí ọwọ́ aago padà
+s3_mix_014	Ohun tó ṣẹlẹ̀ ti ṣẹlẹ̀
+s3_mix_015	A ó tẹ̀síwájú
+s3_mix_016	Kò sí ẹni tí kì í kú
+s3_mix_017	Omi ti dà nù
+s3_mix_018	Mo fi lé Ọlọ́run lọ́wọ́
+s3_mix_019	Ó dùn, ṣùgbọ́n a ó múra
+s3_mix_020	Bí ó ṣe rí nìyẹn
+s3_mix_021	Ó nira, ṣùgbọ́n a ó ṣe é
+s3_mix_022	Má bẹ̀rù, ìmọ́lẹ̀ ń bọ̀
+s3_mix_023	Àìsàn yìí kò ní pa ẹ́
+s3_mix_024	Bí ó tilẹ̀ wù kí ó rí
+s3_mix_025	A máa borí ìṣòro yìí
+s3_mix_026	Jẹ́ kí a gbàdúrà pọ̀
+s3_mix_027	Ìrètí kò tíì pin
+s3_mix_028	Sùúrù lè ṣe ohun gbogbo
+s3_mix_029	Ọjọ́ ayọ̀ rẹ ń bọ̀
+s3_mix_030	Má sọ̀rètí nù, ọmọ mi
+s3_mix_031	Mo ń dúró, ṣùgbọ́n má pẹ́
+s3_mix_032	Mi ò fẹ́ bínú
+s3_mix_033	Jẹ́ kí n ṣàlàyé lẹ́ẹ̀kan sí i
+s3_mix_034	Mo ti gbọ́, ṣùgbọ́n kò yé mi
+s3_mix_035	Ó tó gẹ́gẹ́
+s3_mix_036	Maa gbìyànjú láti faradà á
+s3_mix_037	Kò yẹ kó rí bẹ́ẹ̀, àmọ́ kò burú
+s3_mix_038	Ẹ jẹ́ kí a parí ọ̀rọ̀ yìí
+s3_mix_039	Mo ti sọ tẹ́lẹ̀, àmọ́ ẹ kò gbọ́
+s3_mix_040	Ó ń re mí, ṣùgbọ́n màá ṣe é
+s3_neu_001	Omi jẹ́ ohun mímu
+s3_neu_002	Òkúta le
+s3_neu_003	Igi ní ewé
+s3_neu_004	Ilẹ̀ dúdú
+s3_neu_005	Oòrùn ń mọ́
+s3_neu_006	Òjò ń rọ̀
+s3_neu_007	Afẹ́fẹ́ ń fẹ́
+s3_neu_008	Ẹyẹ ń fò
+s3_neu_009	Ẹja ń lúwẹ̀ẹ́
+s3_neu_010	Mọ́tò ní táyà mẹ́rin
+s3_neu_011	Ilé ní ìlẹ̀kùn
+s3_neu_012	Fèrèsé wà ní yàrá
+s3_neu_013	Ìwé wà lórí tábìlì
+s3_neu_014	Kálámù wà fún kíkọ̀wé
+s3_neu_015	Aṣọ wà fún wíwọ̀
+s3_neu_016	Bàtà wà fún ẹsẹ̀
+s3_neu_017	Oúnjẹ wà fún jíjẹ
+s3_neu_018	Orí wà lókè ọrùn
+s3_neu_019	Ọwọ́ ní ìka
+s3_neu_020	Ojú wà fún ríríran
+s3_neu_021	Iná gbóná
+s3_neu_022	Yìnyín tutù
+s3_neu_023	Irin le àti wúwo
+s3_neu_024	Gilasi jẹ́ ohun ẹlẹgẹ́
+s3_neu_025	Ìmọ́lẹ̀ ń tan
+s3_neu_026	Òkunkun wà ní alẹ́
+s3_neu_027	Ẹfọ́ jẹ́ ewébẹ̀
+s3_neu_028	Ìmọ̀ jẹ́ agbára
+s3_neu_029	Ojú ọjọ́ yí padà
+s3_neu_030	Òkun ní iyọ̀
+s3_neu_031	Àwọ̀ funfun
+s3_neu_032	Àwọ̀ dúdú
+s3_neu_033	Àwọ̀ pupa
+s3_neu_034	Àwọ̀ àwọ̀
+s3_neu_035	Àwọ̀ omi òkun
+s3_neu_036	Àwọ̀ àgàdo
+s3_neu_037	Àwọ̀ àwo aláwọ̀ṣẹ
+s3_neu_038	Àwọ̀ eleede
+s3_neu_039	Àwọ̀ àwọ̀ẹjẹ
+s3_neu_040	Àwọ̀ àárọ̀
+s3_neu_041	Àwọ̀ rẹ̀ mọ́
+s3_neu_042	Àwọ̀ rẹ̀ ń tàn
+s3_neu_043	Àwọ̀ rẹ̀ ń bajẹ́
+s3_neu_044	Ó jẹ́ aláìríran
+s3_neu_045	Ó rí mọ́
+s3_neu_046	Ilé náà ga
+s3_neu_047	Ọ̀nà náà gùn
+s3_neu_048	Igi náà tóbi
+s3_neu_049	Omi náà móoru
+s3_neu_050	Omi náà tutù
+s3_neu_051	Òkúta yìí wúwo
+s3_neu_052	Aṣọ yìí fúyẹ́
+s3_neu_053	Yàrá yìí gbòòrò
+s3_neu_054	Ọ̀nà yìí híhá
+s3_neu_055	Ohun yìí jẹ́ ẹlẹgẹ́
+s3_neu_056	Ohun yìí le jù
+s3_neu_057	Ohun yìí rọ̀
+s3_neu_058	Ohun yìí dẹ́lẹ̀
+s3_neu_059	Ohun yìí kárákọ́
+s3_neu_060	Ó jẹ́ gígùn
+s3_neu_061	Ó jẹ́ kékeré
+s3_neu_062	Ó jẹ́ tẹ́lẹ̀
+s3_neu_063	Ó jẹ́ yíká
+s3_neu_064	Ó jẹ́ onígbọ̀ngbọ̀n
+s3_neu_065	Ó jẹ́ onírúurú
+s3_neu_066	Ó jẹ́ aláìmọ́
+s3_neu_067	Ó jẹ́ aláìléwu
+s3_neu_068	Ó jẹ́ olóró
+s3_neu_069	Ó jẹ́ alágbára
+s3_neu_070	Ó jẹ́ aláìlára
+s3_neu_071	Ó jẹ́ aláìgbẹ́
+s3_neu_072	Ó jẹ́ aláìgbóná
+s3_neu_073	Ó jẹ́ alátẹ̀nujẹ
+s3_neu_074	Ó jẹ́ aláìtúká
+s3_neu_075	Ó jẹ́ olórunsun
+s3_neu_076	Ó wà ní àárín
+s3_neu_077	Ó wà ní ẹ̀gbẹ́
+s3_neu_078	Ó wà ní òkè
+s3_neu_079	Ó wà ní ìsàlẹ̀
+s3_neu_080	Ó wà ní iwájú
+s3_neu_081	Ó wà ní ẹ̀yìn
+s3_neu_082	Ó wà ní abẹ́
+s3_neu_083	Ó wà lórí
+s3_neu_084	Ó wà nítòsí
+s3_neu_085	Ó wà jìnnà
+s3_neu_086	Ó wà ní inú
+s3_neu_087	Ó wà ní ìta
+s3_neu_088	Ó wà ní àárín méjì
+s3_neu_089	Ó wà lẹ́gbẹ̀
+s3_neu_090	Ó wà níwájú rẹ̀
+s3_neu_091	Ó kọjá lórí rẹ̀
+s3_neu_092	Ó kọjá nínú rẹ̀
+s3_neu_093	Ó wà ní ìdúnjóbé
+s3_neu_094	Ó wà ní ẹ̀bùn ọ̀nà
+s3_neu_095	Ó yípo yípo
+s3_neu_096	Ó wà lẹ́gbẹ̀ rẹ̀ tímọ́tímọ́
+s3_neu_097	Ó wà ní ọ̀nà jìnnà
+s3_neu_098	Ó ti kọjá
+s3_neu_099	Ó wà ní ẹ̀gbẹ́ òsì
+s3_neu_100	Ó wà ní ẹ̀gbẹ́ ọ̀tún
+s3_neu_101	Ó ń gòkè
+s3_neu_102	Ó ń sọkalẹ̀
+s3_neu_103	Ó wà ní ìha ìwọ̀ oòrùn
+s3_neu_104	Ó wà ní ìha ìlà oòrùn
+s3_neu_105	Ó wà ní ìha àríwá
+s3_neu_106	Ó wà ní ìha gúúsù
+s3_neu_107	Ó ti ya kúrò níbẹ̀
+s3_neu_108	Ó wà títí di òpin
+s3_neu_109	Ó kọjá ìpele
+s3_neu_110	Ó wà ní ìhà méjì
+s3_neu_111	Ìgbéra jẹ́ ìsọsọ
+s3_neu_112	Agbára máa ń gbé ohun
+s3_neu_113	Ìgbéra wà ní onírúurú ìlànà
+s3_neu_114	Ohun tó ń yára ni à ń pè ní ìbúgbàù
+s3_neu_115	Àyára wò ó
+s3_neu_116	Ìgbéra àárín yíyí ni à ń pè ní tọ́ọ̀kì
+s3_neu_117	Agbára tí ó ń tì ohun síwájú ni ìmúnidénà
+s3_neu_118	Ìwọ̀n ìgbéra ni Newton wò
+s3_neu_119	Ìdáwọ̀ le máa ń dínkù ìgbéra
+s3_neu_120	Títẹ ní ìwọ̀n rẹ̀ ní pásíkà
+s3_neu_121	Ẹ̀ẹ́ má ń tì ohun wọ inú omi
+s3_neu_122	Ìfẹ́ ilẹ̀ ni à ń pè ní àgbára ìwà ilẹ̀
+s3_neu_123	Ohun tó ń yípo yípo ní ìgbéra iyípo
+s3_neu_124	Ìṣan omi ní agbára ìgbéra
+s3_neu_125	Agbára tí a fi ṣiṣẹ́ ni iṣẹ́ ní ìmọ̀ sáyẹ́nsì
+s3_neu_126	Ìṣọ̀ gbígbóná ní ọ̀nà
+s3_neu_127	Ìgbóná àti ìtútù jẹ́ apá ìmọ̀ ìgbóná
+s3_neu_128	Ìmọ̀ ìgbóná ń ṣàlàyé bíi agbára gbígbóná ṣe ń yí padà
+s3_neu_129	Ìṣan afẹ́fẹ́ ní ìgbéra
+s3_neu_130	Ìgbóná àti ìtútura máa ń yí agbára padà
+s3_neu_131	Ohun jíjẹ ní agbára inú
+s3_neu_132	Ìgbéra tó yára jù ni ìmọ̀ sáyẹ́nsì ń pe ní ìbúgbàù
+s3_neu_133	Ìlọ ní ìwọ̀n rẹ̀
+s3_neu_134	Ìgbéra máa ń dúró nígbà tí agbára bá tán
+s3_neu_135	Agbára ìmúnidénà tì ọkọ̀ òfurufú síwájú
+s3_neu_136	Ìdáwọ̀ tó wà ní afẹ́fẹ́ jẹ́ ìdáwọ̀ afẹ́fẹ́
+s3_neu_137	Ìmúnidénà àti ìdáwọ̀ afẹ́fẹ́ máa ń jà
+s3_neu_138	Ìlọ síwájú pẹ̀lú ìyára ni à ń pè ní ìmúnisáré
+s3_neu_139	Ìpele ìgbóná ni à ń wò ní támóstàtì
+s3_neu_140	Àgbára ìlọ ni à ń wò ní kílówàtì
+s3_neu_141	Àkókò
+s3_neu_142	Ààyè
+s3_neu_143	Ìbẹ̀rẹ̀
+s3_neu_144	Òpin
+s3_neu_145	Òtítọ́
+s3_neu_146	Irọ́
+s3_neu_147	Dára
+s3_neu_148	Burú
+s3_neu_149	Ìmọ̀
+s3_neu_150	Àìmọ̀
+s3_neu_151	Àánú
+s3_neu_152	Ìbínú
+s3_neu_153	Àlàáfíà
+s3_neu_154	Ìṣòro
+s3_neu_155	Ojúṣe
+s3_neu_156	Ìfaradà
+s3_neu_157	Àìríran
+s3_neu_158	Aláìgbẹ́
+s3_neu_159	Ẹlẹgẹ́
+s3_neu_160	Ìgboyà
+s3_neu_161	Ìbẹ̀rù
+s3_neu_162	Ìgbẹ̀kẹ̀lé
+s3_neu_163	Ìpinnu
+s3_neu_164	Àṣìṣe
+s3_neu_165	Ìpadàbọ̀
+s3_neu_166	Ó ṣe é pẹ̀lú ìgboyà
+s3_neu_167	Wọ́n ṣe é láìjẹ́wọ̀
+s3_neu_168	Ó ṣe é pẹ̀lú ipa
+s3_neu_169	Ó rìn láì mọ ìlọ
+s3_neu_170	Ó ṣiṣẹ́ lọ̀nà aláìnídìí
+s3_neu_171	Ó ń rìn bí ẹni tó mu
+s3_neu_172	Wọ́n gbé e lọ kúrò pẹ̀lú ipa títí
+s3_neu_173	Ó ṣe é jẹ́jẹ́ àti ní ìṣọ̀ra
+s3_neu_174	Wọ́n ṣe é ní kíákíá
+s3_neu_175	Ó ṣe é ní dándán
+s3_neu_176	Ó sọ ọ̀rọ̀ ní gbangba
+s3_neu_177	Ó ṣe é ní àdásílẹ̀
+s3_neu_178	Ó ṣe é pẹ̀lú àánú
+s3_neu_179	Ó ń rìn bí ẹni tó ń jọ
+s3_neu_180	Wọ́n gbé e lọ láìsọ̀rọ̀
+s3_neu_181	Ó ṣe é lẹ́ẹ̀kan ṣoṣo
+s3_neu_182	Ó ṣe é léraléra
+s3_neu_183	Ó ṣe é pẹ̀lú ojú tití
+s3_neu_184	Ó ṣe é pẹ̀lú inú ìdùnnú
+s3_neu_185	Ó ṣe é lọ́nà ìkọlù
+s3_neu_186	Ó ṣe é pẹ̀lú ìmọ̀ àti ìmọ̀lára
+s3_neu_187	Ó ṣe é ní àárọ̀ kánkán
+s3_neu_188	Ó ṣe é àìmọ̀ kọ
+s3_neu_189	Ó ṣe é mọ̀ọ́mọ̀
+s3_neu_190	Ó ṣe é pẹ̀lú onírúurú ọ̀nà
+s3_neu_191	Ọ̀tún
+s3_neu_192	Òsì
+s3_neu_193	Inú
+s3_neu_194	Ìta
+s3_neu_195	Ọ̀la
+s3_neu_196	Àná
+s3_neu_197	Lónìí
+s3_neu_198	Báyìí
+s3_neu_199	Lẹ́yìn náà
+s3_neu_200	Nígbà gbogbo
+s3_que_001	Níbo lo gbé foonu mi sí?
+s3_que_002	Ta ló ń pè mí?
+s3_que_003	Èwo ló dára jù?
+s3_que_004	Kí ló fa ariwo yẹn?
+s3_que_005	Báwo la ṣe máa yanjú rẹ̀?
+s3_que_006	Nígbà wo ló bẹ̀rẹ̀?
+s3_que_007	Mélòó ló kù?
+s3_que_008	Ṣé òtítọ́ ni wọ́n sọ?
+s3_que_009	Kí ló wà nínú ọkàn rẹ?
+s3_que_010	Ṣé mo lè wọlé?
+s3_que_011	Ṣé o ti parí iṣẹ́?
+s3_que_012	Ta ló ni bata yìí?
+s3_que_013	Ṣé o rántí ohun tí mo sọ?
+s3_que_014	Níbo la ń lọ?
+s3_que_015	Kí ló dé tí o fi pẹ́?
+s3_que_016	Ṣé o mọ̀ pé mo nífẹ̀ẹ́ rẹ?
+s3_que_017	Ta ló fún ẹ ní kọ́kọ́rọ̀?
+s3_que_018	Kí ló ṣẹlẹ̀ sí ẹsẹ̀ rẹ?
+s3_que_019	Ṣé o ti jẹun lónìí?
+s3_que_020	Ṣé o ní ìfẹ́ sí i?
+s3_que_021	Kí lo sọ?
+s3_que_022	Ṣé o dáni lójú?
+s3_que_023	Ṣé òun náà ni?
+s3_que_024	Àbí bẹ́ẹ̀ kọ́?
+s3_que_025	Kí ló túmọ̀ sí?
+s3_que_026	Ṣé o gbọ́ mi yé?
+s3_que_027	Ṣé kò sí wàhálà?
+s3_que_028	Ṣé o ti pinnu tán?
+s3_que_029	Ǹjẹ́ ó ṣeé ṣe?
+s3_que_030	Báwo lo ṣe mọ̀?
+s3_que_031	Ṣé èmi ni?
+s3_que_032	Ṣé ìwọ ni?
+s3_que_033	Ṣé òtítọ́ tàbí irọ́?
+s3_que_034	Ṣé mo tọ̀nà?
+s3_que_035	Ṣé mo ṣìnà?
+s3_que_036	Kí ló kù?
+s3_que_037	Ṣé ó ti tán?
+s3_que_038	Ṣé a lè bẹ̀rẹ̀?
+s3_que_039	Ṣé o gba ohun tí mo sọ?
+s3_que_040	Ṣé ó yẹ kí n lọ?
+s3_que_041	Ta ló mọ ọ̀la?
+s3_que_042	Kí ni ayé jẹ́?
+s3_que_043	Níbo la ti wá?
+s3_que_044	Níbo la ń lọ?
+s3_que_045	Kí ni ìdí?
+s3_que_046	Ta ló lè dènà Ọlọ́run?
+s3_que_047	Ṣé ikú ló ń pani?
+s3_que_048	Ta ló fẹ́ kú?
+s3_que_049	Ta ló mọ ohun tó wà nínú ilẹ̀?
+s3_que_050	Ṣé owó ni gbogbo nǹkan?
+s3_que_051	Kí la wá wá ṣe láyé?
+s3_que_052	Ta ló lè sọ?
+s3_que_053	Kí ló ń bọ̀ lẹ́yìn?
+s3_que_054	Ṣé a ó ríra mọ́?
+s3_que_055	Kí ni òtítọ́?
+s3_que_056	Ṣé ìfẹ́ wà?
+s3_que_057	Kí la máa jẹ?
+s3_que_058	Kí la máa mu?
+s3_que_059	Kí la máa wọ̀?
+s3_que_060	Ta ló ń tàn wá?
+s3_sad_001	Ọkàn mi bàjẹ́
+s3_sad_002	Mo pàdánù ẹni ọ̀wọ́n
+s3_sad_003	Omijé kò dẹ́kun lójú mi
+s3_sad_004	Ayé sú mi
+s3_sad_005	Ó ti lọ sí ibi tí a kò ní padà
+s3_sad_006	Kò sí ìtùnú fún mi
+s3_sad_007	Ìbànújẹ́ yìí pọ̀ jù
+s3_sad_008	Mo dá wà ní ayé yìí
+s3_sad_009	Èéṣe tí èyí fi ṣẹlẹ̀?
+s3_sad_010	Ikú ti ṣe ọṣẹ́
+s3_sad_011	A ò ní rí i mọ́
+s3_sad_012	Ilé di ahoro
+s3_sad_013	Ẹrù ń bà mí
+s3_sad_014	Ọjọ́ burúkú èṣù gbomi mu
+s3_sad_015	Mo padà sọ nù
+s3_sad_016	Mo kùnà
+s3_sad_017	Gbogbo akitiyan mi já sí asán
+s3_sad_018	Ó já mi kulẹ̀
+s3_sad_019	Mi ò rówó san
+s3_sad_020	Wọ́n kọ̀ mí sílẹ̀
+s3_sad_021	Mo ti ṣe àṣìṣe ńlá
+s3_sad_022	Báwo ni mo ṣe fẹ́ bẹ̀rẹ̀?
+s3_sad_023	Kò sí ọ̀nà àbájáde
+s3_sad_024	Mo fẹ́ sọkún
+s3_sad_025	Inú bíbí ń pa mí
+s3_sad_026	Mo kábàámọ̀
+s3_sad_027	Ó yẹ kí n ti mọ̀
+s3_sad_028	Àǹfààní náà ti kọjá
+s3_sad_029	Kò sí ẹni tó fẹ́ràn mi
+s3_sad_030	Mo wà nínú ìṣòro
+s3_sad_031	Ara ń ni mí
+s3_sad_032	Orí ń fọ́ mi
+s3_sad_033	Mi ò lè sùn móru
+s3_sad_034	Àìsàn yìí kò lọ
+s3_sad_035	Mo ti rù
+s3_sad_036	Agbára mi ti pin
+s3_sad_037	Ọgbẹ́ ọkàn
+s3_sad_038	Ẹni tí a fẹ́ràn ló da wa
+s3_sad_039	Ọ̀rọ̀ náà dùn mí
+s3_sad_040	Mo fara pa
+s3_sad_041	Èrò ọkàn mi pò
+s3_sad_042	Mo ń jìyà
+s3_sad_043	Ìyà jẹ mí
+s3_sad_044	Kò rọrùn rárá
+s3_sad_045	Mo ti gbìyànjú títí
+s3_sad_046	Ẹ pẹ̀lẹ́ o
+s3_sad_047	Kò burú
+s3_sad_048	A kò lè ṣe nǹkan kan sí i
+s3_sad_049	Ọlọ́run a tù ẹ́ nínú
+s3_sad_050	Mú ọkàn le
+s3_sad_051	Ojú kì í pọ́n isin ká má jẹ ẹ́
+s3_sad_052	Ilé ayé kò tẹ́jú
+s3_sad_053	Ohun tí a kò lérò
+s3_sad_054	Ó ṣeni láàánú
+s3_sad_055	Omijé lojú mi
+s3_sad_056	Mo kẹ́dùn
+s3_sad_057	Àsìkò líle
+s3_sad_058	Ìrètí ti sọnù
+s3_sad_059	Mo wà nínú òkùnkùn
+s3_sad_060	Kò sí ẹnìkan
+s3_sur_001	Háà! Èyí ga!
+s3_sur_002	Ṣé òtítọ́ ni?
+s3_sur_003	Mi ò lè gbàgbọ́!
+s3_sur_004	Wo nǹkan!
+s3_sur_005	Ó yà mí lẹ́nu
+s3_sur_006	Ìwọ kọ́!
+s3_sur_007	Ó ti dé!
+s3_sur_008	Báwo lo ṣe ṣe é?
+s3_sur_009	Ọlọ́run o!
+s3_sur_010	Ó lẹ́wà gan-an!
+s3_sur_011	Iṣẹ́ ìyanu ni!
+s3_sur_012	Kò ṣẹlẹ̀ rí
+s3_sur_013	Ó ju ohun tí mo rò lọ
+s3_sur_014	Ṣé ìwọ ni?
+s3_sur_015	Orí mi ò!
+s3_sur_016	Èéwo!
+s3_sur_017	Kí ló ṣẹlẹ̀?
+s3_sur_018	Mogbé!
+s3_sur_019	Yéè!
+s3_sur_020	Ó pa mí!
+s3_sur_021	Ṣé ó kú?
+s3_sur_022	Iná ń jó!
+s3_sur_023	Àjànàkú sùn
+s3_sur_024	Kò ṣeé ṣe
+s3_sur_025	Ta ló sọ bẹ́ẹ̀?
+s3_sur_026	Ó bọ́ sílẹ̀
+s3_sur_027	Kò sí lórí àga
+s3_sur_028	Ó ti parẹ́
+s3_sur_029	Ṣé o ń ṣeré ni?
+s3_sur_030	Ojú mi kì í ṣe mi
+s3_sur_031	Lóòótọ́?
+s3_sur_032	Nígbà wo?
+s3_sur_033	Kí ni?
+s3_sur_034	Báwo?
+s3_sur_035	Níbo?
+s3_sur_036	Hẹn?
+s3_sur_037	Rárá o!
+s3_sur_038	Ó tún dé
+s3_sur_039	Ọ̀rọ̀ ńlá
+s3_sur_040	Ó ga o
+s3_sur_041	Kò yé mi mọ́
+s3_sur_042	Ṣé òun náà ni?
+s3_sur_043	Ó yàtọ̀
+s3_sur_044	Kò dára tó
+s3_sur_045	Mo rò pé o ti lọ
+s3_sur_046	Ó ti wá pẹ́ jù
+s3_sur_047	Èyí pọ̀ jù
+s3_sur_048	Aago méjìlá?
+s3_sur_049	O ò tíì jẹun?
+s3_sur_050	Ṣé o wà láàyè?
+s4_com_001	Kọ̀mpútà mi ti bàjẹ́ pátápátá, mo nílò tuntun
+s4_com_002	Láàpùtọ́ọ̀pù yìí fúyẹ́ àti ó dára fún ìrìn-àjò
+s4_com_003	Aiifonnu mi kò gbà sígínà mọ́, mo nílò iranlọwọ
+s4_com_004	Sámúsùngù tuntun ni mo fẹ́ ra, aiifonnu wọ́n
+s4_com_005	Àndírọ́ọ̀dù ni ó ṣiṣẹ́ lórí fóònù yìí
+s4_com_006	Aiifonnu ni ó dára fún ọmọ ilé ìwé, àmọ́ owó rẹ̀ pọ̀
+s4_com_007	Máàkì mi kọ̀ tàn, mo ti tẹ bọ́tìnì títàn è lé
+s4_com_008	Àpùù ṣe ohun tó dára pẹ̀lú aiifonnu àti Máàkì
+s4_com_009	Tábùlẹ̀ẹ̀tì mi ní ibojú tóbi, mo fẹ́ràn rẹ̀ fún kíka
+s4_com_010	Bátìrì aiifonnu mi kú kánkán jù, kò dára mọ́
+s4_com_011	Prínítà wa kò ṣiṣẹ́, inki ti tán nínú rẹ̀
+s4_com_012	Mo nílò ẹ̀rọ atẹ̀wé tuntun fún ọffísì
+s4_com_013	Mọ́ùsù kò ń gúnlẹ̀, Mo gbọ́dọ̀ rà tuntun
+s4_com_014	Kíbọ́ọ̀dù mi ti bàjẹ́, omi ṣubú sínú rẹ̀
+s4_com_015	Ibojú fóònù mi fọ́, ó ṣubú sílẹ̀
+s4_com_016	Kò sí ṣáájà USB fún Máàkì mi níbí
+s4_com_017	Ẹ̀rọ agbọrọsọ bùlútúúsù yìí kò so mọ́ fóònù mi
+s4_com_018	Iwájú ìbojú kàmẹ́rà náà dára fún fídíò ìpàdé
+s4_com_019	Rámù fóònù mi kéré, ó máa ń di nígbà gbogbo
+s4_com_020	Mo ra hádì díísìkì fún ìfipamọ́ fáìlì mi
+s4_com_021	USB mi kò han lórí kọ̀mpútà
+s4_com_022	Ó fẹ́ ìgbà pípẹ́ kí kọ̀mpútà tó tàn
+s4_com_023	Fáànù kọ̀mpútà ń pariwo jù, o ṣoro
+s4_com_024	Ẹ̀rọ mi gbóná jù, kò yẹ bẹ́ẹ̀
+s4_com_025	Ẹ̀rọ náà wúwo, kò rọrùn fún ìrìn-àjò
+s4_com_026	Wáfáì wa kò ṣiṣẹ́, ẹ pe ọmọ iṣẹ́ wẹ́ẹ̀bù
+s4_com_027	Dátà mi ti tán, mo nílò àfikún
+s4_com_028	Kíni pàsíwọ̀ọ̀dù wáfáì?
+s4_com_029	Kò sí netiwọ́ọ̀kì rárá níbí, ẹ jọ̀wọ́
+s4_com_030	Íńtánẹ́ẹ̀tì ń lọ kínkìnkín, fídíò ò ṣiṣẹ́
+s4_com_031	Mo ti so fóònù mi pọ̀ mọ́ wáfáì ọffísì
+s4_com_032	Dátà mi tán ní àárín fídíò pàtàkì
+s4_com_033	Ẹ fi hotspot yín sílẹ̀ fún mi díẹ̀, mo nílò rẹ̀
+s4_com_034	Ìsopọ̀ VPN ni mo ń lo láti mọ́ dátà mi
+s4_com_035	Wọ́n gé netiwọ́ọ̀kì ní àgbègbè wa fún ọjọ́ méjì
+s4_com_036	Àmì netiwọ́ọ̀kì kò dára nínú ilé, mo gbọ́dọ̀ jáde
+s4_com_037	Fóònù Glò mi ń lo dátà yára jù
+s4_com_038	MTN dára jù fún íńtánẹ́ẹ̀tì ní agbègbè wa
+s4_com_039	Éàtẹ̀lù kò ní sígína nínú ilé mi rárá
+s4_com_040	Mo ra gígabáìtì mẹ́wàá, ó tán ní ọjọ́ méjì
+s4_com_041	Àwọn ọmọ ń jẹ dátà mi pẹ̀lú Yúútúúbù
+s4_com_042	Mo ti gba ìméèlù, ó wa nínú ṣépámù
+s4_com_043	Ṣé o ti fi ìméèlù ránṣẹ́? Kò tíì dé
+s4_com_044	Mo fi ìwé náà so mọ́ ìméèlù náà
+s4_com_045	Ìméèlù náà padà, àdírẹ́sì kò tọ̀
+s4_com_046	Mo ṣe àyípadà pàsíwọ̀ọ̀dù mi nítorí ààbò
+s4_com_047	Wọ́n gbìyànjú láti wọ àkáǹtì mi
+s4_com_048	Fi ìfáàyèsí ìsọdọmẹ́jì sórí fóònù rẹ, ó ṣe pàtàkì
+s4_com_049	Àkáǹtì mi ti di, Gúúgùlù fẹ́ ìjẹ́rìísí
+s4_com_050	Wọ́n ja àkáǹtì mi, mo pàdánù gbogbo nǹkan
+s4_com_051	Mo ń wo Tíktọ́ọ̀kù fún wákàtí méjì, àkókò mi jáde
+s4_com_052	Fídíò mi lórí Tíktọ́ọ̀kù gba víúù ní mílíọ̀nù
+s4_com_053	Mo ń gba ìwé ẹ̀kọ́ lórí Yúútúúbù lójoojúmọ́
+s4_com_054	Tẹ sábúsùkírìíbù sórí ṣánnẹ́lù mi
+s4_com_055	Mo ṣe àpẹẹrẹ fídíò tuntun, yóò jáde lọ́la
+s4_com_056	Òun ni ó ṣe jẹ kí ìránṣẹ́ mi lórí Íńsìtàgráàmù dàgbà
+s4_com_057	Mo ṣe pòóstì lórí Fésìbùùkù, àwọn ènìyàn kò fèsì
+s4_com_058	Wọ́n ṣe laíkì àti kóòmẹ̀ǹtì lórí ìránṣẹ́ mi
+s4_com_059	Ẹni tó bá ṣe rírúdù lórí ìránṣẹ́ mi won ó dènà re
+s4_com_060	Mo ṣe rírúpòóstì fídíò rẹ̀ lórí ìtàn mi
+s4_com_061	X ti yí padà, ọ̀pọ̀lọpọ̀ ènìyàn ti kúrò
+s4_com_062	Àwọn ènìyàn ń lọ sí Tìrẹ́dùsù àti Rédìtì báyìí
+s4_com_063	Mo ń lo Wọ́tsápù fún ìṣòwò mi lójoojúmọ́
+s4_com_064	Wọ́n fi mi sínú grúùpù Wọ́tsápù tí mo kò mọ̀
+s4_com_065	Mo pa grúùpù náà, ó ń dún àárọ̀ kánkán
+s4_com_066	Ọmọ mi ń fi Wọ́tsápù sọ̀rọ̀ láàárín ìwé ní kilasì
+s4_com_067	Mo ṣe ẹ̀rọ bọ̀tì, ó máa ń fèsì fún àwọn oníbàárà
+s4_com_068	Ìtàn mi lórí Wọ́tsápù ń gba àwọn olùwòran
+s4_com_069	Mo ṣe láìfù lórí Íńsìtàgráàmù, àwọn ènìyàn wọlé
+s4_com_070	Wọ́n fi rípọ́ọ̀tì mí, àkáǹtì mi ti di
+s4_com_071	Mo fi kóòmẹ̀ǹtì kanṣoṣo ó dènà mi
+s4_com_072	Aligorídímù Tíktọ́ọ̀kù fún mi ní àwọn fídíò tó dára
+s4_com_073	Aligorídímù Fésìbùùkù ti yí padà, ìránṣẹ́ mi kò ríran mọ́
+s4_com_074	Mo ra àdéhùn ìránnilẹ́tí fún ìṣòwò mi lórí Íńsìtàgráàmù
+s4_com_075	Fídíò mi gba víúù mílíọ̀nù kan ní ọjọ́ kan
+s4_com_076	Ọmọ mi di olókìkí lórí Tíktọ́ọ̀kù, èmi àti rẹ̀ yà
+s4_com_077	Ń ṣe ìránṣẹ́ nínú àkójọ, dátà mi ń lo tán
+s4_com_078	Mo ṣe ìṣàkóso àkáǹtì míídíà àwùjọ fún iṣẹ́ mi
+s4_com_079	Wọ́n fún mi ní ṣékì nítorí àwọn fídíò Yúútúúbù mi
+s4_com_080	Ìsọmọbí lórí Tíktọ́ọ̀kù máa ń mú ẹ̀rù bá ọmọ
+s4_com_081	Ọpọlọ àtọwọ́dá ń yí ayé padà
+s4_com_082	Mo fi Ṣátígípítì kọ ìwé, ó ṣe é tán ní ìṣẹ́jú
+s4_com_083	AI kò gbọ́dọ̀ rọ́pò ojúṣe ènìyàn pátápátá
+s4_com_084	Mo fi AI ṣe àwòrán fún ìpolongo ìṣòwò mi
+s4_com_085	Ọpọlọ àtọwọ́dá mọ ohun tí o fẹ́ ṣáájú kí o tó sọ ọ́
+s4_com_086	Maikrósọ́ftì ti fi AI sínú gbogbo àwọn ètò rẹ̀
+s4_com_087	M.áàpù máa ń tọ́ka ọ̀nà fún mi nígbà ìrìn-àjò
+s4_com_088	Mo fi Gúúgùlù Dọ́kì kọ ìwé papọ̀ pẹ̀lú àwọn alábàákẹ́gbẹ̀
+s4_com_089	Wọ́n kọ àkọlé fún Maikrósọ́ftì Wọ́ọ̀dù nínú kíláàsì
+s4_com_090	Èkséèlì ni mo fi ṣe ìṣirò owó ìṣòwò mi
+s4_com_091	Mo ṣe ìgbéjáde pẹ̀lú Páàwẹ́pọ̀ọ̀ntì fún ìpàdé
+s4_com_092	Sùúmù ni a ń fi ṣe ìpàdé lórí ayélujára
+s4_com_093	Gúúgùlù Míítù dára fún àwọn ọmọ ilé ìwé
+s4_com_094	Maikrósọ́ftì Tíìmù ni ọffísì wa ń lo fún ìpàdé
+s4_com_095	Mo gbọ́ ohùn rẹ̀ dáadáa lórí Sùúmù
+s4_com_096	Tan kámẹ́rà rẹ, a kò ríran ọ
+s4_com_097	Ìbòjú mi tán, mo nílò Sùúmù lórí fóònù
+s4_com_098	Pàdé Sùúmù wa bẹ̀rẹ̀ ní aago mẹ́wàá, máa jáde
+s4_com_099	Àwọn ọmọ ilé ìwé wò kíláàsì lórí Yúútúúbù nígbà àkókò àjàkálẹ̀
+s4_com_100	Mo ṣe àwárí pẹ̀lú AI, ó mú iṣẹ́ mi rọrùn
+s4_com_101	Robọ́ọ̀tì yìí ń ṣiṣẹ́ dáadáa láì sùn
+s4_com_102	Ọpọlọ àtọwọ́dá máa ń kọ̀ láti inú dátà
+s4_com_103	Mo nílò alágbàtọ àtọwọ́dá sùgbọ́n kò tó sọ̀rọ̀ bí ènìyàn
+s4_com_104	Gúúgùlù ń gbọ́ ohùn mi kí ó tó fún mi ní àbájáde
+s4_com_105	Síríì lórí aiifonnu máa ń fèsì nigbagbogbo
+s4_com_106	Mo fi AI ṣe ìtúmọ̀ ọ̀rọ̀ Yorùbá sí èdè mìíràn
+s4_com_107	Ètò antifáìrọ̀sì ń dáàbò bo kọ̀mpútà mi
+s4_com_108	Kòkòrò wọ kọ̀mpútà mi, ó jẹ gbogbo fáìlì mi
+s4_com_109	Àpùù Stọ́ọ̀ kò gbà fọ́ọ̀mù mi, ó sọ àgbègbè kò ṣe
+s4_com_110	Mo dáwọ̀lé sínú àkáǹtì mi pẹ̀lú ìdánimọ̀ ojú
+s4_com_111	Ẹ̀rọ náà ṣe ìmúdójúìwọ̀n lóru, àwọn fáìlì mi yí padà
+s4_com_112	PDF fáìlì ni wọ́n fẹ́, kìí ṣe Wọ́ọ̀dù
+s4_com_113	Ẹ fún mi ní oṣuwọ̀n dátà, fáìlì yìí tóbi jù fún ìméèlù
+s4_com_114	Mo fi Kánfà ṣe àwòrán fún ìpolongo
+s4_com_115	Fọ́tọ̀ṣọ́pù jẹ́ ètò tó le, àmọ́ tó ní ìdárí
+s4_com_116	Mo gbé láàpùtọ́ọ̀pù mi lọ sí ìtọ́jú, ó tún ṣiṣẹ́
+s4_com_117	Onímọ̀ kọ̀mpútà sọ pé hádì díísìkì mi ti bàjẹ́
+s4_com_118	Owó àtúnṣe pọ̀ jù, ó fẹ́rẹ̀ tó owó tuntun
+s4_com_119	Mo ra kọ̀mpútà tẹ́lẹ̀ tó ṣiṣẹ́ dáadáa, ó yẹ
+s4_com_120	Tẹ̀lẹ̀ ni? Rárá, ra tuntun, kò yẹ kí o bẹ̀rẹ̀ pẹ̀lú tẹ́lẹ̀
+s4_com_121	Batiri fóònù mi gbó, kò gba ojú mọ́
+s4_com_122	Mo gbé fóònù mi lọ sí Oshodi láti rà bátìrì tuntun
+s4_com_123	Wọ́n gbìyànjú láti fi ẹ̀rọ àgbàyá sínú fóònù mi
+s4_com_124	Yàhúù ni wọ́n ń pe ìwà ọ̀daràn sáyíbà ní Nàìjíríà
+s4_com_125	Àwọn ọmọdé ń wà níwájú kọ̀mpútà jù, ó léwu
+s4_com_126	Owó ìṣòwò mi jáde lórí ayélujára, mo moore
+s4_com_127	Mo gba ìkílo nípa àwọn ìméèlù àtàtà, mo gbọ́dọ̀ ṣọ̀
+s4_com_128	Ẹ máa ṣe àrídájú sítà wẹ́bùsáìtì ṣáájú kí ẹ tó tẹ bọ́tìnì kankan
+s4_com_129	Àgbáyé ti di abúlé kan nítorí íńtánẹ́ẹ̀tì
+s4_com_130	Láìíńí intánẹ́ẹ̀tì, mo kò lè ṣe iṣẹ́ mi
+s4_com_131	Ìmọ̀ ẹ̀rọ jẹ́ ohun tó pọndandan fún àwọn ọmọ òde òní
+s4_com_132	Ọmọ mi ń kọ ètò kọ̀mpútà fún ara rẹ̀ ní Yúútúúbù
+s4_com_133	Páìtọ̀nù àti Jávàsìkírípùtì ni a máa ń kọ fún àwọn ọmọdé
+s4_com_134	Ẹ kọ́ ètò kọ̀mpútà, owó wà níbẹ̀
+s4_com_135	Iṣẹ́ ẹ̀rọ alágbèéká ní owó tó dára ní Nàìjíríà
+s4_com_136	A ń kọ ọmọ wa pẹ̀lú ẹ̀rọ, àmọ́ a ń ṣọ wọn
+s4_com_137	Ẹ máa ṣe àtẹ̀jáde àkọsílẹ̀ rẹ ṣáájú kí ìpàdé tó bẹ̀rẹ̀
+s4_com_138	Prìntà ọffísì kò ṣiṣẹ́, a gbọ́dọ̀ fi àwọ̀ tuntun ṣe
+s4_com_139	Mo fi ìpamọ́ ìkùukù tọ́jú gbogbo àwọn fọ́tò mi láìsí ìbẹ̀rù
+s4_com_140	Bàkúpù fáìlì rẹ, ẹ̀rọ kò ní máa dúró títí láé
+s4_com_141	Mo ṣe àtúnṣe ẹ̀rọ mi, ó tún ṣiṣẹ́ bí tuntun
+s4_com_142	Ṣe ìmúdójúìwọ̀n fóònù rẹ, àwọn kòkòrò tuntun wà
+s4_com_143	Ẹ máa ṣe ìmúdójúìwọ̀n nígbà wáfáì péré, kò gbọ́dọ̀ jẹ dátà
+s4_com_144	Fóònù tẹ́lẹ̀ mi ṣiṣẹ́ jù tuntun mi, mo ṣọ̀fọ̀
+s4_com_145	Àìmọ̀ ẹ̀rọ jẹ́ àbọ̀ àìmọ̀ ayé báyìí
+s4_com_146	Ẹ kọ́ bí a ṣe ń lo kọ̀mpútà, kò tó pẹ́
+s4_com_147	Ìmọ̀ ẹ̀rọ ń ran àwọn àgbàlagbà lọ́wọ́ pẹ̀lú ìpàdé ìdílé lórí Sùúmù
+s4_com_148	Ìṣòwò mi dàgbà nítorí ìpolongo lórí íńtánẹ́ẹ̀tì
+s4_com_149	Ẹ máa ṣọ ìpamọ́ dátà rẹ, àwọn tó fẹ́ jí i pọ̀
+s4_com_150	Àwọn tó mọ̀ ẹ̀rọ dára yóò rí ọjọ́ inú ìdùnnú
+s4_mat_001	Ìṣirò
+s4_mat_002	Kà
+s4_mat_003	Rò
+s4_mat_004	Àròpọ̀
+s4_mat_005	Ìyọkúrò
+s4_mat_006	Ìsọdipúpọ̀
+s4_mat_007	Pípín
+s4_mat_008	Èjì àti èjì jẹ́ ẹrin
+s4_mat_009	Mẹ́wàá yọ márùn-ún jẹ́ márùn-ún
+s4_mat_010	Mẹ́ta lónà méjì jẹ́ mẹ́fà
+s4_mat_011	Ogún pín sí méjì jẹ́ mẹ́wàá
+s4_mat_012	Dọ́gba
+s4_mat_013	Kò dọ́gba
+s4_mat_014	Tóbi ju
+s4_mat_015	Kéré sí
+s4_mat_016	Ìdá
+s4_mat_017	Ìdá méjì
+s4_mat_018	Ìdá mẹ́rin
+s4_mat_019	Ìdá mẹ́ta
+s4_mat_020	Pàsẹ́ntì
+s4_mat_021	Ìrísí
+s4_mat_022	Òbìrìkì
+s4_mat_023	Tiángù
+s4_mat_024	Sikuáà
+s4_mat_025	Rẹ́kítángù
+s4_mat_026	Láìnì
+s4_mat_027	Láìnì tààrà
+s4_mat_028	Láìnì kọ́lọkọ̀lọ
+s4_mat_029	Igun
+s4_mat_030	Igun mẹ́rin
+s4_mat_031	Àárín
+s4_mat_032	Egbé
+s4_mat_033	Òbòdo
+s4_mat_034	Pẹ́rẹ́ṣẹ
+s4_mat_035	Àyè
+s4_mat_036	Ìwọ̀n
+s4_mat_037	Gígùn
+s4_mat_038	Fífẹ̀
+s4_mat_039	Gíga
+s4_mat_040	Jìn
+s4_mat_041	Ìṣòro ìṣirò
+s4_mat_042	Wá ojútùú
+s4_mat_043	Ó le díẹ̀
+s4_mat_044	Ó rọrùn
+s4_mat_045	Mo ti gbà á
+s4_mat_046	Mi ò mọ̀ ọ́
+s4_mat_047	Ṣàlàyé rẹ̀
+s4_mat_048	Lo ọpọlọ rẹ
+s4_mat_049	Ka nọ́ńbà náà
+s4_mat_050	Kọ ìdáhùn
+s4_mat_051	Ṣé ó tọ̀nà?
+s4_mat_052	Kò tọ̀nà
+s4_mat_053	Tún un ṣe
+s4_mat_054	Máa ṣe é lọ
+s4_mat_055	Ìwé ìṣirò
+s4_mat_056	Kálukúlétọ̀
+s4_mat_057	Tẹ ẹ̀rọ
+s4_mat_058	Kò sí àbájáde
+s4_mat_059	Ó tóbi jù
+s4_mat_060	Nọ́ńbà náà pọ̀
+s4_mat_061	Òdo
+s4_mat_062	Kò sí nǹkan
+s4_mat_063	Àpapọ̀
+s4_mat_064	Ṣe àpapọ̀ rẹ̀
+s4_mat_065	Yọ kúrò
+s4_mat_066	Pín in
+s4_mat_067	Ìṣirò jẹ́ pàtàkì
+s4_mat_068	A ń lo ìṣirò lójoojúmọ́
+s4_mat_069	Ẹ jẹ́ ka wa Ìyàtò
+s4_mat_070	Ijọpọ apá kan
+s4_mob_001	Foonu mi
+s4_mob_002	Foonu rẹ ń dún
+s4_mob_003	Gbé ìpè náà
+s4_mob_004	Gé ìpè náà
+s4_mob_005	Mo fẹ́ pè ẹ́
+s4_mob_006	Kò lọ
+s4_mob_007	Láìní kírédìtì
+s4_mob_008	Mo fẹ́ ra káàdì
+s4_mob_009	Ka káàdì náà
+s4_mob_010	Bátìrì ti lọ silẹ̀
+s4_mob_011	Mo nílò páwàbáǹkì
+s4_mob_012	Ṣe foonu rẹ ní iná?
+s4_mob_013	Foonu mi ti kú
+s4_mob_014	Dátà mi ti tán
+s4_mob_015	Tan dátà rẹ
+s4_mob_016	Pa dátà rẹ
+s4_mob_017	Mo fẹ́ wo fídíò
+s4_mob_018	Fi àtẹjíṣẹ́ ránṣẹ́
+s4_mob_019	SMS ti wọlé
+s4_mob_020	Nọ́ńbà yẹn kò lọ
+s4_mob_021	Ó wà lórí ìpè mìíràn
+s4_mob_022	Foonu rẹ̀ ti kú
+s4_mob_023	Kò sí nẹ́tíwọ́ọ̀kì níbí
+s4_mob_024	Gbe foonu sẹ́gbẹ̀ẹ́
+s4_mob_025	Má tẹ foonu nígbà tí ò ń rìn
+s4_mob_026	Ṣe o ní Wọ́tsápù?
+s4_mob_027	Fún mi ní nọ́ńbà Wọ́tsápù rẹ
+s4_mob_028	Maa fi ránṣẹ́ lórí Wọ́tsápù
+s4_mob_029	Ṣe fídíò kòòlù
+s4_mob_030	Ohùn rẹ kò hàn
+s4_mob_031	Ó ń kán
+s4_mob_032	Mo fẹ́ ya fọ́tò
+s4_mob_033	Dúró, jẹ́ kí n ya fọ́tò
+s4_mob_034	Fọ́tò náà lẹ́wà
+s4_mob_035	Pa rẹ́
+s4_mob_036	Ṣe àtúnṣe fọ́tò
+s4_mob_037	Fi sínú sitátọ̀ọ̀sì
+s4_mob_038	Ta ló wo sitátọ̀ọ̀sì mi?
+s4_mob_039	Kò sí ààyè lórí foonu
+s4_mob_040	Foonu náà ti kún
+s4_mob_041	Pa àwọn fídíò rẹ́
+s4_mob_042	Foonu mi ń gbóná
+s4_mob_043	Ó ti bọ́ sínú omi
+s4_mob_044	Ibojú ti fọ́
+s4_mob_045	Mo fẹ́ tún ibojú ṣe
+s4_mob_046	Eló ni wọ́n ń tún foonu ṣe?
+s4_mob_047	Ṣíimù káàdì
+s4_mob_048	Foonu eléèméfà
+s4_mob_049	Bọ́ọ̀lù ń bọ̀ lórí foonu
+s4_mob_050	Mo fi sí ipò ìdákẹ́
+s4_mob_051	Hẹlò
+s4_mob_052	Ta ló ń sọ̀rọ̀?
+s4_mob_053	Èmi ni
+s4_mob_054	Mo fẹ́ bá Bọ́lá sọ̀rọ̀
+s4_mob_055	Kò sí nílé
+s4_mob_056	Dúró ná
+s4_mob_057	Pè mí padà
+s4_mob_058	Mi ò ní owó ìpè
+s4_mob_059	Flasi mi
+s4_mob_060	Gbé e sí sịpíkà
+s4_mob_061	Ariwo pọ̀, mi ò gbọ́
+s4_mob_062	Sọ̀rọ̀ sókè
+s4_mob_063	Mo wà ní ìpàdé
+s4_mob_064	Má pè mí mọ́
+s4_mob_065	Nọ́ńbà yìí kò tọ̀nà
+s4_mob_066	Ẹni tí ẹ pè kò sí lórí ìjókòó
+s4_mob_067	Ẹ gbìyànjú padà
+s4_mob_068	Láìpẹ́
+s4_mob_069	O ṣeun fún ìpè rẹ
+s4_mob_070	Àtòjọ àwọn olùbánisọ̀rọ̀
+s4_mob_071	Fi nọ́ńbà mi pamọ́
+s4_mob_072	Kí ni orúkọ rẹ?
+s4_mob_073	Mo ti fi pamọ́
+s4_mob_074	Pa á rẹ́ kúrò
+s4_mob_075	Dènà nọ́ńbà náà
+s4_mob_076	Foonu mi ń haáǹgì
+s4_mob_077	Ó lọra
+s4_mob_078	Kò ṣí
+s4_mob_079	Tẹ àmì ìkọ̀kọ̀
+s4_mob_080	Mo ti gbàgbé
+s4_mob_081	Ṣí i
+s4_mob_082	Tì í
+s4_mob_083	Àmì ìka
+s4_mob_084	Ojú foonu
+s4_mob_085	Kò dámọ̀
+s4_mob_086	Jọ̀wọ́, yá mi ní foonu rẹ
+s4_mob_087	Mo fẹ́ pe màmá mi
+s4_mob_088	Àpò foonu
+s4_mob_089	Gíláàsì ààbò
+s4_mob_090	Ẹ̀rọ gbohùngbohùn
+s4_mob_091	Gbé e sẹ́tí
+s4_mob_092	Mo ń gbọ́ orin
+s4_mob_093	Foonu jẹ́ kòṣeémánìí
+s4_mob_094	Ó ń gba àkókò
+s4_mob_095	Má di ẹrú foonu
+s4_mob_096	Foonu tuntun
+s4_mob_097	Foonu àtijọ́
+s4_mob_098	Ṣe pàṣípààrọ̀
+s4_mob_099	Mo ta foonu mi
+s4_mob_100	Kò sí ohun tí a kò lè fi foonu ṣe
+s4_sci_001	Ẹ̀kọ́ nípa ìgbésí ayé
+s4_sci_002	Ara ènìyàn
+s4_sci_003	Ẹ̀jẹ̀ ń gbé atẹ́gùn
+s4_sci_004	Ọkàn ń fa ẹ̀jẹ̀
+s4_sci_005	Ọpọlọ ń darí ara
+s4_sci_006	DNA ni àmì ìdámọ̀
+s4_sci_007	Àwọn kòkòrò àìlèfojúrí
+s4_sci_008	Fáírọ́ọ̀sì
+s4_sci_009	Àwọn ewéko ń mí
+s4_sci_010	Oòrùn ń fún ewéko ní agbára
+s4_sci_011	Àwọn ẹranko afọ́mọlọ́yàn
+s4_sci_012	Àwọn ẹranko afàyàfà
+s4_sci_013	Àwọn ẹyẹ
+s4_sci_014	Àwọn ẹja
+s4_sci_015	Ìtànkálẹ̀ àrùn
+s4_sci_016	Àjẹsára
+s4_sci_017	Ìró
+s4_sci_018	Ìran
+s4_sci_019	Òórùn
+s4_sci_020	Ìtọ́wò
+s4_sci_021	Ìfọwọ́kàn
+s4_sci_022	Igbó kìjikìji
+s4_sci_023	Àyíká wa
+s4_sci_024	Ìbàjẹ́ àyíká
+s4_sci_025	Àbójútó àyíká
+s4_sci_026	Kẹ́mísítírì
+s4_sci_027	Omi jẹ́ H2O
+s4_sci_028	Atẹ́gùn
+s4_sci_029	Afẹ́fẹ́ Ọ́síjìnì
+s4_sci_030	Kábọ́ọ̀nù
+s4_sci_031	Gáàsì
+s4_sci_032	Omi
+s4_sci_033	Nǹkan líle
+s4_sci_034	Àtọ́ọ̀mu
+s4_sci_035	Mólékù
+s4_sci_036	Ìdàpọ̀
+s4_sci_037	Ìyípadà
+s4_sci_038	Iná
+s4_sci_039	Ooru
+s4_sci_040	Otútù
+s4_sci_041	Dídi
+s4_sci_042	Yíyọ́
+s4_sci_043	Híhó
+s4_sci_044	Olóró
+s4_sci_045	Àsídì
+s4_sci_046	Iyọ̀
+s4_sci_047	Irin
+s4_sci_048	Wúrà
+s4_sci_049	Fàdákà
+s4_sci_050	Gúlúkóòsì
+s4_sci_051	Físíìsì
+s4_sci_052	Agbára
+s4_sci_053	Iná mọ̀nàmọ́ná
+s4_sci_054	Ìwọ̀n
+s4_sci_055	Ìwọ̀nba
+s4_sci_056	Ìyára
+s4_sci_057	Àkókò
+s4_sci_058	Ìfà
+s4_sci_059	Òòfà ayé
+s4_sci_060	Òòfà oòrùn
+s4_sci_061	Ìmọ́lẹ̀
+s4_sci_062	Ìró
+s4_sci_063	Agbára oòrùn
+s4_sci_064	Agbára afẹ́fẹ́
+s4_sci_065	Agbára omi
+s4_sci_066	Ẹ̀rọ
+s4_sci_067	Ẹ̀rọ ayọ́kẹ́lẹ́
+s4_sci_068	Ọkọ̀ òfuurufú
+s4_sci_069	Rọ́kẹ́ẹ̀tì
+s4_sci_070	Sátẹ́láìtì
+s4_sci_071	Agbára átọ́ọ̀mu
+s4_sci_072	Bọ́m̀bù
+s4_sci_073	Ìbúgbàù ńlá
+s4_sci_074	Ayé ń yí
+s4_sci_075	Òṣùpá ń tàn
+s4_sci_076	Ìwádìí ìjìnlẹ̀
+s4_sci_077	Onímọ̀ sáyẹ́ǹsì
+s4_sci_078	Àyẹ̀wò
+s4_sci_079	Àbájáde
+s4_sci_080	Àròsọ
+s4_sci_081	Ẹ̀rí
+s4_sci_082	Òtítọ́
+s4_sci_083	Àṣìṣe
+s4_sci_084	Àtúnṣe
+s4_sci_085	Ìwòsàn
+s4_sci_086	Ìdàgbàsókè
+s4_sci_087	Ìṣẹ̀dá
+s4_sci_088	Aṣẹ̀dá
+s4_sci_089	Ọgbọ́n
+s4_sci_090	Ìmọ̀
+s4_sci_091	Kíkọ́
+s4_sci_092	Kíyèsí
+s4_sci_093	Ṣe àkọsílẹ̀
+s4_sci_094	Ṣe àyípadà
+s4_sci_095	Àwárí tuntun
+s4_sci_096	Ayé ń tẹ̀síwájú
+s4_sci_097	Sáyẹ́ǹsì jẹ́ ìmọ̀
+s4_sci_098	Láìsí sáyẹ́ǹsì
+s4_sci_099	Ọjọ́ iwájú
+s4_sci_100	Ìyanu Ọlọ́run
+s4_soc_001	Fésíbúùkù
+s4_soc_002	Íńsítágíráàmu
+s4_soc_003	Tíwítà
+s4_soc_004	Tíkítọ́ọ̀kù
+s4_soc_005	Yúùtúùbù
+s4_soc_006	Mo ní àkádà lórí Fésíbúùkù
+s4_soc_007	Tẹ̀lé mi
+s4_soc_008	Mo ti tẹ̀lé ẹ
+s4_soc_009	Fẹ́ràn àwòrán yìí
+s4_soc_010	Ṣe àlàyé
+s4_soc_011	Pín in pẹ̀lú àwọn ọ̀rẹ́
+s4_soc_012	Mo pín in
+s4_soc_013	Ṣe àtẹ̀jáde
+s4_soc_014	Mo ri lórí ayélujára
+s4_soc_015	Ó ti tàn kálẹ̀
+s4_soc_016	Olókìkí lórí ayélujára
+s4_soc_017	Àwọn ọmọlẹ́yìn
+s4_soc_018	Mo ní ọ̀pọ̀ ọmọlẹ́yìn
+s4_soc_019	Kò sí ẹni tó fẹ́ràn rẹ̀
+s4_soc_020	Wọ́n ń sọ̀rọ̀ rẹ
+s4_soc_021	Fídíò yìí panilẹ́rìn-ín
+s4_soc_022	Wo ohun tí wọ́n ṣe
+s4_soc_023	Ó ya mi lẹ́nu
+s4_soc_024	Irọ́ lásán ni
+s4_soc_025	Má gba gbogbo ohun tí o kà gbọ́
+s4_soc_026	Ìròyìn ẹ̀rọ
+s4_soc_027	Wọ́n ti háàkì àkádà mi
+s4_soc_028	Mo gba ìpèpadà
+s4_soc_029	Dènà ẹni yẹn
+s4_soc_030	Ó ń yọ mí lẹ́nu
+s4_soc_031	Kò fèsì sí àtẹjíṣẹ́ mi
+s4_soc_032	Ó ti ri
+s4_soc_033	Kí ló wà lórí tírẹ́ńdì?
+s4_soc_034	Àṣà tuntun
+s4_soc_035	Gbogbo ayé ń ṣe é
+s4_soc_036	Mo fẹ́ ṣe fídíò ijó
+s4_soc_037	Ayé ayélujára
+s4_soc_038	Ayé gidi
+s4_soc_039	Yàtọ̀ sí ti ayélujára
+s4_soc_040	Àwòrán tí a tún ṣe
+s4_soc_041	Fíìtà
+s4_soc_042	Lo fíìtà
+s4_soc_043	O lẹ́wà lórí fọ́tò
+s4_soc_044	Ìbáṣepọ̀
+s4_soc_045	Ìwífún
+s4_soc_046	Aago ìwífún
+s4_soc_047	Tẹ aago
+s4_soc_048	Ìpolówó
+s4_soc_049	Fò ó
+s4_soc_050	Wo fídíò tán
+s4_soc_051	Ọ̀rọ̀ ìkọ̀kọ̀
+s4_soc_052	Wá sí DM
+s4_soc_053	Ọ̀rọ̀ àlùmọ̀kọ́
+s4_soc_054	Orúkọ ìmúlò
+s4_soc_055	Ìtàn
+s4_soc_056	Fi sí ìtàn rẹ
+s4_soc_057	Ó máa parẹ́ lẹ́yìn wákàtí mẹ́rin lélógún
+s4_soc_058	Fídíò kúkúrú
+s4_soc_059	Wò ó
+s4_soc_060	Máa wò ó lọ
+s4_soc_061	Ìrọ́ pọ̀ lórí ayélujára
+s4_soc_062	Má ṣe ìlara
+s4_soc_063	Ayé ayélujára kì í ṣe òtítọ́
+s4_soc_064	Ṣọ́ra fún àwọn oníwà pálapàla
+s4_soc_065	Dábòbò àṣírí rẹ
+s4_soc_066	Má fi gbogbo ayé rẹ hàn
+s4_soc_067	Ọ̀rọ̀ burúkú lè pa ènìyàn
+s4_soc_068	Jẹ́ onínúure
+s4_soc_069	Ronú kí o tó tẹ̀ ẹ́
+s4_soc_070	Ayélujára kò gbagbé
+s4_soc_071	Ó ń fa ìdààmú
+s4_soc_072	Fi foonu sílẹ̀ kí o sùn
+s4_soc_073	Àìsí oorun
+s4_soc_074	Ojú ń dùn mí
+s4_soc_075	Ìmọ́lẹ̀ foonu
+s4_soc_076	Ó ń ba ojú jẹ́
+s4_soc_077	Dín ìmọ́lẹ̀ kù
+s4_soc_078	Àsìkò ìsinmi
+s4_soc_079	Mo fẹ́ pa àkádà mi rẹ́
+s4_soc_080	Ó dìgbà lórí ayélujára
+s4_spa_001	Òfuurufú
+s4_spa_002	Ayé
+s4_spa_003	Oòrùn
+s4_spa_004	Òṣùpá
+s4_spa_005	Ìràwọ̀
+s4_spa_006	Ojú ọ̀run
+s4_spa_007	Pílánẹ́ẹ̀tì
+s4_spa_008	Màáìsì
+s4_spa_009	Júpítà
+s4_spa_010	Sátọ̀nù
+s4_spa_011	Agbáyé
+s4_spa_012	Ìràwọ̀ ń tàn
+s4_spa_013	Oòrùn mú
+s4_spa_014	Òṣùpá lẹ́wà
+s4_spa_015	Òṣùpá tuntun
+s4_spa_016	Òṣùpá kíkún
+s4_spa_017	Ìkùukù
+s4_spa_018	Sánmà
+s4_spa_019	Sánmà tó mọ́
+s4_spa_020	Òkùnkùn
+s4_spa_021	Gálásì
+s4_spa_022	Ọ̀nà wàràwàrà
+s4_spa_023	Ìràwọ̀ oníru
+s4_spa_024	Òkúta láti ọ̀run
+s4_spa_025	Ibi dúdú
+s4_spa_026	Rọ́kẹ́ẹ̀tì
+s4_spa_027	Àwọn arìnrìn-àjò òfuurufú
+s4_spa_028	Wọ́n lọ sí òṣùpá
+s4_spa_029	Wọ́n ń fò lókè
+s4_spa_030	Kò sí afẹ́fẹ́ níbẹ̀
+s4_spa_031	Wọ́n ń lúwẹ̀ẹ́ ní òfuurufú
+s4_spa_032	Sátẹ́láìtì ń yí ayé po
+s4_spa_033	Tẹlísíkóòpù
+s4_spa_034	Mo fi ń wo ìràwọ̀
+s4_spa_035	Ó jìnnà púpọ̀
+s4_spa_036	Ìrìn àjò sí òfuurufú
+s4_spa_037	NASA
+s4_spa_038	Imọ̀ sáyẹ́ǹsì òfuurufú
+s4_spa_039	A fẹ́ mọ̀ púpọ̀ sí i
+s4_spa_040	Ṣé ẹ̀dá míràn wà?
+s4_spa_041	Àwọn àjèjì láti òfuurufú
+s4_spa_042	Ọkọ̀ ayárabíàṣá
+s4_spa_043	Wọ́n gúnlẹ̀
+s4_spa_044	Ìgbéga
+s4_spa_045	A kò dá wà
+s4_spa_046	Ayé ń yí oòrùn po
+s4_spa_047	Òṣùpá ń yí ayé po
+s4_spa_048	Ọ̀sán àti òru
+s4_spa_049	Ìgbà ọdún
+s4_spa_050	Òòfà
+s4_spa_051	Ìṣubú
+s4_spa_052	Gíga
+s4_spa_053	Atẹ́gùn
+s4_spa_054	Ìmọ́lẹ̀ oòrùn
+s4_spa_055	Òjìji
+s4_spa_056	Ìwọ̀ oòrùn
+s4_spa_057	Ìlà oòrùn
+s4_spa_058	Àríwá
+s4_spa_059	Gúúsù
+s4_spa_060	Ìkún omi
+s4_spa_061	Ìṣíji Oòrùn
+s4_spa_062	Ìṣíji Òṣùpá
+s4_spa_063	Ó ṣokùnkùn
+s4_spa_064	Ayé tóbi
+s4_spa_065	A kéré gan-an
+s4_spa_066	Ọlọ́run tóbi
+s4_spa_067	Àwámáàrí
+s4_spa_068	Ìpìlẹ̀ ayé
+s4_spa_069	Òpin ayé
+s4_spa_070	Ìran kejì
+s4_spa_071	Kò lópin
+s4_spa_072	Àlà
+s4_spa_073	Ní ìparí ayé
+s4_spa_074	Òtútù òfuurufú
+s4_spa_075	Ooru oòrùn
+s4_spa_076	Agbára ńlá
+s4_spa_077	Ìbúgbàù
+s4_spa_078	Ìparun
+s4_spa_079	Ìwàláàyè
+s4_spa_080	Ṣé wọ́n wà níbẹ̀?
+s4_spa_081	A ń wá wọn
+s4_spa_082	Ìfọ̀rọ̀wérọ̀
+s4_spa_083	Rédíò
+s4_spa_084	Ìgbì
+s4_spa_085	Ìmọ́lẹ̀ ń rìn
+s4_spa_086	Ó yára ju ohùn lọ
+s4_spa_087	Ọdún ìmọ́lẹ̀
+s4_spa_088	Jìnnàjìnnà
+s4_spa_089	Lókè ọ̀run
+s4_spa_090	Ayé wa lẹ́wà
+s4_spa_091	A gbọ́dọ̀ tọ́jú rẹ̀
+s4_spa_092	Ilé wa
+s4_spa_093	Búlúù àti ewé
+s4_spa_094	Omi pọ̀ ní ayé
+s4_spa_095	Agbáyé kún fún ìyanu
+s4_spa_096	Mo fẹ́ lọ síbẹ̀
+s4_spa_097	Lálojú àlá
+s4_spa_098	Kò sí ẹnìkan tó mọ̀
+s4_spa_099	Àṣírí ńlá
+s4_spa_100	Ògo Ọlọ́run hàn
+s4_tech_001	Tẹ̀ ẹ́
+s4_tech_002	Tẹ bọ́tìnì yìí
+s4_tech_003	Yí i padà
+s4_tech_004	Fà á sókè
+s4_tech_005	Fà á sílẹ̀
+s4_tech_006	Fà á sẹ́gbẹ̀ẹ́
+s4_tech_007	Ṣe àfọ̀mọ́
+s4_tech_008	Mú u kúrò
+s4_tech_009	Ṣe àfikún
+s4_tech_010	Ṣe àyípadà
+s4_tech_011	Ṣe àtúnṣe
+s4_tech_012	Dènà rẹ̀
+s4_tech_013	Fún un láàyè
+s4_tech_014	Kọ̀ ọ́
+s4_tech_015	Gbà á
+s4_tech_016	Fi sínú rẹ̀
+s4_tech_017	Yọ ọ́ jáde
+s4_tech_018	Tan ìmọ́lẹ̀
+s4_tech_019	Dín ìmọ́lẹ̀ kù
+s4_tech_020	Ṣe ìdákẹ́
+s4_tech_021	Ṣe gbohùngbohùn
+s4_tech_022	Ṣe àwárí
+s4_tech_023	Wá a rí
+s4_tech_024	Pàdánù rẹ̀
+s4_tech_025	Ṣe àtúntò
+s4_tech_026	Ṣe àdàkọ fáìlì
+s4_tech_027	Lẹ fáìlì
+s4_tech_028	Pa fáìlì rẹ́
+s4_tech_029	Ṣe àgbéyọ
+s4_tech_030	Kó sínú pápá
+s4_tech_031	Tú u sílẹ̀
+s4_tech_032	Ṣe àtúnkọ
+s4_tech_033	Ṣe àtúnsọ
+s4_tech_034	Gbé e lọ
+s4_tech_035	Ṣe àjọpín
+s4_tech_036	Ṣe àkójọpọ̀
+s4_tech_037	Ṣe ìtọ́jú
+s4_tech_038	Ṣe àyẹ̀wò
+s4_tech_039	Dáàbò bò ó
+s4_tech_040	Ṣí i sílẹ̀ fún gbogbo ènìyàn
+s4_tech_041	Fi pamọ́ fún ara rẹ
+s4_tech_042	Ṣe àmì sí i
+s4_tech_043	Yọ àmì kúrò
+s4_tech_044	Ṣe àtẹ̀jáde
+s4_tech_045	Fa sẹ́yìn
+s4_tech_046	Mú padà
+s4_tech_047	Ṣe àkọsílẹ̀
+s4_tech_048	Dúró ná
+s4_tech_049	Tẹ̀síwájú
+s4_tech_050	Dáwọ́ dúró
+s4_tech_051	Kò ṣiṣẹ́
+s4_tech_052	Ó ti bàjẹ́
+s4_tech_053	Ṣe àtúnṣe àṣìṣe
+s4_tech_054	Àṣìṣe wáyé
+s4_tech_055	Gbìyànjú lẹ́ẹ̀kan sí i
+s4_tech_056	Kò dáhùn
+s4_tech_057	Dúró de èsì
+s4_tech_058	Ó ti já
+s4_tech_059	Tún sopọ̀
+s4_tech_060	Ṣe àyẹ̀wò ìsopọ̀
+s4_tech_061	Ó ti kún
+s4_tech_062	Pa ààyè rẹ́
+s4_tech_063	Ó ti gbóná jù
+s4_tech_064	Jẹ́ kí ó tutù
+s4_tech_065	Bátìrì kéré
+s4_tech_066	Fi sínú iná
+s4_tech_067	Yọ ọ́ kúrò nínú iná
+s4_tech_068	Kò gba iná
+s4_tech_069	Ó ti kún
+s4_tech_070	Foonu ti kú
+s4_tech_071	Ṣe àgbéyẹ̀wò ẹrọ
+s4_tech_072	Kàn sí olùpèsè
+s4_tech_073	Kò sí ojútùú
+s4_tech_074	Mo ti tún un ṣe
+s4_tech_075	Ó ti dára
+s4_tech_076	Ṣe fọ́máàtì
+s4_tech_077	Gbogbo nǹkan máa parẹ́
+s4_tech_078	Ṣe àfọwọ́sí
+s4_tech_079	Kọ̀
+s4_tech_080	Ṣe ìfọwọ́sí
+s4_tech_081	Ti wọlé
+s4_tech_082	Ti jáde
+s4_tech_083	Ṣe àforúkọsílẹ̀
+s4_tech_084	Ṣe àgbékalẹ̀ ètò
+s4_tech_085	Ṣe ìbámu
+s4_tech_086	Ṣe àyípadà èdè
+s4_tech_087	Ṣe àtúnṣe ètò
+s4_tech_088	Ṣe àgbéga
+s4_tech_089	Ṣe ìmúdójúìwọ̀n
+s4_tech_090	Ẹ̀yà tuntun
+s4_tech_091	Ẹ̀yà àtijọ́
+s4_tech_092	Kò bá a mu
+s4_tech_093	Ó bá a mu
+s4_tech_094	Ṣe àmúlò
+s4_tech_095	Pa títì
+s4_tech_096	Ṣe àwárí ibi tí o wà
+s4_tech_097	Tan GPS
+s4_tech_098	Ṣe àfihàn
+s4_tech_099	Fi pamọ́
+s4_tech_100	Ètò náà ti balẹ̀
+s5_cul_001	Ọdún Ẹ̀yọ̀ lẹ́wà gan-an ní Èkó
+s5_cul_002	Àwọn Ẹ̀yọ̀ ń fò mọ́lẹ̀ pẹ̀lú ọ̀pá òpàmbàtà
+s5_cul_003	Ọdún Oṣun Òṣogbo kún fún àṣà
+s5_cul_004	Arúgbá gbé ẹrù mímọ́ lọ sí odò
+s5_cul_005	Ọdún Orò kò gba obìnrin láàyè níta
+s5_cul_006	Ọdún Iṣu tuntun ti dé
+s5_cul_007	A ó jẹ iṣu tuntun pẹ̀lú ayọ̀
+s5_cul_008	Ọdún Ògún wáyé ní Òǹdó
+s5_cul_009	Gèlèdẹ́ ń jó fún àwọn ìyá wa
+s5_cul_010	Ọdún Agẹmọ ní ìlú Ìjẹ̀bú
+s5_cul_011	Gbọ̀ǹgbọ̀ àṣà wa nìyí
+s5_cul_012	Ẹ jẹ́ ká tọ́jú ogún ìbílẹ̀ wa
+s5_cul_013	Ọmọ Yorùbá, má gbàgbé ilé
+s5_cul_014	Àṣà wa lẹwà ju ti wọn lọ
+s5_cul_015	Inú mi dùn láti jẹ́ ọmọ Yorùbá
+s5_cul_016	Mo wọ aṣọ òkè dudu àti funfun
+s5_cul_017	Agbádá rẹ̀ fẹ̀ gan-an
+s5_cul_018	Bùbá àti ìró ni màmá mi wọ̀
+s5_cul_019	Fìlà yìí yẹ orí rẹ
+s5_cul_020	Gèlè náà ga bí òkè
+s5_cul_021	Ìlẹ̀kẹ̀ ọrùn rẹ̀ ń dán
+s5_cul_022	Aṣọ àńkárá tuntun ni mo rà
+s5_cul_023	Ẹ dẹ́kun aṣọ kíkó
+s5_cul_024	Orìkì aṣọ òkè
+s5_cul_025	Aṣọ dídára ni ìṣọ̀kan
+s5_cul_026	Ẹ kú imúra lónìí
+s5_cul_027	Ojú rẹ dán pẹ̀lú tírà
+s5_cul_028	Kò sí ohun tó dàbí àṣà wa
+s5_cul_029	Mo fẹ́ kọ́ bí a ṣe ń hun aṣọ
+s5_cul_030	Aṣọ kò ní tán ní ilé wa
+s5_cul_031	Ọmọlúàbí ni gbogbo ènìyàn ń fẹ́
+s5_cul_032	Bọ̀wọ̀ fún àgbà, kí o lè pẹ́
+s5_cul_033	Ìtìjú kì í ṣe ìbẹ̀rù
+s5_cul_034	Ẹnì kàn kì í jẹ́ kí ìlú dùn
+s5_cul_035	Ìfẹ́ àti sùúrù ni òpó ilé
+s5_cul_036	Má ṣe hùwà ìdàrúdàpọ̀
+s5_cul_037	Òtítọ́ ni orúkọ kejì ọmọlúàbí
+s5_cul_038	Sọ̀rọ̀ rere sí gbogbo ènìyàn
+s5_cul_039	Ayé ń wo ìwà rẹ
+s5_cul_040	Orúkọ rere sàn ju wúrà lọ
+s5_cul_041	A sọ ọmọ lórúkọ lẹ́yìn ọjọ́ kẹjọ
+s5_cul_042	Oyin, iyọ̀, àti omi ni a lò
+s5_cul_043	Ayẹyẹ ìsọmọlórúkọ dùn gan-an
+s5_cul_044	Ìgbéyàwó ìbílẹ̀ ti bẹ̀rẹ̀
+s5_cul_045	Ìyàwó bọ̀ sílẹ̀ láti kí àwọn àna
+s5_cul_046	Àwa la ni ìyàwó wa
+s5_cul_047	Ẹ fún ọkọ ìyàwó ní ààyè
+s5_cul_048	Ìwàrẹ̀ ni ohun tí a ń kọ́ ọmọ
+s5_cul_049	Ẹ dọ̀balẹ̀ kí ẹ kí bàbá
+s5_cul_050	Kunlẹ̀ kí o kí ìyá rẹ
+s5_cul_051	Àṣà ìkíni jẹ́ pàtàkì
+s5_cul_052	Ẹ káàárọ̀ o, màmá
+s5_cul_053	Ẹ káalẹ́ o, bàbá
+s5_cul_054	Ẹ kú iṣẹ́ o, ará ilé
+s5_cul_055	Àṣà wa kò ní parẹ́
+s5_cul_056	Àgbà kì í wà lọ́jà kí orí ọmọ tuntun wọ́
+s5_cul_057	Bí a bá ṣubú lọ́jọ́ méje, a ó dìde lọ́jọ́ mẹ́jọ
+s5_cul_058	Ìyá ni wúrà, bàbá ni dígí
+s5_cul_059	Àjẹjẹ ọwọ́ kan kò lè gbé ẹrù dórí
+s5_cul_060	Ìṣọ̀kan ni agbára
+s5_cul_061	Orí rere ni mo fẹ́
+s5_cul_062	Má ṣe gbàgbé orísun rẹ
+s5_cul_063	Ilẹ̀ Yorùbá dára gan-an
+s5_cul_064	Inú mi dùn láti jẹ́ ọmọ bíbí ilẹ̀ yìí
+s5_cul_065	Ayé ń tẹ̀síwájú nínú àṣà
+s5_cul_066	Ẹ jẹ́ ká jọ jó ijó ìbílẹ̀
+s5_cul_067	Ìlù náà ń dún fún àṣà
+s5_cul_068	Orin yìí kún fún orìkì
+s5_cul_069	Ìyá mi kọ́ mi ní ọgbọ́n ayé
+s5_cul_070	Bàbá mi fi àṣà kọ́ mi
+s5_cul_071	Ẹ kú ìranti àwọn baba wa
+s5_cul_072	A kò ní sọ àṣà nù
+s5_cul_073	Ọjọ́ iwájú á dára
+s5_cul_074	Kí ayọ̀ kún ilé wa
+s5_cul_075	Àṣà ni ohun tàbí
+s5_cul_076	Ẹ gbé e lárugẹ
+s5_cul_077	Inú mi dùn púpọ̀
+s5_cul_078	Yorùbá kò ní rẹyìn
+s5_cul_079	Ìlọsíwájú ni tiwa
+s5_cul_080	Ó dìgbà ọdún míràn
+s5_gam_001	Ẹ jẹ́ kí á ta ayò ọpọ́n
+s5_gam_002	Mo fẹ́ jẹ ọmọ mẹ́rin
+s5_gam_003	O ò mọ ayò ta rárá
+s5_gam_004	Ọgbọ́n ni ayò ń fẹ́
+s5_gam_005	Sọntíku ni eré ọmọdé
+s5_gam_006	Ẹ ká lọ sí ìta láti ṣeré
+s5_gam_007	Eré òṣùpá dùn
+s5_gam_008	Bọ́ọ̀lù àfẹsẹ̀gbá ní ìgboro
+s5_gam_009	Ten-ten ni ijó ọmọ obìnrin
+s5_gam_010	Mo ti borí rẹ nínú ten-ten
+s5_gam_011	Ẹnì kọ̀ọ̀kan á gba tirẹ̀
+s5_gam_012	Má ṣe lu àwọn ọmọ yòókù
+s5_gam_013	Ìbákasíẹ ni eré agbára
+s5_gam_014	Bọ̀jú-bọ̀jú, o ti rí mi?
+s5_gam_015	Olóòótọ́ eré
+s5_gam_016	Lúdò náà kún fún ayọ̀
+s5_gam_017	Èmi ni mo kọ́kọ́ dé ilé
+s5_gam_018	Dá dáìsì náà
+s5_gam_019	Ó gba mẹ́fà
+s5_gam_020	Whot ni káàdì tó dùn
+s5_gam_021	Ṣa méjì!
+s5_gam_022	Mi ò ní káàdì mọ́
+s5_gam_023	Ìṣẹ́gun ni tìmi
+s5_gam_024	Ẹ jẹ́ ká tún un gbá
+s5_gam_025	Má ṣe ṣe iyanjẹ́
+s5_gam_026	Eré náà mọ́ tónítóní
+s5_gam_027	Iyanjẹ́ kì í jẹ́ kí eré dùn
+s5_gam_028	Ẹ kú eré o
+s5_gam_029	Ó jẹ́ eré ọpọlọ
+s5_gam_030	Inú mi dùn sí eré náà
+s5_gam_031	Ẹ jẹ́ kí á gbá kọ́rọ̀
+s5_gam_032	Eré sísá ní pápá
+s5_gam_033	Ta ló yára jù?
+s5_gam_034	Mo ti dé ibẹ̀
+s5_gam_035	Gìdígìdí kò yẹ ọmọ obìnrin
+s5_gam_036	Ẹ ṣọ́ra fún ìfara-pa
+s5_gam_037	Ẹ yọ̀ mọ́ ara yín
+s5_gam_038	Ó ti pẹ́ tí a ti ṣeré báyìí
+s5_gam_039	Eré ìgbà èwe
+s5_gam_040	Ó ń mú inú mi dunnú
+s5_gam_041	Jẹ́ kí á jọ sáré
+s5_gam_042	Má ṣe pẹ́
+s5_gam_043	Dúró dè mí
+s5_gam_044	Mo ń bọ̀
+s5_gam_045	Gbogbo wa ni a ó jọ yọ̀
+s5_gam_046	Àṣìṣe kò sí
+s5_gam_047	Eré ni ayé
+s5_gam_048	Ẹ jẹ́ kí á gbádùn rẹ̀
+s5_gam_049	Inú mi tẹ́ lọ́rùn
+s5_gam_050	Mo ti borí
+s5_gam_051	Ẹ kú ìgbìyànjú
+s5_gam_052	Tún un ṣe
+s5_gam_053	Gbìyànjú sí i
+s5_gam_054	Ọjọ́ míràn á dára
+s5_gam_055	Ẹ kú oríire
+s5_gam_056	Ayẹyẹ eré
+s5_gam_057	Fídío gemù
+s5_gam_058	Ìwọ ni o gba ife
+s5_gam_059	O kare!
+s5_gam_060	Ó tán níbí
+s5_mus_001	Ìlù dùndún ń sọ̀rọ̀
+s5_mus_002	Gbá bàtá náà dáadáa
+s5_mus_003	Gangan ni ìlù ọ̀rẹ́
+s5_mus_004	Ṣẹ̀kẹ̀rẹ̀ ń mì, inú ń dùn
+s5_mus_005	Orin orìkì bàbá mi
+s5_mus_006	Ẹ kọrin ìyìn sí ọba
+s5_mus_007	Agogo ń dún ní tẹ́ḿpìlì
+s5_mus_008	Ìyá ìlù ló ń darí àwọn yòókù
+s5_mus_009	Orin Apàlà dùn mọ́ mi
+s5_mus_010	Fújì ni orin ayẹyẹ
+s5_mus_011	Jùjú orin ni King Sunny Adé mọ̀ sọ
+s5_mus_012	Fẹlá Kútì jẹ́ akọni orin
+s5_mus_013	Orin ìbílẹ̀ kún fún ọgbọ́n
+s5_mus_014	Ẹ jó sí ìlù náà
+s5_mus_015	Orin yìí mú kí n rántí ilé
+s5_mus_016	Ìró agbè
+s5_mus_017	Ọmọlẹ́yìn orin
+s5_mus_018	Ẹ jọ̀wọ́, ẹ dín ariwo kù
+s5_mus_019	Orin mímọ́ nìyí
+s5_mus_020	Ayé kún fún orin
+s5_mus_021	Afrobeat ti tàn kálẹ̀ àgbáyé
+s5_mus_022	Wizkid àti Davido jẹ́ gbajúmọ̀
+s5_mus_023	Búrnà Bọ́yì gba àmì-ẹ̀yẹ Grammys
+s5_mus_024	Orin òde-òní yára gan-an
+s5_mus_025	Mo fẹ́ gba fídíò orin náà
+s5_mus_026	Gítà ń dún tẹ́rẹ́tẹ́rẹ́
+s5_mus_027	Piánò ń kọrin fún àlàáfíà
+s5_mus_028	Sákísófóònù ń dún jẹ́jẹ́
+s5_mus_029	Orin hip-hop ń mú inú dunnú
+s5_mus_030	A ń jó sí orin tuntun
+s5_mus_031	Akọrin náà ní ohùn dídùn
+s5_mus_032	Ẹ lù ìlù náà kí ó kún
+s5_mus_033	Kọnṣátì náà kún fún èrò
+s5_mus_034	Mo ra tìkẹ́ẹ̀tì láti wo akọrin
+s5_mus_035	Orin orílẹ̀-èdè wa nìyí
+s5_mus_036	Orin ni oògùn ọkàn
+s5_mus_037	Maa sọ̀rọ̀ orin títí dálẹ́
+s5_mus_038	Inú mi dùn sí orin náà
+s5_mus_039	Ó mú kí n fẹ́ jó
+s5_mus_040	Orin ni ìṣọ̀kan
+s5_mus_041	Ẹ kọrin pẹ̀lú ayọ̀
+s5_mus_042	Ìlù náà ń gbọ̀n lórí ilẹ̀
+s5_mus_043	Ohùn rẹ̀ ti dákẹ́
+s5_mus_044	Orin ìbànújẹ́
+s5_mus_045	Ó mú omijé wá lójú mi
+s5_mus_046	Orin ìṣẹ́gun
+s5_mus_047	Ẹ yọ̀, ẹ kọrin
+s5_mus_048	Ìlù náà ti já
+s5_mus_049	Mo nílò gèlè tuntun fún ijó
+s5_mus_050	Orin òru dùn mọ́ra
+s5_mus_051	Ẹ jẹ́ ká jọ kọrin náà
+s5_mus_052	Ohùn àwọn ọmọdé dára
+s5_mus_053	Kíá-kíá ni ìlù náà ń dún
+s5_mus_054	Máṣe jẹ́ kí orin náà dákẹ́
+s5_mus_055	Orin ayẹyẹ ìgbéyàwó
+s5_mus_056	Inú akọrin náà dùn
+s5_mus_057	Ẹ fún un ní owó
+s5_mus_058	Ayẹyẹ náà gbóná lónìí
+s5_mus_059	Mo nífẹ̀ẹ́ sí bàtá
+s5_mus_060	Ó jẹ́ àṣà wa
+s5_mus_061	Orin àdákọ
+s5_mus_062	Orin àpapo
+s5_mus_063	Olórí akọrin
+s5_mus_064	Ẹgbẹ́ akọrin
+s5_mus_065	Ohùn òkè
+s5_mus_066	Ohùn ìsàlẹ̀
+s5_mus_067	Ohùn àárín
+s5_mus_068	Ìwọ̀n orin
+s5_mus_069	Ìyára orin
+s5_mus_070	Orin dídùn
+s5_mus_071	Mo ń kọ́ bí a ṣe ń lu ìlù
+s5_mus_072	Ìlù gangan kò rọrùn
+s5_mus_073	Ó gba sùúrù
+s5_mus_074	Maa lu ìlù náà dálẹ́
+s5_mus_075	Orin ni ẹ̀mí
+s5_mus_076	Ẹ mọrírì àwọn akọrin wa
+s5_mus_077	Inú wọn ń dùn láti kọrin
+s5_mus_078	Orin àṣẹ́gun
+s5_mus_079	Orin ire nìyí
+s5_mus_080	Ẹ kọrin títí ayé
+s5_pol_001	Ìjọba
+s5_pol_002	Ààrẹ
+s5_pol_003	Gómìná
+s5_pol_004	Sínétọ̀
+s5_pol_005	Ilé Ìgbìmọ̀ Aṣòfin
+s5_pol_006	Òfin
+s5_pol_007	Òfin orílẹ̀ èdè
+s5_pol_008	Ìjọba ti Àpapọ̀
+s5_pol_009	Ìjọba Ìpínlẹ̀
+s5_pol_010	Ìjọba Ìbílẹ̀
+s5_pol_011	Alága
+s5_pol_012	Kánísọ́lọ̀
+s5_pol_013	Mínísítà
+s5_pol_014	Kọmíṣọ́nà
+s5_pol_015	Oba aládé
+s5_pol_016	Baálẹ̀
+s5_pol_017	Ìjọba tiwantiwa
+s5_pol_018	Ìjọba ológun
+s5_pol_019	Òṣèlú
+s5_pol_020	Ẹgbẹ́ òṣèlú
+s5_pol_021	Àtakò
+s5_pol_022	Àbá
+s5_pol_023	Ìwé àṣẹ
+s5_pol_024	Ilé ẹjọ́
+s5_pol_025	Adájọ́
+s5_pol_026	Ọlọ́pàá
+s5_pol_027	Sọ́jà
+s5_pol_028	Ẹwọ̀n
+s5_pol_029	Burogí
+s5_pol_030	Aṣojú
+s5_pol_031	Ìdìbò ń bọ̀
+s5_pol_032	Lọ dìbò
+s5_pol_033	Ìbò rẹ ni agbára rẹ
+s5_pol_034	Má ta ibò rẹ
+s5_pol_035	Káàdì olùdìbò
+s5_pol_036	A fẹ́ ìyípadà
+s5_pol_037	Ta ni o máa dìbò fún?
+s5_pol_038	Mo ti dìbò
+s5_pol_039	Ìbò náà jẹ́ òmìnira
+s5_pol_040	Ìbò náà jẹ́ èrú
+s5_pol_041	Wọ́n ji àpótí ìbò gbé
+s5_pol_042	ìwà ipá
+s5_pol_043	Jọ̀wọ́, ṣe ètò ìdìbò ní àlàáfíà
+s5_pol_044	Kí la o rí?
+s5_pol_045	Wọ́n ń ka ìbò
+s5_pol_046	Aṣẹ́gun
+s5_pol_047	Olùborí
+s5_pol_048	Wọ́n ti kéde èsì
+s5_pol_049	Ayẹyẹ ìbúra
+s5_pol_050	Ààrẹ tuntun
+s5_pol_051	Orílẹ̀ èdè wa
+s5_pol_052	Nàìjíríà
+s5_pol_053	Ọmọ orílẹ̀ èdè
+s5_pol_054	Ẹ̀tọ́ ọmọnìyàn
+s5_pol_055	Ìwà ìbàjẹ́
+s5_pol_056	Wọ́n ń kowó je
+s5_pol_057	Kò sí iná, kò sí omi
+s5_pol_058	Ojú pọ́n wa
+s5_pol_059	Owó ọjà wọ́n
+s5_pol_060	Ebi ń pa ará ìlú
+s5_pol_061	Ààbò kò tó
+s5_pol_062	Àwọn ajínigbé
+s5_pol_063	Ìjọba gbọ́dọ̀ ṣe nǹkan
+s5_pol_064	A ń fẹ̀hónú hàn
+s5_pol_065	Ìwọ́de
+s5_pol_066	Àtúnṣe
+s5_pol_067	Ìpínlẹ̀
+s5_pol_068	Epo rọ̀bì
+s5_pol_069	Owó epo
+s5_pol_070	Ilẹ̀ wa lóró
+s5_pol_071	Àwọn ọ̀dọ́
+s5_pol_072	Ọ̀dọ́ ni ọjọ́ iwájú
+s5_pol_073	Ẹlẹ́yàmẹ̀yà
+s5_pol_074	Ìṣọ̀kan
+s5_pol_075	Alaáfíà
+s5_pol_076	Ogun
+s5_pol_077	Ààlà
+s5_pol_078	Iwé ìrìnnà
+s5_pol_079	Fíísà
+s5_pol_080	Jápa
+s5_pol_081	Kò tọ́
+s5_pol_082	Ó yẹ kí a sọ òtítọ́
+s5_pol_083	Ta ló ń darí wa?
+s5_pol_084	Adarí rere
+s5_pol_085	Adarí burúkú
+s5_pol_086	Wọ́n ń purọ́ fún wa
+s5_pol_087	Ìlérí lásán
+s5_pol_088	A ti gbọ́ èyí tẹ́lẹ̀
+s5_pol_089	Ẹ jẹ́ kí a ṣe sùúrù
+s5_pol_090	Sùúrù ti tán
+s5_pol_091	A nílò ìdàgbàsókè
+s5_pol_092	Iná mọ̀nàmọ́ná
+s5_pol_093	Ojú ọ̀nà dára
+s5_pol_094	Ilé ìwé gidi
+s5_pol_095	Ilé ìwòsàn
+s5_pol_096	Àwọn ohun amáyéderùn
+s5_pol_097	San owó orí
+s5_pol_098	Bọ̀wọ̀ fún òfin
+s5_pol_099	Orin orílẹ̀ èdè
+s5_pol_100	Ará ilé
+s5_pol_101	Mo nífẹ̀ẹ́ orílẹ̀ èdè mi
+s5_pol_102	Ṣùgbọ́n ó su mí
+s5_pol_103	Ìrètí ń bẹ
+s5_pol_104	Ọlọ́run yóò ran Nàìjíríà lọ́wọ́
+s5_pol_105	Àgbájọ ọwọ́
+s5_pol_106	Àkókò ti tó
+s5_pol_107	Dìde fún ẹ̀tọ́ rẹ
+s5_pol_108	Sọ̀rọ̀ sókè
+s5_pol_109	Ìjọba ti gbogbo wa ni
+s5_pol_110	Ká a lo
+s5_pol_111	Òfin kò gbè ẹnìkan
+s5_pol_112	Adájọ́ kò gbọ́dọ̀ gba àbẹ̀tẹ́lẹ̀
+s5_pol_113	Ìwà ọ̀daràn
+s5_pol_114	Ìyàjẹ
+s5_pol_115	Ìdájọ́ òdodo
+s5_pol_116	Ẹ jẹ́ kí a bẹ̀rù Ọlọ́run
+s5_pol_117	Alàgbà
+s5_pol_118	Ọ̀rọ̀ òṣèlú
+s5_pol_119	Ipò
+s5_pol_120	Olùdarí
+s5_rel_001	Olódùmarè ni ẹlẹ́dàá ayé àti ọ̀run
+s5_rel_002	Ọlọ́run ọba dákẹ́ jẹ́ẹ́, ó mọ ohun gbogbo
+s5_rel_003	Ẹ jẹ́ kí á ní ìbẹ̀rù Ọlọ́run
+s5_rel_004	Àdúrà ni kọ́kọ́rọ̀
+s5_rel_005	Orí mi, gbe mi lékè
+s5_rel_006	Ẹ̀mí mímọ́ bà lé wa
+s5_rel_007	Ìgbàgbọ́ rẹ yóò gbà ọ́ là
+s5_rel_008	Olúwa ni olùṣọ́ mi
+s5_rel_009	Ìbùkún Ọlọ́run pọ̀ jantirere
+s5_rel_010	Ẹ jẹ́ kí á dúpẹ́ fún ẹ̀mí
+s5_rel_011	Ògún laka ayé, ọmọ rẹ ń ké sí ọ
+s5_rel_012	Ògún ni òrìṣà irin
+s5_rel_013	Ṣàngó ọba kòso, elemi iná
+s5_rel_014	Àrá sán, Ṣàngó dẹnu kọlẹ̀
+s5_rel_015	Ọya aya Ṣàngó, arìnrìn jà pẹ̀lú ẹ̀fúùfù
+s5_rel_016	Ọ̀ṣun ọlọ́mọ yọyọ, ìyá wa nínú odò
+s5_rel_017	Ọbàtálá, ọba tàpà tàpà nínú funfun
+s5_rel_018	Ẹ̀ṣù Òdàrà, má ṣe mí, mọ́mọ rẹ ṣe
+s5_rel_019	Ifá olókùn asọ̀rọ̀ dayọ̀
+s5_rel_020	Ọ̀rúnmìlà ni ẹlẹ́rìí ìpín
+s5_rel_021	Yẹmọja ìyá gbogbo ẹja
+s5_rel_022	Ẹ̀là ìwòrì, bọ̀ sínú ayé wa
+s5_rel_023	Olókun ọba omi
+s5_rel_024	Ọ̀sányìn ewé dandan
+s5_rel_025	Òrìṣà oko, fún wa ní oúnjẹ púpọ̀
+s5_rel_026	A lọ sí ojúbọ láti rúbọ
+s5_rel_027	Ẹ fún òrìṣà ní obì
+s5_rel_028	Ìyá lọ́ṣun ń kọrin odò
+s5_rel_029	Babaláwo yẹ̀ fá wò
+s5_rel_030	Òpèlè sọ òtítọ́
+s5_rel_031	Odù Ifá mẹ́rìndínlógún
+s5_rel_032	Ẹ̀kọ́ ìbílẹ̀ kò gbọ́dọ̀ parẹ́
+s5_rel_033	Orò ilẹ̀ yìí le gan-an
+s5_rel_034	Ẹ má tẹ ẹnu òrìṣà
+s5_rel_035	Ayẹyẹ ọdún òrìṣà ti dé
+s5_rel_036	A ó jó, a ó yọ̀ níwájú ẹlẹ́dàá
+s5_rel_037	Mo fẹ́ ju ìbà
+s5_rel_038	Ìbà bàbá, ìbà ìyá
+s5_rel_039	Ẹrú kò ní ba wa
+s5_rel_040	Adura gba, ẹbọ fín
+s5_rel_041	Jésù Kristi ni Olúwa
+s5_rel_042	Bíbélì Mímọ́ ni ọ̀rọ̀ Ọlọ́run
+s5_rel_043	Mo ń lọ sí ṣọ́ọ̀ṣì lónìí
+s5_rel_044	Àlùfáà wàásù ọ̀rọ̀ ìyè
+s5_rel_045	Ẹ jẹ́ kí á gba àdúrà
+s5_rel_046	Olúwa, ṣàánú fún wa
+s5_rel_047	Ẹ̀ṣẹ̀ rẹ ti kọjá
+s5_rel_048	Ìyìn àti ọpẹ́ ni fún Ọlọ́run
+s5_rel_049	Ẹ kọrin dídùn sí Olúwa
+s5_rel_050	Ayẹyẹ ìrìbọmi wáyé
+s5_rel_051	Àpọ́sítélì Pọ́ọ̀lù kọ ìwé púpọ̀
+s5_rel_052	Ìgbàlà jẹ́ ọ̀fẹ́
+s5_rel_053	Kí ìfẹ́ Ọlọ́run jọba
+s5_rel_054	Máṣe jẹ́ kí n kùnà
+s5_rel_055	Mo jẹ́ ọmọlẹ́yìn Kristi
+s5_rel_056	Inú rere Ọlọ́run pọ̀
+s5_rel_057	Ẹ jẹ́ ká jọ jọ́sìn
+s5_rel_058	Olùgbàlà ayé dé
+s5_rel_059	Àmín
+s5_rel_060	Inú mi dùn nínú Olúwa
+s5_rel_061	Àlláhù ni Ọlọ́run kan ṣoṣo
+s5_rel_062	Ànábì Mùhammadù ni òjíṣẹ́ Rẹ̀
+s5_rel_063	Kùránì mímọ́ ni ìtọ́sọ́nà wa
+s5_rel_064	Àkókò ìrun kíkíkí ti tó
+s5_rel_065	Mo fẹ́ lọ sí mọ́sálásí
+s5_rel_066	Àlùfáà Mọ́mọ́dù ń dá kèfú
+s5_rel_067	Ẹ kú òùngbẹ fún oṣù Ààwẹ̀
+s5_rel_068	Ìdùnnú Ìleya ti dé
+s5_rel_069	Alàájì padà dé láti Mẹ́kà
+s5_rel_070	Àmọ̀dù ń se sàárà
+s5_rel_071	Bismillahi
+s5_rel_072	Inṣa-Allahu, gbogbo rẹ̀ á dára
+s5_rel_073	Kí Ọlọ́run fọwọ́ rẹmọ́ wa
+s5_rel_074	Ayẹyẹ ìgbéyàwó Ìmàle
+s5_rel_075	Ẹ kú ọdún, ẹ kú ìyọ̀
+s5_rel_076	Ìfẹ́ ni òfin tó tóbi jù
+s5_rel_077	Ọ̀nà ọ̀tọ̀ọ̀tọ̀ la gbà wọgbó
+s5_rel_078	Ẹ jẹ́ ká bọ̀wọ̀ fún ìsìn ara wa
+s5_rel_079	Ìjà ẹ̀sìn kò dára
+s5_rel_080	Ọlọ́run kan náà la ń sìn
+s5_rel_081	Ẹgbẹ́ mímọ́
+s5_rel_082	Ẹ̀kọ́ òtítọ́
+s5_rel_083	Má ṣe tan ara rẹ
+s5_rel_084	Orun rere ni èrè wa
+s5_rel_085	Ìṣẹ́jú kan pẹ̀lú Olódùmarè
+s5_rel_086	Kí á fún aláìní ní oúnjẹ
+s5_rel_087	Onínúure ni Ọlọ́run fẹ́
+s5_rel_088	Máa ranti ọjọ́ ìkẹyìn
+s5_rel_089	Ohun gbogbo ń kọjá lọ
+s5_rel_090	Òtítọ́ nìkan ló máa dúró
+s5_rel_091	Ògún á gbe wa o
+s5_rel_092	Ṣàngó á tún ayé wa ṣe
+s5_rel_093	Ọbàtálá á fun wa ní sùúrù
+s5_rel_094	Ifá á sọ ohun tó pamọ́
+s5_rel_095	Òrìṣà kò ní jẹ́ kí á tẹ́
+s5_rel_096	Mo gba orí mi mú
+s5_rel_097	Ẹ fún ìyá lọ́ja ní owó
+s5_rel_098	Orin ọpẹ́ kún ẹnu mi
+s5_rel_099	Àṣẹ
+s5_rel_100	Olódùmarè, gbọ́ ohùn wa
+s5_rel_101	Àlááfíà kún orílẹ̀-èdè wa
+s5_rel_102	Máṣe tẹ̀lé èṣù
+s5_rel_103	Èṣù kì í ṣe ọ̀rẹ́ ẹnikẹ́ni
+s5_rel_104	Iná kò ní jó wa
+s5_rel_105	Omi kò ní gbé wa lọ
+s5_rel_106	Ikú kò ní pa wa ní kékèé
+s5_rel_107	Arùn kò ní kàn wa
+s5_rel_108	Mo gbàgbọ́ nínú agbára Ọlọ́run
+s5_rel_109	Kò sí ohun tí ó ṣòro fún
+s5_rel_110	Ẹ jẹ́ ká mọrírì ìṣẹ̀dá
+s5_rel_111	Àmì ìyanu ń bẹ níbi gbogbo
+s5_rel_112	Ọjọ́ ayọ̀ ń bọ̀ fún onígbàgbọ́
+s5_rel_113	Inú mi tẹ́ mi lọ́rùn
+s5_rel_114	Maa sọ̀rọ̀ rere nígbà gbogbo
+s5_rel_115	Ẹ̀ṣẹ̀ ń fa ìyà
+s5_rel_116	Ìrònúpìwàdà ni ọ̀nà
+s5_rel_117	Ọlọ́run kò kì í kọ̀ wá
+s5_rel_118	Ayọ̀ àìlópin
+s5_rel_119	Títí láé àti láéláé
+s5_rel_120	Mo fi ìyìn fún Ọlọ́run
+s5_spt_001	Góòlù!
+s5_spt_002	Ó gba bọ́ọ̀lù náà wọlé!
+s5_spt_003	Pass bọ́ọ̀lù yẹn fún mi
+s5_spt_004	Ó ń sáré lọ sí iwájú
+s5_spt_005	Rẹ́fírí fọn fèrè
+s5_spt_006	Pẹnárítì ni!
+s5_spt_007	Kọ́nà-kíìkì
+s5_spt_008	Ó wà ní ọ̀físáìdì
+s5_spt_009	Agbójú-lé mú bọ́ọ̀lù náà
+s5_spt_010	Ó yọ wọ́n sílẹ̀
+s5_spt_011	Ó kọ̀rí sí bọ́ọ̀lù náà
+s5_spt_012	Fáùlù
+s5_spt_013	Káàdì pupa
+s5_spt_014	Káàdì òfèéfèé
+s5_spt_015	Àbọ̀ kìíní ti parí
+s5_spt_016	Àbọ̀ kejì ti bẹ̀rẹ̀
+s5_spt_017	Àfikún àkókò
+s5_spt_018	Wọ́n ń ṣe pàṣípààrọ̀
+s5_spt_019	Ó farapa
+s5_spt_020	Wọ́n gbe e jáde
+s5_spt_021	Bọ́ọ̀lù náà kọlu igi
+s5_spt_022	Ó padà sẹ́yìn
+s5_spt_023	Ó lu àwọn olùwòran
+s5_spt_024	Gba á síta!
+s5_spt_025	Mú un dúró!
+s5_spt_026	Súpá Eagles ni ẹgbẹ́ wa
+s5_spt_027	Mo fẹ́ràn Arsenal
+s5_spt_028	Chelsea ló máa bori
+s5_spt_029	Barcelona ń ṣe dáadáa
+s5_spt_030	Man U ti pàdánù
+s5_spt_031	Àwọn atilẹ́yìn ń pariwo
+s5_spt_032	Pápá ìṣeré náà kún
+s5_spt_033	Wọ́n ń kọrin ìṣẹ́gun
+s5_spt_034	A ó gbago náà
+s5_spt_035	Wọ́n lu wa ní mẹ́ta sí òdo
+s5_spt_036	Ìfẹsẹ̀wọnsẹ̀ náà le
+s5_spt_037	Ọ̀rẹ́ mi jẹ́ agbábọ́ọ̀lù
+s5_spt_038	Ronaldo tàbí Messi?
+s5_spt_039	Ta ló gba bọ́ọ̀lù wúrà?
+s5_spt_040	Wọ́n yọ kọ́jì
+s5_spt_041	Olubàbá góòlù
+s5_spt_042	Kapitíìnì ẹgbẹ́
+s5_spt_043	Òṣèré tí ó dára jù
+s5_spt_044	Ìdíje Ife Àgbáyé
+s5_spt_045	Ife Ilẹ̀ Adúláwọ̀
+s5_spt_046	Liigi Nàìjíríà
+s5_spt_047	Wọ́n lọ sí ìsinmi
+s5_spt_048	Wọ́n gun òkè
+s5_spt_049	Gbogbo ayé ń wo bọ́ọ̀lù
+s5_spt_050	Bọ́ọ̀lù jẹ́ èrò ìṣọ̀kan
+s5_spt_051	Ó gbà á sọ́tùn-ún
+s5_spt_052	Ó gbà á sósì
+s5_spt_053	Ó ń bọ̀ ní àárín
+s5_spt_054	Ó ta á!
+s5_spt_055	Góòlù tó lẹ́wà!
+s5_spt_056	Àǹfààní tó sọnù nìyẹn
+s5_spt_057	Ó fẹ́rẹ̀ẹ́ wọlé
+s5_spt_058	Ààbò náà lágbára
+s5_spt_059	Kò sí ọ̀nà
+s5_spt_060	Ó kọjá lórí igi
+s5_spt_061	Ìkọlù tó le
+s5_spt_062	Rẹ́fírí kò ri
+s5_spt_063	VAR ń ṣayẹ̀wò
+s5_spt_064	Kò sí góòlù
+s5_spt_065	Wọ́n ti dọ́gba
+s5_spt_066	Mẹ́ta sí méjì
+s5_spt_067	Ìṣẹ́jú tí ó kẹ́yìn
+s5_spt_068	Ó ti parí!
+s5_spt_069	Àwọn aṣẹ́gun!
+s5_spt_070	Èyí ni bọ́ọ̀lù
+s5_spt_071	Jẹ́ ká lọ wo bọ́ọ̀lù
+s5_spt_072	Ibi wíwò bọ́ọ̀lù
+s5_spt_073	Tikeeti wọ́n
+s5_spt_074	Mo ta bẹ́ẹ̀tì
+s5_spt_075	Bẹ́ẹ̀tì mi ti já
+s5_spt_076	Ọ̀la ni ọjọ́ bọ́ọ̀lù
+s5_spt_077	Jẹsí wo lo wọ̀?
+s5_spt_078	Bọ́ọ̀lù alẹ́
+s5_spt_079	A máa ń gbá bọ́ọ̀lù ní òwúrọ̀
+s5_spt_080	Mo fẹ́ ra bàtà bọ́ọ̀lù
+s5_spt_081	Bọ́ọ̀lù sẹ́tì
+s5_spt_082	Mọ́ǹkí pọ́sì
+s5_spt_083	Olùkọ́ni
+s5_spt_084	Wọ́n fi ìyà jẹ wá
+s5_spt_085	Ẹgbẹ́ wa kò ní agbára
+s5_spt_086	Wọ́n ní owó púpọ̀
+s5_spt_087	Ó lọ sí òkè òkun
+s5_spt_088	Ìgbéraga pọ̀ jù
+s5_spt_089	Bọ́ọ̀lù kì í ṣe ogun
+s5_spt_090	Ẹ̀mí ìfẹ́ eré
+s5_spt_091	Fẹ́dúrú
+s5_spt_092	Fùléfùlé
+s5_spt_093	Àwọ̀n góòlù
+s5_spt_094	Pápá
+s5_spt_095	Bẹnṣì
+s5_spt_096	Iṣan ń fa mí
+s5_spt_097	Ó ti rẹ̀ mí
+s5_spt_098	Mo nílò omi
+s5_spt_099	Ẹ kú eré
+s5_spt_100	Àtúnbọ̀tán
+s5_spt_101	Básíkẹ́tíbọ́ọ̀lù
+s5_spt_102	Jù ú sínú àwọ̀n
+s5_spt_103	Ó ga gan-an
+s5_spt_104	Sáré
+s5_spt_105	Eré sísá
+s5_spt_106	Mítà ọgọ́rùn-ún
+s5_spt_107	Ó gba wúrà
+s5_spt_108	Fàdákà
+s5_spt_109	Idẹ
+s5_spt_110	Ó yára bí àṣá
+s5_spt_111	Fífò gígùn
+s5_spt_112	Fífò gíga
+s5_spt_113	Eré ìnira
+s5_spt_114	Kò lè sáré mọ́
+s5_spt_115	Ó ṣubú lulẹ̀
+s5_spt_116	Ó dìde padà
+s5_spt_117	Máa lọ!
+s5_spt_118	Yára!
+s5_spt_119	Ó ti dé òpin
+s5_spt_120	Àgbáyé ń yọ̀
+s5_spt_121	Ẹ̀ṣẹ́ kíkàn
+s5_spt_122	Gba á lójú
+s5_spt_123	Jìjàdù
+s5_spt_124	Anthony Joshua
+s5_spt_125	Ó lu ú bolẹ̀
+s5_spt_126	Nọ́ọ̀kù-áùtì
+s5_spt_127	Ó lágbára
+s5_spt_128	Ẹ̀jẹ̀ ń da
+s5_spt_129	Rẹ́fírí dá a dúró
+s5_spt_130	Ajagun-bàlú
+s5_spt_131	Ìdààmú
+s5_spt_132	Kárátè
+s5_spt_133	Gbe e ṣubú
+s5_spt_134	Má jẹ́ kí ó nà ẹ́
+s5_spt_135	Dábòbò ojú rẹ
+s5_spt_136	Tẹ́nììsì
+s5_spt_137	Tẹ́nììsì orí tábìlì
+s5_spt_138	Bọ́ọ̀lù aláfọwọ́gbá
+s5_spt_139	Omi wíwẹ̀
+s5_spt_140	Ó mọ̀wẹ̀ gan-an
+s5_spt_141	Omi náà jìn
+s5_spt_142	Gígun kẹ̀kẹ́
+s5_spt_143	Gígun ẹṣin
+s5_spt_144	Gígun òkè
+s5_spt_145	Òkè ńlá
+s5_spt_146	Ayo títà
+s5_spt_147	Jẹ́ ká ta ayò
+s5_spt_148	Mo jẹ ẹ́
+s5_spt_149	Ọgbọ́n ni a fi ń ta á
+s5_spt_150	Dírááfù
+s5_spt_151	Lúdò
+s5_spt_152	Ṣákásì
+s5_spt_153	Eré ìmárale
+s5_spt_154	Mo ń lọ sí jíìmù
+s5_spt_155	Mo fẹ́ dín kù
+s5_spt_156	Mo fẹ́ sanra
+s5_spt_157	Gbígbé irin
+s5_spt_158	Yóògà
+s5_spt_159	Mí síta
+s5_spt_160	Mí sínú
+s5_spt_161	Tẹ ara rẹ
+s5_spt_162	Ìlera ni ọrọ̀
+s5_spt_163	Eré ìdárayá
+s5_spt_164	Kò sí owó nínú rẹ̀
+s5_spt_165	Iṣẹ́ rẹ̀ nìyẹn
+s5_spt_166	Òlímpíkì
+s5_spt_167	Aṣojú orílẹ̀ èdè
+s5_spt_168	Àkọsílẹ̀ tuntun
+s5_spt_169	Ó jáwé olúborí
+s5_spt_170	Àwa la ni bọ́ọ̀lù
+s5_spt_171	Wọ́n ń ṣe abosi
+s5_spt_172	Olóòótọ́ ni rẹ́fírí
+s5_spt_173	Eré náà dùn
+s5_spt_174	Ó sú ni
+s5_spt_175	Bọ́ọ̀lù gígùn
+s5_spt_176	Bọ́ọ̀lù kúkúrú
+s5_spt_177	Mú bọ́ọ̀lù
+s5_spt_178	Eré ìdárayá orí ẹ̀rọ
+s5_spt_179	Ìdánwò eré ìdárayá
+s5_spt_180	Eré ti parí
+s6_an_001	Adìẹ ń jẹ àgbàdo
+s6_an_002	Ewúrẹ́ ń jẹ ewé
+s6_an_003	Aguntan jẹ́ ẹranko pẹ̀lẹ́
+s6_an_004	Màlúù ń jẹ koríko ní pápá
+s6_an_005	Ajá mi ń ṣọ́ ilé
+s6_an_006	Ológbò fẹ́ràn láti sùn
+s6_an_007	Ẹlẹ́dẹ̀ ń ṣeré nínú ẹrẹ̀
+s6_an_008	Ẹṣin ń sáré káká
+s6_an_009	Kẹ́tẹ́kẹ́tẹ́ ń gbé ẹrù
+s6_an_010	Mo fẹ́ bọ́ àwọn ẹranko mi
+s6_an_011	Ajá náà ń gbó mọ́ àjèjì
+s6_an_012	Má ṣe lu ẹranko náà
+s6_an_013	Ẹnì kọ̀ọ̀kan nílò ìfẹ́
+s6_an_014	Ẹranko ilé
+s6_an_015	Mo ní adìẹ mẹ́fà
+s6_an_016	Kìnnìún ni ọba igbó
+s6_an_017	Ó ní agbára púpọ̀
+s6_an_018	Ẹrin jẹ́ ẹranko tó tóbi jù
+s6_an_019	Amọ̀tẹ́kùn ń sáré gan-an
+s6_an_020	Ìjàm̀pata
+s6_an_021	Ọ̀bọ ń fò lórí igi
+s6_an_022	Inaki
+s6_an_023	Ejò ń rákò nínú koríko
+s6_an_024	Ejò olóró ni
+s6_an_025	Ẹ sáré kúrò níbẹ̀!
+s6_an_026	Kọ̀lọ̀kọ̀lọ́ gbọ́n gan-an
+s6_an_027	Ìmàdò
+s6_an_028	Kùrékùré
+s6_an_029	Ikùn
+s6_an_030	Ohun alààyè gbogbo nìyí
+s6_an_031	Ẹyẹ ń kọrin lórí igi
+s6_an_032	Àṣá ń fò lókè
+s6_an_033	Laugẹ ń sọ̀rọ̀
+s6_an_034	Adàbà
+s6_an_035	Àdàbà jẹ́ àmì àlàáfíà
+s6_an_036	Adìyẹ tí ìyẹ́ rẹ̀ dọ̀tí
+s6_an_037	Adìyẹ kì í fò jìnà
+s6_an_038	Kòkòrò ń fò nínú yàrá
+s6_an_039	Labalábá lẹ́wà púpọ̀
+s6_an_040	Oyin ń ṣiṣẹ́ láti ṣe oore
+s6_an_041	Má ṣe jẹ́ kí oyin ta ẹ́
+s6_an_042	Ó dùn mí gan-an
+s6_an_043	Èèrà ń rìn ní tẹ̀léra
+s6_an_044	Èèrà jẹ́ aláápọn
+s6_an_045	Ìlọ̀
+s6_an_046	Ẹ̀fọn ń já fò
+s6_an_047	Ẹ̀fọn ń fa ibà
+s6_an_048	Bo oúnjẹ rẹ mọ́
+s6_an_049	Eṣinṣin
+s6_an_050	Eṣinṣin ń gbé àrùn ká
+s6_an_051	Ẹja ń lúwẹ̀ẹ́ nínú odò
+s6_an_052	Ẹja ńlá
+s6_an_053	Ìgbín ń rìn díẹ̀-díẹ̀
+s6_an_054	Sùúrù ni ìgbín fi ń gùn igi
+s6_an_055	Ijapa jẹ́ alárétekè
+s6_an_056	Àlọ́ oníjapa
+s6_an_057	Alágẹmọ
+s6_an_058	Ó ń yí àwọ̀ padà
+s6_an_059	Alágẹmọ ńlá
+s6_an_060	Ọ̀pọ̀lọ́ ń fò nínú kòtò
+s6_an_061	Akàn
+s6_an_062	Ọmọ adìẹ ń sunkún
+s6_an_063	Inú mi dùn sí àwọn ẹranko
+s6_an_064	Ẹranko kò ní sọ̀rọ̀
+s6_an_065	Ṣùgbọ́n wọ́n ní èrò
+s6_an_066	Ẹ tọ́jú wọn
+s6_an_067	Má ṣe dá wọn lóró
+s6_an_068	Ẹranko jẹ́ ohun ìṣẹ̀dá
+s6_an_069	Olódùmarè ló dá wọn
+s6_an_070	Ayé kún fún iṣẹ́-ọwọ́ Rẹ̀
+s6_an_071	Ajá ń gbó
+s6_an_072	Ológbò ń mán-àn
+s6_an_073	Adìẹ ń kọ
+s6_an_074	Ó ti di àárọ̀
+s6_an_075	Ewúrẹ́ ń bé
+s6_an_076	Màlúù ń dún
+s6_an_077	Ẹṣin ń yan
+s6_an_078	Ẹyẹ ń fò káká
+s6_an_079	Ọ̀bọ ń rẹ́rìn-ín
+s6_an_080	Ejò ń sùn
+s6_an_081	Má ṣe jí i
+s6_an_082	Ẹranko ń bẹ̀rù
+s6_an_083	Ó ń sá fún kìnnìún
+s6_an_084	Ọdẹ ń dẹgbó
+s6_an_085	Má ṣe pa ẹranko láìnídìí
+s6_an_086	Mo fẹ́ràn láti wo ọgbà ẹranko
+s6_an_087	Ẹranko púpọ̀ wà níbẹ̀
+s6_an_088	Kìnnìún ń kàn
+s6_an_089	Ohùn rẹ̀ lágbára
+s6_an_090	Ẹrin ń fọn
+s6_an_091	Ẹ ranko ń jẹun
+s6_an_092	Ó ń mu omi
+s6_an_093	Ilẹ̀ ti mọ́
+s6_an_094	Ẹ̀yẹ ẹranko lẹ́wà
+s6_an_095	Mo nífẹ̀ẹ́ àyíká
+s6_an_096	Ẹkùn kì í bẹ̀rù
+s6_an_097	Ayé kò ní dákẹ́
+s6_an_098	Orin ẹyẹ dùn
+s6_an_099	Ògòngò náà bo orí rẹ̀
+s6_an_100	Eku náà ń sá fún ológbò
+s6_geo_001	Odò Ọya jẹ́ odò ńlá ní Nàìjíríà
+s6_geo_002	Odò Bínúwé pàdé Odò Ọya ní Lọ́kọ́jà
+s6_geo_003	Òkè Òlúmọ wà ní ìlú Abẹ́òkúta
+s6_geo_004	Àgbàlá Ayé tóbi gan-an
+s6_geo_005	Mo fẹ́ gun òkè Ìdánrè
+s6_geo_006	Aginjù kò ní omi púpọ̀
+s6_geo_007	Òkun Àtìláńtíìkì fẹ̀ púpọ̀
+s6_geo_008	Erékùṣù Èkó lẹ́wà ní òru
+s6_geo_009	Gúúsù ilẹ̀ Nàìjíríà ní òjò púpọ̀
+s6_geo_010	Àríwá ilẹ̀ wa ní oòrùn gan-an
+s6_geo_011	Mo fẹ́ lọ sí ìlà oòrùn
+s6_geo_012	Ìwọ̀ oòrùn ni ilé wa wà
+s6_geo_013	Pápá ọṣìn kún fún koríko
+s6_geo_014	Àpáta náà le gan-an
+s6_geo_015	Agbègbè wa dákẹ́ rọ́rọ́
+s6_geo_016	Ìlú títóbi ni Ìbàdàn
+s6_geo_017	Abújá ni olú-ìlú wa
+s6_geo_018	Gẹ̀rẹ́gẹ̀rẹ́ òkè náà léwu
+s6_geo_019	Omi odò náà ń ṣàn tààrà
+s6_geo_020	Àfonífojì náà jìn púpọ̀
+s6_geo_021	Ẹ̀bá òkun jẹ́ ibì ìsinmi
+s6_geo_022	Iyanrìn ọjà ń dán
+s6_geo_023	Ọ̀nà yìí lọ sí oko
+s6_geo_024	Ilẹ̀ Yorùbá kún fún ire
+s6_geo_025	Ìlú mẹ́rin ni mo kọjá
+s6_geo_026	Afẹ́fẹ́ tútù ń fẹ́ láti òkun
+s6_geo_027	Mo rí ìkún-omi ní ọ̀nà
+s6_geo_028	Ayé kò ní òpin
+s6_geo_029	Àlà orílẹ̀-èdè wa nìyí
+s6_geo_030	Ire ni gbogbo rẹ̀
+s6_pla_001	Igi ìrókò ga gan-an nínú igbó
+s6_pla_002	Ọ̀pẹ ni igi èrè fún ará ìlú
+s6_pla_003	Ewé kòkò ń gbóná fún oúnjẹ
+s6_pla_004	Mo fẹ́ gbin iṣu lórí ebè
+s6_pla_005	Èso kòkó pọ́n ní oko bàbá mi
+s6_pla_006	Gbàngbà igi yìí nípọn
+s6_pla_007	Ewé tura fún ìwòsàn
+s6_pla_008	Àgbẹ̀ ń sán igbó fún ohun ọ̀gbìn
+s6_pla_009	Òdòdó pupa ń tàn nínú ọgbà
+s6_pla_010	Koríko tútù kún orí pápá
+s6_pla_011	Igi obì ní iyì púpọ̀
+s6_pla_012	Má ṣe gé igi ọmọ lójú ọ̀nà
+s6_pla_013	Ẹ̀ka igi náà ti já
+s6_pla_014	Ẹ̀wà kọfí ń rùn dídùn
+s6_pla_015	Ilẹ̀ yìí dára fún àgbàdo
+s6_pla_016	Kòkó jẹ́ ọrọ̀ fún ílẹ̀ wa
+s6_pla_017	Ewéko ń fẹ́ omi òjò
+s6_pla_018	Gbòǹgbò igi náà wọ ilẹ̀ jìn
+s6_pla_019	Ọ̀gẹ̀dẹ̀ àgbagbà ti pọ́n
+s6_pla_020	Mo nífẹ̀ẹ́ sí òórùn igbó
+s6_pla_021	Ọ̀pọ̀lọpọ̀ igi ń fún wa ní afẹ́fẹ́
+s6_pla_022	Ẹ má ṣe dáná sun igbó
+s6_pla_023	Àkókò ìkórè ti dé
+s6_pla_024	Èso máǹgò yìí dùn
+s6_pla_025	Igi ọ̀pọ̀tọ́ ní ewé gbòòrò
+s6_pla_026	Gbígbin igi ni ìfẹ́ ayé
+s6_pla_027	Èpà wà nínú ilẹ̀
+s6_pla_028	Àtùpà ń tàn lórí igi ọ̀pẹ
+s6_pla_029	Ẹ̀fọ́ tẹ̀tẹ̀ tura fún ara
+s6_pla_030	Igbó kìjikìji jẹ́ ibùgbé ẹranko
+s6_rd_001	Ìgbìmọ̀ ọ̀nà kò dára níbí
+s6_rd_002	Kòtò wà lójú títì
+s6_rd_003	Ṣọ́ra fún kòtò yẹn
+s6_rd_004	Ọ̀nà yìí fún jù
+s6_rd_005	Ó jẹ́ ọ̀nà ọlọ́wọ́ méjì
+s6_rd_006	Tẹ̀lé iná tìrífíìkì
+s6_rd_007	Iná pupa sọ pé "Dúró"
+s6_rd_008	Iná gíríìnì sọ pé "Máa lọ"
+s6_rd_009	Iná ám̀bà sọ pé "Múra"
+s6_rd_010	Má ṣe ré iná tìrífíìkì
+s6_rd_011	Àárín ọ̀nà
+s6_rd_012	Gba apá ọ̀tún rẹ
+s6_rd_013	Ọ̀nà yìí ti dín
+s6_rd_014	Wọ́n ń tún títì ṣe
+s6_rd_015	Lo ọ̀nà mìíràn
+s6_rd_016	Máṣe kọjá mọ́tò lójijì
+s6_rd_017	Ó léwu gan-an
+s6_rd_018	Ìjàbá mọ́tò ṣẹlẹ̀ lánàá
+s6_rd_019	Ṣé ẹnìkan kú?
+s6_rd_020	Rárá, gbogbo wọn wà láàyè
+s6_rd_021	Ẹ kú ewu o
+s6_rd_022	Mọ́tò náà ti rún
+s6_rd_023	Àwọn òṣìṣẹ́ àlàáfíà ọ̀nà dé
+s6_rd_024	Wọ́n ń ran àwọn èèyàn lọ́wọ́
+s6_rd_025	Má ṣe wakọ̀ nígbà tí o bá mu ọtí
+s6_rd_026	Ọtí àmujù ń pa èèyàn
+s6_rd_027	Ẹ̀mí rẹ jẹ́ pàtàkì
+s6_rd_028	Jọ̀wọ́, fojú sí ọ̀nà
+s6_rd_029	Má tẹ foonu mọ́
+s6_rd_030	Iṣẹ́ ìwakọ̀ gba ìfọkànsí
+s6_rd_031	Ṣọ́ra fún àwọn ọmọdé
+s6_rd_032	Wọ́n ń kọjá lójú títì
+s6_rd_033	Lo afárá fún arìnrìn-ẹsẹ̀
+s6_rd_034	Má ṣe sáré kọjá mọ́tò
+s6_rd_035	Gba orí "zebra crossing"
+s6_rd_036	Awakọ̀ gbọ́dọ̀ dúró
+s6_rd_037	Ẹ̀tọ́ arìnrìn-ẹsẹ̀ ni
+s6_rd_038	Ariwo tìrífíìkì su mi
+s6_rd_039	Ẹ̀éfín mọ́tò kò dára
+s6_rd_040	Ó ń ba afẹ́fẹ́ jẹ́
+s6_rd_041	Ọ̀nà yìí ní gẹ̀rẹ́gẹ̀rẹ́ púpọ̀
+s6_rd_042	Bírẹ́ẹ̀kì rẹ gbọ́dọ̀ le
+s6_rd_043	Má ṣe gbé ẹrù tó ju mọ́tò lọ
+s6_rd_044	Ó lè mú mọ́tò dákú
+s6_rd_045	Wakọ̀ jẹ́jẹ́
+s6_rd_046	Ayọ̀ ni a fi ń wakọ̀
+s6_rd_047	Má ṣe bínú sí awakọ̀ mìíràn
+s6_rd_048	Sùúrù ni oògùn ọ̀nà
+s6_rd_049	A ó dé ibi tí a ń lọ
+s6_rd_050	Ọlọ́run yóò ṣọ́ wa
+s6_rd_051	Ọ̀nà gba jùnkísọ̀n
+s6_rd_052	Yà sí apá ọ̀tún ní jùnkísọ̀n kejì
+s6_rd_053	Yà sí apá òsì lẹ́yìn ṣọ́ọ̀bù epo
+s6_rd_054	Ìdúró mọ́tò kò sí níbí
+s6_rd_055	Wọ́n máa gbe mọ́tò rẹ lọ
+s6_rd_056	San owó ìgbépamọ́
+s6_rd_057	Ibi ìgbépamọ́ mọ́tò
+s6_rd_058	Ọ̀nà yìí jìn gan-an
+s6_rd_059	Ìrìn wákàtí méjì ni
+s6_rd_060	Ṣé a ti fẹ́rẹ̀ dé?
+s6_rd_061	Bẹ́ẹ̀ni, ó kù díẹ̀
+s6_rd_062	Wo àmì ọ̀nà náà
+s6_rd_063	Kí ni ó sọ?
+s6_rd_064	Ó ní "Sínmì"
+s6_rd_065	Ọ̀nà yìí ti fọ́
+s6_rd_066	Òjò ti ba ọ̀nà jẹ́
+s6_rd_067	Ilẹ̀ ti yọ̀ jù
+s6_rd_068	Awakọ̀, rọra o!
+s6_rd_069	Ìjàbá kì í sùn
+s6_rd_070	Múra sílẹ̀ fún ohun gbogbo
+s6_rd_071	Má ṣe wakọ̀ ní òru
+s6_rd_072	Iná iwájú kò mọ́ tó
+s6_rd_073	Ó léwu nítorí olè
+s6_rd_074	Wakọ̀ ní ọ̀sán
+s6_rd_075	Ìrìn-àjò rere ni mo fẹ́
+s6_rd_076	Ẹ kú ewu ọ̀nà o
+s6_rd_077	Ọlọ́run á sìn ẹ́ lọ
+s6_rd_078	Ọlọ́run á sìn ẹ́ bọ̀
+s6_rd_079	Ire ni o
+s6_rd_080	Ó dìgbà kan ná
+s6_tra_001	Mo fẹ́ lọ sí ìrìn-àjò
+s6_tra_002	Níbo lo ń lọ?
+s6_tra_003	Mo ń lọ sí Ìlú Èkó
+s6_tra_004	Ṣé o ti di ẹrù rẹ?
+s6_tra_005	Ẹrù mi ti ṣe tán
+s6_tra_006	Má ṣe gbàgbé pápá ìrìnnà rẹ
+s6_tra_007	Mo nílò fíísà láti lọ
+s6_tra_008	Ìgbà wo ni ọkọ̀ yóò gbéra?
+s6_tra_009	Ní aago mẹ́sàn-án òwúrọ̀
+s6_tra_010	A nílò láti tètè lọ
+s6_tra_011	Mo ti ra tìkẹ́ẹ̀tì mi
+s6_tra_012	Eló ni owó ọkọ̀?
+s6_tra_013	Ó wọ́n jù
+s6_tra_014	Ṣé o ní ṣéǹjì?
+s6_tra_015	Mo ń dúró de ọkọ̀
+s6_tra_016	A ti dé pápá ọkọ̀ òfuurufú
+s6_tra_017	Ibo ni wọ́n ti ń ṣayẹ̀wò ẹrù?
+s6_tra_018	Ẹrù rẹ wúwo jù
+s6_tra_019	San owó àfikún
+s6_tra_020	Mo fẹ́ lọ sí tẹ́mínà kejì
+s6_tra_021	Ọkọ̀ náà ti dún
+s6_tra_022	Ẹ wọ̀ ọkọ̀ lẹ́sẹ̀kẹsẹ̀
+s6_tra_023	Jóko sórí àga rẹ
+s6_tra_024	De bẹ́líìtì rẹ
+s6_tra_025	Inú mi ń yì lórí ọkọ̀
+s6_tra_026	Fún mi ní omi mu
+s6_tra_027	Ṣé oòrùn ń pa ẹ?
+s6_tra_028	Tan afẹ́fẹ́ 
+s6_tra_029	Ọ̀nà jìn gan-an
+s6_tra_030	A máa lo wákàtí márùn-ún
+s6_tra_031	Ìrìn-àjò náà rọrùn
+s6_tra_032	Ọ̀nà kò dára níbí
+s6_tra_033	Wakọ̀ náà ń sáré jù
+s6_tra_034	Ẹ jọ̀wọ́, ẹ dín eré kù
+s6_tra_035	Mo fẹ́ bọ́kalẹ̀ níbí
+s6_tra_036	Dúró de mi ní jùnkísọ̀n
+s6_tra_037	Mo fẹ́ lọ sí balùwẹ̀
+s6_tra_038	Aago mélòó ni a ó dé?
+s6_tra_039	A ó dé láìpẹ́
+s6_tra_040	Wo bí àgbègbè náà ṣe rí
+s6_tra_041	Ilẹ̀ Yorùbá lẹ́wà
+s6_tra_042	Mo ń wo àwọn igi àti òkè
+s6_tra_043	Ìrìn-àjò yìí su mí
+s6_tra_044	Mo ti fẹ́ sùn
+s6_tra_045	Máṣe sùn nígbà tí ò ń wakọ̀
+s6_tra_046	A ti dé òpin ìrìn
+s6_tra_047	Gba ẹrù rẹ
+s6_tra_048	Ẹ ṣeun fún ìrìn náà
+s6_tra_049	Mo ti dé ilé ní àlàáfíà
+s6_tra_050	Ẹ káàbọ̀
+s6_tra_051	Ṣé ìrìn-àjò rẹ rọrùn?
+s6_tra_052	Bẹ́ẹ̀ni, a dúpẹ́ lọ́wọ́ Ọlọ́run
+s6_tra_053	Inú mi dùn láti padà
+s6_tra_054	Mo mú ẹ̀bùn padà wá
+s6_tra_055	Ìrìn ayọ̀ ni fún mi
+s6_tra_056	Mọ́tò ayọ́kẹ́lẹ́
+s6_tra_057	Bọ́ọ̀sì ńlá
+s6_tra_058	Ọkọ̀ akẹ́rù
+s6_tra_059	Ọkọ̀ ojú irin
+s6_tra_060	Ọkọ̀ òfuurufú
+s6_tra_061	Ọkọ̀ ojú omi
+s6_tra_062	Kẹ̀kẹ́
+s6_tra_063	Ọkọ̀ mọ́tò
+s6_tra_064	Ọkọ̀ náà ti bàjẹ́
+s6_tra_065	Mo nílò láti ra epo
+s6_tra_066	Epo kò sí ní sọ́ọ̀bù
+s6_tra_067	Iná kò sí nínú bátìrì
+s6_tra_068	Táyà náà ti bú
+s6_tra_069	Gbe jáàkì wá
+s6_tra_070	Tún ẹ́ńjìnnì ṣe
+s6_tra_071	Agbéyẹ̀wò ìrìn
+s6_tra_072	Inú rere wakọ̀
+s6_tra_073	Ìṣọ̀kan nínú ìrìn
+s6_tra_074	Ìrìn-àjò ọ̀nà jìn
+s6_tra_075	Ẹ kú ewu ọ̀nà
+s6_tra_076	Ọlọ́run yóò ṣọ́ wa
+s6_tra_077	Máṣe gba ẹrù lọ́wọ́ àjèjì
+s6_tra_078	Àṣírí ìrìn-àjò ni sùúrù
+s6_tra_079	Ẹni tí ó rìn jìnà mọ ọgbọ́n
+s6_tra_080	Ayé ni ìrìn-àjò
+s6_tra_081	Pápá ọkọ̀
+s6_tra_082	Ibùdó ọkọ̀
+s6_tra_083	Àpò ìrìn
+s6_tra_084	Mo ń wá bàtà ìrìn mi
+s6_tra_085	Ojú ọ̀nà dára
+s6_tra_086	Ojú ọ̀run mọ́ tónítóní
+s6_tra_087	Afẹ́fẹ́ ń fẹ́ dáadáa
+s6_tra_088	Mo fẹ́ ya fọ́tò ìrìn mi
+s6_tra_089	Mo ti rí ọ̀rẹ́ tuntun
+s6_tra_090	A jọ ń sọ̀rọ̀ nínú ọkọ̀
+s6_tra_091	Ìròyìn ìrìn rẹ dùn
+s6_tra_092	Ìgbà wo ni o máa padà?
+s6_tra_093	Ní ọ̀sẹ̀ tó ń bọ̀
+s6_tra_094	Mo ń kánjú láti dé
+s6_tra_095	Ẹ rọra o
+s6_tra_096	Kí ayọ̀ máa tẹ̀lé ẹ
+s6_tra_097	Ìrìn-àjò rere
+s6_tra_098	Mo ti tẹ̀lé àpẹẹrẹ wọn
+s6_tra_099	Inú mi dùn púpọ̀
+s6_tra_100	Ó dìgbà ìrìn míràn
+s6_veh_001	Mọ́tò ayọ́kẹ́lẹ́ mi jẹ́ funfun
+s6_veh_002	Ọkọ̀ tòkùnbọ̀ ni mo rà
+s6_veh_003	Bọ́ọ̀sì dánfó ń gbé èrò
+s6_veh_004	Ọkọ̀ akẹ́rù náà tóbi gan-an
+s6_veh_005	òkàdá yára jù
+s6_veh_006	Ẹ̀rọ tí n gbé ẹrù
+s6_veh_007	Ìbòjú mọ́tò
+s6_veh_008	Gíláàsì apá ọ̀tún ti fọ́
+s6_veh_009	Tan iná iwájú
+s6_veh_010	Iná ẹ̀yìn ń ṣiṣẹ́
+s6_veh_011	Pa bọ́nẹ́ẹ̀tì mọ́tò náà
+s6_veh_012	Ṣí bùùtù kúrò
+s6_veh_013	Táyà mọ́tò náà ti rùn
+s6_veh_014	Táyà apárọ̀ wà nínú bùùtù
+s6_veh_015	Àwo mọ́tò
+s6_veh_016	Ẹ́ńjìnnì mọ́tò ń dún dáadáa
+s6_veh_017	Bírẹ́ẹ̀kì mọ́tò náà kò mú
+s6_veh_018	Jia kò fẹ́ yí
+s6_veh_019	Igbá ìtọ́sọ́nà
+s6_veh_020	Kọ́lọ́ọ̀ṣì ti rọ̀ jù
+s6_veh_021	Ìtẹ́lẹ̀ epo
+s6_veh_022	Dín eré kù pẹ̀lú bírẹ́ẹ̀kì
+s6_veh_023	Bátìrì kò ní iná
+s6_veh_024	Ẹ̀rọ amúlétutù ń fẹ́ tútù
+s6_veh_025	Dásìbọ́ọ̀dù mọ́tò mọ́
+s6_veh_026	Bẹ́líìtì ààbò
+s6_veh_027	De bẹ́líìtì rẹ
+s6_veh_028	Àga mọ́tò rọ̀
+s6_veh_029	Ì dígì ìwo-ẹ̀yìn
+s6_veh_030	Wáípà ń nu òjò kúrò
+s6_veh_031	Mọ́tò náà dákẹ́ lójú ọ̀nà
+s6_veh_032	Mo nílò láti rí mẹ́káníkì
+s6_veh_033	Ẹ̀rọ náà ń sun èéfín
+s6_veh_034	Omi ẹ̀rọ ti tán
+s6_veh_035	Ẹ́ńjìnnì ti gbóná jù
+s6_veh_036	Mo fẹ́ yí epo mọ́tò
+s6_veh_037	Ṣáájà mọ́tò kò ṣiṣẹ́
+s6_veh_038	Ó ń jó epo
+s6_veh_039	Iná foonu mi kò gbaná
+s6_veh_040	Họ́ọ̀nu
+s6_veh_041	Má ṣe fọn họ́ọ̀nu jù
+s6_veh_042	Fọ mọ́tò náà mọ́
+s6_veh_043	Mo ra pẹ́tìrọ̀ọ̀lù lónìí
+s6_veh_044	Owó epo ti ga
+s6_veh_045	Mọ́tò yìí ń jẹ epo púpọ̀
+s6_veh_046	Tún wáyà náà ṣe
+s6_veh_047	Ó nílò àtúntò
+s6_veh_048	Ìmúdánilójú mọ́tò
+s6_veh_049	Ìwé mọ́tò rẹ ti pé
+s6_veh_050	Ọlọ́pàá ń bèèrè fún ìwé
+s6_veh_051	Sípáàná mẹ́wàá
+s6_veh_052	Èmi yóò wọ ọkọ̀ ojú irin
+s6_veh_053	Wiwakọ awọn ọkọ ayọkẹlẹ yara rilara bi fọ́múlà 1
+s6_veh_054	Mọ́tò aládàáni
+s6_veh_055	Ọkọ̀ ìjọba
+s6_veh_056	Iná tìrífíìkì
+s6_veh_057	Pa ẹ́ńjìnnì mọ́
+s6_veh_058	Tan ẹ́ńjìnnì padà
+s6_veh_059	Jọ̀wọ́, tì mí lẹ́yìn
+s6_veh_060	Mọ́tò kò fẹ́ bẹ̀rẹ̀
+s6_veh_061	Ó ń dún kọ̀-kọ̀-kọ̀
+s6_veh_062	Ṣayẹ̀wò pápá epo
+s6_veh_063	Epo ti tán pátápátá
+s6_veh_064	Ṣayẹ̀wò omi radiátọ̀
+s6_veh_065	Ó mọ̀ mọ́tò wa gan-an
+s6_veh_066	Awakọ̀ náà ní sùúrù
+s6_veh_067	Máṣe bínú lójú ọ̀nà
+s6_veh_068	Bíbìlì fún foonu
+s6_veh_069	Ìgbìmọ̀ ààbò lójú títì
+s6_veh_070	Wọ́n gba láìsẹ́ẹ̀sì mi
+s6_veh_071	Ìwé ìwakọ̀
+s6_veh_072	Mo fẹ́ tún láìsẹ́ẹ̀sì mi ṣe
+s6_veh_073	Ó ti kọjá àkókò
+s6_veh_074	San owó ìtanràn
+s6_veh_075	Má ṣe wakọ̀ láìní ìwé
+s6_veh_076	Ọkọ̀ ojú irin ń dún
+s6_veh_077	Mo fẹ́ gùn kẹ̀kẹ́
+s6_veh_078	Ọkọ̀ akẹ́rù sún mọ́lé
+s6_veh_079	Má ṣe kọjá mọ́tò ní ìtẹ̀mọ́ra
+s6_veh_080	Ọ̀nà mọ́tò tọ́
+s6_veh_081	Gba apá ọ̀tún
+s6_veh_082	Gba apá òsì
+s6_veh_083	Ìṣẹ́jú mẹ́wàá ló kù
+s6_veh_084	Mọ́tò tuntun lẹ́wà
+s6_veh_085	Mo nífẹ̀ẹ́ sí mọ́tò gíga
+s6_veh_086	Bọ́ọ̀sì alápòpọ̀
+s6_veh_087	Mo ń dúró ní bùs-stọ́ọ̀pù
+s6_veh_088	Ta ni awakọ̀ yìí?
+s6_veh_089	Ó jẹ́ ènìyàn rere
+s6_veh_090	Iṣẹ́ awakọ̀ kò rọrùn
+s6_veh_091	Súnkẹrẹ-fàkẹrẹ ọkọ̀ 
+s6_veh_092	Ìlú Èkó kún fún mọ́tò
+s6_veh_093	Súnkẹrẹ-fàkẹrẹ ọkọ̀ pọ̀ lónìí
+s6_veh_094	Mo ti pẹ́ síbi ìpàdé
+s6_veh_095	Má ṣe sáré jù
+s6_veh_096	Ayé kàn ni
+s6_veh_097	Ayé kò ní rọ́pò
+s6_veh_098	Awakọ̀ tó gbọ́n á pẹ́ láyé
+s6_veh_099	Ẹ kú ìwakọ̀
+s6_veh_100	Inú mi dùn láti dé
+s6_veh_101	Àpò ìgbàlà
+s6_veh_102	Iná kọ́lọkọ̀lọ 
+s6_veh_103	Fi iná sígínà sí ọ̀tún
+s6_veh_104	Fi iná sígínà sí òsì
+s6_veh_105	Búréèkì ọwọ́
+s6_veh_106	Fa búréèkì ọwọ́ sókè
+s6_veh_107	Tu búréèkì ọwọ́ sílẹ̀
+s6_veh_108	Mo fẹ́ bẹ̀rẹ̀ ẹ́ńjìnnì
+s6_veh_109	Kọ́kọ́rọ̀ mọ́tò sọnù
+s6_veh_110	Mo ní kọ́kọ́rọ̀ kejì
+s6_veh_111	Ṣayẹ̀wò dígí iwájú
+s6_veh_112	Iná mọ́tò náà mọ́
+s6_veh_113	Inú mọ́tò ń rùn
+s6_veh_114	Mo lo oòrùn dídùn sí i
+s6_veh_115	Ẹrù wa pọ̀ nínú bùùtù
+s6_veh_116	Gbé àpò náà wọlé
+s6_veh_117	Máṣe jẹ oúnjẹ nínú mọ́tò
+s6_veh_118	Ilẹ̀ mọ́tò mọ́
+s6_veh_119	A ti dé pápá ọkọ̀
+s6_veh_120	Ẹ kú ìwakọ̀ o!
+s6_we_001	Báwo ni ojú ọjọ́ lónìí?
+s6_we_002	Ojú ọjọ́ dára
+s6_we_003	Ojú ọjọ́ kò dára rárá
+s6_we_004	Oòrùn ń mú
+s6_we_005	Ooru mú gan-an lónìí
+s6_we_006	Afẹ́fẹ́ tútù ń fẹ́
+s6_we_007	Ojú ọrun ṣúdẹ̀dẹ̀
+s6_we_008	Òjò fẹ́ rọ̀
+s6_we_009	Òjò ń rọ̀ tẹri-tẹri
+s6_we_010	Òtútù ń mú mi
+s6_we_011	Ẹ mu kọfí gbóná
+s6_we_012	Ẹ wọ aṣọ nípọn
+s6_we_013	Ojú ọjọ́ ń yí padà
+s6_we_014	Àkókò ẹ̀rùn
+s6_we_015	Àkókò òjò
+s6_we_016	Ẹ̀rùn ti bẹ̀rẹ̀
+s6_we_017	Ilẹ̀ ti gbẹ
+s6_we_018	Ekuru ń fò níbí gbogbo
+s6_we_019	Oyẹ́
+s6_we_020	Oyẹ́ ń mú kí ètè ya
+s6_we_021	Àrá ń sán lókè
+s6_we_022	Mọ̀nàmọ́ná ń kọ
+s6_we_023	Òjò yìí kò ní dákẹ́ láìpẹ́
+s6_we_024	Omi ti kún gbogbo kòtò
+s6_we_025	Ìkún-omi ṣẹlẹ̀ ní ìlú wa
+s6_we_026	Àwọn èèyàn pàdánù ilé wọn
+s6_we_027	Ẹ fún wọn ní ìrànlọ́wọ́
+s6_we_028	Afẹ́fẹ́ líle
+s6_we_029	Ìjì já igi lulẹ̀
+s6_we_030	Ó ba òrùlé jẹ́
+s6_we_031	Ẹ kú ewu òjò o
+s6_we_032	Ọlọ́run á tún un ṣe
+s6_we_033	Òjò yè, oòrùn yọ
+s6_we_034	Òṣùmàrè lẹ́wà ní ojú ọrun
+s6_we_035	Àwọ̀ meje ni ó ní
+s6_we_036	Ẹ dúpẹ́ fún òjò ire
+s6_we_037	Òjò ń mú kí oúnjẹ hù
+s6_we_038	Àgbẹ̀ ń yọ̀ lónìí
+s6_we_039	Ilẹ̀ tútù mọ̀rin
+s6_we_040	Afẹ́fẹ́ mọ́ tónítóní
+s6_we_041	Ìṣẹ́lẹ̀ ayé
+s6_we_042	Ilẹ̀ ń mì
+s6_we_043	Ayé ń yí
+s6_we_044	Ọ̀dá pọ̀ ní Àríwá
+s6_we_045	Omi kò sí fún ohun ọ̀gbìn
+s6_we_046	Ebi ń pa àwọn ẹranko
+s6_we_047	Ìgbé-òde
+s6_we_048	Ẹ mu omi púpọ̀
+s6_we_049	Ojú ọjọ́ ń gbóná sí i
+s6_we_050	Oóru àgbáyé jẹ́ òtítọ́
+s6_we_051	Ìyírọ̀ padà ojú ọjọ́
+s6_we_052	Ẹ jẹ́ kí á tọ́jú igbó wa
+s6_we_053	Má ṣe gé igi láìnídìí
+s6_we_054	Igi ń fún wa ní atẹ́gùn
+s6_we_055	Ayé wa lẹ́wà
+s6_we_056	Iná igbó ń jó
+s6_we_057	Ẹ pa iná náà
+s6_we_058	Ó ń ba àyíká jẹ́
+s6_we_059	Ìjì òfìfí
+s6_we_060	Ọlọ́run ṣọ́ wa o!
+s6_we_061	Sánmà mọ́ lónìí
+s6_we_062	Mo fẹ́ wo ìràwọ̀ ní òru
+s6_we_063	Òṣùpá ń tàn mọ́lẹ̀
+s6_we_064	Àlàáfíà wà nínú àyíká
+s6_we_065	Mo fẹ́ràn láti rìn nínú afẹ́fẹ́
+s6_we_066	Ojú ọrun bulúù
+s6_we_067	Ìkùukù funfun
+s6_we_068	Òòrùn ń wọ̀
+s6_we_069	Ojú ọjọ́ ìrọ̀lẹ́ dùn
+s6_we_070	Ẹ jẹ́ ká sinmi
+s6_we_071	Ooru ti kọjá
+s6_we_072	Òtútù ti bẹ̀rẹ̀
+s6_we_073	Ìrì ń sẹ̀ lórí koríko
+s6_we_074	Òwúrọ̀ kutukutu mọ́
+s6_we_075	Mo jí pẹ̀lú agbára
+s6_we_076	Òjò kò dákẹ́
+s6_we_077	Ilẹ̀ ti kún fún omi
+s6_we_078	Má ṣe rìn nínú kòtò
+s6_we_079	Ó lè léwu
+s6_we_080	Ẹ lo agbòòrùn
+s6_we_081	Agbòòrùn mi ti ja
+s6_we_082	Mo ti bọ̀ nínú òjò
+s6_we_083	Ara mi ń gbọ̀n
+s6_we_084	Mo nílò ooru iná
+s6_we_085	Ojú ọjọ́ lẹ́wà
+s6_we_086	Ìwọ̀ oòrùn pupa
+s6_we_087	Ó jẹ́ ìyanu
+s6_we_088	Ayé kún fún àràmàǹdà
+s6_we_089	Ọba Olódùmarè tóbí
+s6_we_090	Ẹ máa tọ́jú ayé
+s6_we_091	Òfuurufú
+s6_we_092	Ìràwọ̀ kò ní iye
+s6_we_093	Òṣùpá ń yí ayé po
+s6_we_094	Ìmọ́lẹ̀ ń tàn
+s6_we_095	Òkùnkùn kò ní agbára
+s6_we_096	Ojú ọjọ́ ń sọ̀rọ̀
+s6_we_097	Gbọ́ ohùn afẹ́fẹ́
+s6_we_098	Inú mi dùn sí nature
+s6_we_099	Ire ni gbogbo rẹ̀
+s6_we_100	Ó dìgbà ọ̀sẹ̀ míràn
+s7_cer_001	Ayẹyẹ ìsọmọlórúkọ jẹ́ àkókò ayọ̀
+s7_cer_002	A ń sọ ọmọ ní orúkọ ní ọjọ́ kẹjọ
+s7_cer_003	Gbogbo ẹbí àti ọ̀rẹ́ péjọ sí ilé
+s7_cer_004	Inú àwọn òbí dùn púpọ̀
+s7_cer_005	Oyin wà níbẹ̀ láti jẹ́ kí ayé ọmọ dùn
+s7_cer_006	Iyọ̀ wà fún adùn nínú ayé rẹ̀
+s7_cer_007	Omi wà fún ìtura àti àlàáfíà
+s7_cer_008	Obì wà láti dènà ibi
+s7_cer_009	Orógbó wà fún ẹ̀mí gígùn
+s7_cer_010	Atare wà fún ọ̀pọ̀lọpọ̀ ọmọ
+s7_cer_011	Ẹja gbígbẹ wà fún ọ̀pọ̀lọpọ̀ ire
+s7_cer_012	Epo pupa wà fún ìrọ̀rùn ayé
+s7_cer_013	Olórí ẹbí bẹ̀rẹ̀ àdúrà
+s7_cer_014	Gbogbo wa dáhùn "Àṣẹ" sí àdúrà
+s7_cer_015	Bàbá àgbà súre fún ọmọ náà
+s7_cer_016	Ìyá àgbà gbé ọmọ náà mọ́ra
+s7_cer_017	A kọrin orìkì ìdílé wa
+s7_cer_018	Orúkọ ọmọ náà ni Oluwafẹmi
+s7_cer_019	Inú gbogbo ènìyàn dùn sí orúkọ náà
+s7_cer_020	A jẹ, a mu, a sì jó
+s7_cer_021	Ẹrù ẹ̀bùn kún inú yàrá
+s7_cer_022	Àwọn ènìyàn ń fún ọmọ ní owó
+s7_cer_023	Ìyá ọmọ ń rẹ́rìn-ín músẹ́
+s7_cer_024	Bàbá ọmọ ń kí àwọn àlejò
+s7_cer_025	Ayẹyẹ náà yọrí sí rere
+s7_cer_026	Ọmọ náà kò sunkún rárá
+s7_cer_027	Inú gbogbo ilé dunnú
+s7_cer_028	Kí Ọlọ́run dá ọmọ náà sí fún wa
+s7_cer_029	Ọmọ náà yóò di èèyàn ńlá
+s7_cer_030	Àṣẹ wà fún ayé rẹ̀
+s7_dia_001	Àlejò: Ẹ káàsán o, ìyá lọ́jà
+s7_dia_002	Oníṣòwò: Ẹ káàbọ̀ ọmọ mi, kí lo fẹ́ rà?
+s7_dia_003	Àlejò: Mo fẹ́ ra ata rodo àti àlùbọ́sà
+s7_dia_004	Oníṣòwò: Ata yìí dára gan-an, ẹgbẹ̀rún kan ni gbogbo rẹ̀
+s7_dia_005	Àlejò: Hà! Ó wọ́n jù o, dín owó kù fún mi
+s7_dia_006	Oníṣòwò: Eló lo fẹ́ san? Ọjà ti wọ́n lénu ọjọ́ mẹ́ta yi
+s7_dia_007	Àlejò: Maa fún ẹ ní ọgọ́rùn-ún márùn-ún náírà
+s7_dia_008	Oníṣòwò: Rárá o, kò lè gba owó yẹn. San ẹgbẹ̀rún dín ní ọgọ́rùn-ún méjì
+s7_dia_009	Àlejò: Ó dára, gba owó rẹ nìyí
+s7_dia_010	Oníṣòwò: O ṣeun, a ó rí ẹ lọ́jọ́ míràn
+s7_dia_011	Oníbàárà: Ẹ káàárọ̀, mo fẹ́ sọ̀rọ̀ nípa owó tí kò padà wọlé
+s7_dia_012	Aṣojú: Ẹ káàbọ̀ sí Action Bànkì, jọ̀wọ́ fún mi ní nọ́mbà àkáǹtì rẹ
+s7_dia_013	Oníbàárà: Àkáǹtì nọ́mbà mi ni ọ̀kan, méjì, mẹ́ta - àmọ́ mo fẹ́ dáàbò bo ara mi, ṣé a wà nípamọ́?
+s7_dia_014	Aṣojú: Bẹ́ẹ̀ni, ìpàdé yìí ń ṣiṣẹ́ ní ìkọ̀kọ̀, kò sí ẹ̀rọ àkọsílẹ̀ níbí
+s7_dia_015	Oníbàárà: Mo fi ẹgbàá méjì ránṣẹ́ ní Ọjọ́bọ̀ àná, ẹ̀rọ sọ pé àṣeyọrí, àmọ́ owó kò dé
+s7_dia_016	Aṣojú: Mo tẹ àkọsílẹ̀ rẹ wò, ìdúnàádúrà wà, a ó ṣe ìwádìí láàrin wákàtí mẹ́rinlélógún
+s7_dia_017	Oníbàárà: Wákàtí mẹ́rinlélógún? Owó yẹn pàtàkì fún mi lóni o, kò lè dúró
+s7_dia_018	Aṣojú: Mo gbọ́ ọ, jẹ́ kí n gbé ẹ̀ẹ̀ sókè fún olórí ẹ̀ka, ó lè mú rẹ̀ yára
+s7_dia_019	Oníbàárà: Ẹ jọ̀wọ́, nítorí Ọlọ́run, owó náà ṣe pàtàkì, ọmọ mi ní ìlera ìṣòro
+s7_dia_020	Aṣojú: Mo tètè gbé ẹ̀ẹ̀ sókè, jọ̀wọ́ jókòó, olórí ẹ̀ka yóò bá ẹ sọ̀rọ̀ ní ìṣẹ́jú díẹ̀
+s7_dia_021	Olórí Ẹ̀ka: Ẹ káàbọ̀, a gbọ́ ìṣòro rẹ, mo sẹ̀ ẹ fún ìdadúró náà
+s7_dia_022	Oníbàárà: A dúpẹ́, mo ní ìgbẹ̀kẹ̀lé pé bànkì yìí máa ń ṣe ohun tó tọ̀
+s7_dia_023	Olórí Ẹ̀ka: Owó náà yóò padà wọlé láàrin wákàtí méjì, a ti pa àṣẹ
+s7_dia_024	Oníbàárà: O ṣeun jù, Ọlọ́run yóò san yín fún ìfẹ́ yìí
+s7_dia_025	Olórí Ẹ̀ka: Ẹ pẹ̀lẹ́, ẹ jọ̀wọ́ máa bọ̀ wá, ilé-iṣẹ́ wa ṣí fún yín nígbà gbogbo
+s7_dia_026	Ọlọ́pàá: Dúró níbẹ̀! Ẹ jáde kúrò nínú ọkọ̀ náà
+s7_dia_027	Agbẹ̀rọ: Olúwa, mo tẹrí bà, kín lo jẹ? Ṣé mo ṣe nǹkan àṣìṣe?
+s7_dia_028	Ọlọ́pàá: Fún mi ní ìwé ọkọ̀ rẹ, ìwé ìdaríjì àti ìwé ìmọ̀ agbẹ̀rọ rẹ
+s7_dia_029	Agbẹ̀rọ: Ẹ jọ̀wọ́, wọn wà nínú àpò ìmọ̀ agbẹ̀rọ, jẹ́ kí n gbé wọn jáde
+s7_dia_030	Ọlọ́pàá: Wo bí, wọn wà níbí, àmọ́ ìwé ìmọ̀ agbẹ̀rọ tẹ́lẹ̀ ni, ó ti pari lọ́dún tó kọjá
+s7_dia_031	Agbẹ̀rọ: Olúwa, mo tí n gbìyànjú láti tún un ṣe, wọ́n ti gbà owó tẹ́lẹ̀ yẹn nínú ọffísì FRSC
+s7_dia_032	Ọlọ́pàá: Ìwọ n gbìyànjú, àmọ́ ìgbà tó pé ni ofin ń wò, kìí ṣe ìgbìyànjú
+s7_dia_033	Agbẹ̀rọ: Olúwa, ẹ jọ̀wọ́, èmi jẹ́ baba ọmọ mérin, mo ń bọ̀ wálé láti iṣẹ́
+s7_dia_034	Ọlọ́pàá: Ìjọba kò fi ẹ sílẹ̀ fún baba ọmọ mérin nìkan, gbogbo wa ní ìdílé
+s7_dia_035	Agbẹ̀rọ: Mo gbọ́ ọ, olúwa. Ṣé kò sí ọ̀nà tí a lè gbà yanjú rẹ̀ jẹ̀jẹ̀ níbí?
+s7_dia_036	Ọlọ́pàá: Ọ̀nà tí o ń tọ́ka sí yẹn ni a ń pe ní ẹbẹ̀ àgbàfo, kò dára fún àwa méjì
+s7_dia_037	Agbẹ̀rọ: Ẹ jọ̀wọ́ má túbọ̀ bínú, n kò ṣe àfojúdi, mo ṣe àṣìṣe nínú sọ̀rọ̀
+s7_dia_038	Ọlọ́pàá: Gbé ìwé àkọsílẹ̀ ọkọ̀ rẹ, lọ sí ọffísì FRSC ní ẹbúté, mú ẹ̀rí tuntun wá
+s7_dia_039	Agbẹ̀rọ: O ṣeun púpọ̀, olúwa, Ọlọ́run yóò pé ẹ fún ìfẹ́ yìí
+s7_dia_040	Ọlọ́pàá: Rìn pẹ̀lú ìmọ̀, kí ìwé rẹ màá gbó mọ́ lẹ́ẹ̀kan sí
+s7_dia_041	Agbẹ̀rọ: Béẹ̀ ni, olúwa, mo gbọ́ ọ. Ẹ ṣeun fún ìfaradà rẹ
+s7_dia_042	Ọlọ́pàá: Lọ dáadáa, kí Ọlọ́run tọ́jú ọ
+s7_dia_043	Alábòójútó: Ẹ káàbọ̀ sí Rédíò Ìgbàgbọ́, a ń sọ̀rọ̀ lóni nípa ìjẹ iye-ọjà tó ti ń gbóná. Kí ni èrò yín?
+s7_dia_044	Olùpè 1: Ẹ káàárọ̀ sí gbogbo àwọn tó ń gbọ́, mo ń pè láti Mushin. Ìjẹ iye-ọjà ti pa wa
+s7_dia_045	Alábòójútó: Ẹ sọ fún wa, bí ó ti ń ṣe yín ní ìgbésí ayé rẹ lójoojúmọ́
+s7_dia_046	Olùpè 1: Àgbàdo tí mo máa ń ra fún ẹgbẹ̀rún méjì ṣáájú, ẹgbàá méjì ni ó jẹ lóni
+s7_dia_047	Alábòójútó: A dúpẹ́ fún ìpèsè yín. Olùpè kejì, ẹ wà lórí ẹ̀rọ, kí ni ìmọ̀lára rẹ?
+s7_dia_048	Olùpè 2: Bẹ́ẹ̀ni, ẹ káàbọ̀, mo ń pè láti Ibadan. Ìṣòro yìí jẹ́ èsì àìṣòfin ìjọba
+s7_dia_049	Alábòójútó: Ẹ ṣọ̀rọ̀ pẹ̀lú ìṣọ̀ra, ẹ má so orúkọ ẹnikẹ́ni mọ ẹbí àtọwọ́dá
+s7_dia_050	Olùpè 2: Mo gbọ́ ọ, àmọ́ èmi àti àwọn aládùúgbò mi ti di aláìléjẹun ní ọjọ́ kan
+s7_dia_051	Alábòójútó: Olùpè mẹ́ta, ẹ wà, ṣé ọ̀nà àbáyọ wà ní ìwòsí rẹ?
+s7_dia_052	Olùpè 3: Mo ń pè láti Abéòkúta. Àwọn òṣìṣẹ́ ìjọba gbọ́dọ̀ dín owó tí wọ́n gba lójúmó
+s7_dia_053	Olùpè 3: Tí ó bá jẹ pé òṣìṣẹ́ ìjọba ń jẹ ní ìwọ̀ntúnwọ̀nsì, owó yóò kù fún àwọn ológbò
+s7_dia_054	Alábòójútó: A dúpẹ́ fún ìmọ̀ rẹ. Olùpè mẹ́rin, ẹ ní àwárí kan ṣé?
+s7_dia_055	Olùpè 4: Mo ń pè láti Lagos Island. Àwa oníṣòwò kékeré ti padà sí ọjà
+s7_dia_056	Olùpè 4: Àwọn tó bá di ológbò nínú ìpẹ̀yìndà kìí ṣàán inú, kì í ṣe àwa ni ó kò mọ̀ ọwọ́ náà
+s7_dia_057	Alábòójútó: Ojú-ìwòye tó dára jù, a dúpẹ́. Ṣé a lè gbọ́ ohùn obìnrin kan?
+s7_dia_058	Olùpè 5: Bẹ́ẹ̀ni o, mo dúpẹ́. Mo jẹ́ ìyá ilé, ìṣòro yìí ni ó wú mi jù
+s7_dia_059	Olùpè 5: Mo máa ń jókòó pẹ̀lú ẹgbẹ̀rún méjì láti se oúnjẹ ìdílé ọjọ́ kan
+s7_dia_060	Olùpè 5: Lóni mo ń fi ẹgbàá méjìdínlógún ṣe ohun kan náà, mo ti rẹ̀wẹ̀sì
+s7_dia_061	Alábòójútó: A dúpẹ́, a gbọ́ ọ. Ìbẹ̀rẹ̀ ọ̀nà àbáyọ ni ọ̀rọ̀ gígbọ́ pọ̀ bí t'àwa
+s7_dia_062	Alábòójútó: A dúpẹ́ fún gbogbo àwọn tó pè, ẹ máa tẹ̀lé Rédíò Ìgbàgbọ́, a ó tún bá ẹ sọ̀rọ̀
+s7_dia_063	Alábòójútó: Ẹ kí àwọn tó ń gbọ́ wa ní ibi tí wọn wà, a ó padà lẹ́yìn ìkéde
+s7_dia_064	Tọ́bí: Àlọ? Ṣé ìwọ ni? Mo ń rò pé o ti gbàgbé mi
+s7_dia_065	Àdùnọlá: Tọ́bí! Ohùn rẹ, mo ti sùn tó pẹ́ mọ́. Ó dára láti gbọ́ ọ
+s7_dia_066	Tọ́bí: Oṣù mẹ́rin ni a ti yà, Àdùnọlá. Oṣù mẹ́rin tí ó dàbí ọdún mẹ́rin
+s7_dia_067	Àdùnọlá: Mo mọ̀, mo mọ̀. Lójoojúmọ́ mo máa ń wò ibùsùn ẹ̀gbẹ́ rẹ tó ṣòfo
+s7_dia_068	Tọ́bí: Ẹ̀gbẹ́ mi tó ṣòfo? O fi ara rẹ sí ẹ̀gbẹ́ mi nínú ìrànlọ́wọ́ irú-ẹni?
+s7_dia_069	Àdùnọlá: Máa ṣe mi ni, ìwọ tún ń ṣe àbọ rẹ̀ báyìí ní ijìnlẹ̀ ọ̀nà?
+s7_dia_070	Tọ́bí: Àdùn mi, ṣé ara rẹ dára? Ṣé iṣẹ́ lọ? Sọ gbogbo rẹ̀ fún mi
+s7_dia_071	Àdùnọlá: Iṣẹ́ lọ dáadáa, àmọ́ ara kò san pátápátá láìsí rẹ. Ìwọ ni ìsinmi mi
+s7_dia_072	Tọ́bí: Ọ̀rọ̀ yẹn dé inú mi gangan. Ìsinmi mi tún jẹ́ ìwọ, Àdùn
+s7_dia_073	Àdùnọlá: Fọ́tò tó kẹ́yìn tí o fi ránṣẹ́ fún mi, mo tẹ̀ é sórí ògiri yàrá mi
+s7_dia_074	Tọ́bí: Ẹ̀hen! Mo ti di àwòrán? Mo fẹ́ àwòrán tó wà laàyè, kìí ṣe èyí tó ń sọ̀rọ̀ kèkèrè bí ìwọ
+s7_dia_075	Àdùnọlá: Ìwọ àti ẹ̀rín rẹ, ẹ̀rín àgbàdo tó dun àti yọ
+s7_dia_076	Tọ́bí: Àdùn, mo nílò kí o mọ̀ pé ojú-ọjọ́ náà ń bọ̀, a ó pàdé lọ́sẹ̀ méjì
+s7_dia_077	Àdùnọlá: Ọ̀sẹ̀ méjì? Ó dà bíi ọjọ́ kan, mo ń gbọ́ àmọ́ kò wọ inú mi tó
+s7_dia_078	Tọ́bí: Gbàgbọ́ mi, Àdùn. Mo ti ra tíkẹ́tì mi tán
+s7_dia_079	Àdùnọlá: Ó! Lóotó ní? Ṣé ìwọ rà tíkẹ́tì láìsọ fún mi?
+s7_dia_080	Tọ́bí: Mo fẹ́ rí ojú rẹ nígbà tí a bá pàdé, kìí ṣe ojú tó wà ní ìmúrasílẹ̀ fún ìdánilójú
+s7_dia_081	Àdùnọlá: Ìwọ dara jù... Tọ́bí, má jẹ́ kí nǹkan kan mú ọ padà
+s7_dia_082	Tọ́bí: Kò sí nǹkan tó lè mú mi padà, Àdùn. Ẹ̀hen ọ̀nà yìí ẹ̀ mi ni o
+s7_dia_083	Àdùnọlá: Netiwọ́ọ̀kì ń já, àmọ́ ohùn rẹ ṣì gbọ̀ sínú àyà mi
+s7_dia_084	Tọ́bí: Jọ̀wọ́ wà níbẹ̀ díẹ̀, ki n tún pe ọ, mo kò tíì parí sọ̀rọ̀
+s7_dia_085	Àdùnọlá: Máa pè mi. Mo wa níbí, mo ní gbogbo alẹ́ yìí
+s7_dia_086	Amódi: Mo kọ ìwé ránṣẹ́ sí yín ní oṣù tó kọjá nípa owó yàrá. Ṣé ẹ gba á?
+s7_dia_087	Àgbèrò: Mo gbà á, olúwa, àmọ́ ọwọ́ mi kò kàn mọ́, ìṣòro tó nípọn wà
+s7_dia_088	Amódi: Ìṣòro? Ìṣòro ni ó máa ń wà fún gbogbo wa, àmọ́ owó ilé gbọ́dọ̀ san
+s7_dia_089	Àgbèrò: Olúwa, mo mọ̀ pé mo jẹ̀ yín, ẹ fún mi ní ọjọ́ ọgbọ̀n síwájú
+s7_dia_090	Amódi: Ọjọ́ ọgbọ̀n ni mọ̀ ọ tẹ́lẹ̀, lẹ́yìn náà ọjọ́ ọgbọ̀n mìíràn, ìwọ ń ṣe ò tó rẹ
+s7_dia_091	Àgbèrò: Ẹ gbọ́ mi, olúwa, ọmọ mi ṣàìsàn, owó tí mo ti gbà lọ sí ìwòsàn
+s7_dia_092	Amódi: Mo sẹ̀ ẹ fún àìsàn ọmọ rẹ, àmọ́ àwọn tó jẹ mi owó tún ní ìṣòro
+s7_dia_093	Àgbèrò: Olúwa, ẹ jọ̀wọ́ má lé wa jáde, àwọn ọmọ mi kékeré, ojú ọjọ́ ń gbóná
+s7_dia_094	Amódi: Kò sí ẹni tó fẹ́ lé ọmọ jáde, àmọ́ àdéhùn gbọ́dọ̀ jẹ àdéhùn
+s7_dia_095	Àgbèrò: Ẹ jẹ́ kí n sọ òtítọ́ fún yín: Ìjọba gbé owó oṣù mẹ́ta mi dúró
+s7_dia_096	Amódi: Ó! Ìjọba tún ń gba owó ọ̀sẹ̀ ní òde yìí? Ó burú gan-an
+s7_dia_097	Àgbèrò: Bẹ́ẹ̀ni, a tí ń jà fún rẹ̀ nínú ẹgbẹ́ wa, àmọ́ kò tíì parí
+s7_dia_098	Amódi: Tẹ àwọn ìwé ẹ̀rí owó tó dúró náà sí fún mi, kí n mọ̀ ní àárín
+s7_dia_099	Àgbèrò: Ẹ ṣeun, olúwa. Mo máa ń fi ránṣẹ́ fún yín ní ọ̀la àárọ̀
+s7_dia_100	Amódi: Ó dára, a ó sọ̀rọ̀ padà. Ẹ tọ́jú àwọn ọmọ, kí wọ́n ó máa jẹun
+s7_dia_101	Àgbèrò: Olúwa, ọkàn rẹ dára, Ọlọ́run máa ń san ìfẹ́ padà pẹ̀lú ìfẹ́
+s7_dia_102	Amódi: A wà ní àgbàlá kan, a gbọ́dọ̀ gbé pẹ̀lú ara wọn
+s7_dia_103	Àgbèrò: Ẹ ṣeun olúwa, Ẹ pé fún wa
+s7_dia_104	Dókítà: Wọlé, jọ̀wọ́ jókòó. Kín lo ń sẹ ọ?
+s7_dia_105	Aláìsàn: Dókítà, orí ń fo mi fún ọjọ́ mẹ́ta, ara rọ̀ pátápátá àti ìgbẹ̀ ń kọjú
+s7_dia_106	Dókítà: Ìgbẹ̀ náà, wákàtí mélòó ni ó máa ń ṣẹ̀lẹ̀ lójoojúmọ́?
+s7_dia_107	Aláìsàn: Ó ń ṣẹ̀lẹ̀ ní igba mẹ́ta tàbí mẹ́rin ní ọjọ́ kan, ó ń yọ mi jẹ púpọ̀
+s7_dia_108	Dókítà: Ṣé o ti ẹ̀jẹ̀ wà nínú rẹ̀? Àti ṣé oúnjẹ kan pàtàkì ni o jẹ ṣáájú?
+s7_dia_109	Aláìsàn: Kò sí ẹ̀jẹ̀, àmọ́ mo jẹ ẹja ní ọjà ní àárọ̀ ọjọ́ yẹn tí a kò mọ ìmọ̀ rẹ̀ dáadáa
+s7_dia_110	Dókítà: Ìyẹn ni ibẹ̀ tó le wà. Ó ṣeéṣe pé ìmúlera oúnjẹ ni, a ó ṣàyẹ̀wò ẹ̀jẹ̀ rẹ
+s7_dia_111	Aláìsàn: Dókítà, mo ní ìbẹ̀rù díẹ̀, ṣé ó burú?
+s7_dia_112	Dókítà: Má bẹ̀rù, ara rẹ ṣì ń dáhùn dáadáa, a mú ọ wá ní àkókò tó yẹ
+s7_dia_113	Aláìsàn: Ẹ dúpẹ́, dókítà. Mo nílò láti padà sí iṣẹ́ ní ọjọ́ méjì, ṣé a lè yára àṣeyọrí?
+s7_dia_114	Dókítà: Àṣeyọrí kò wà nínú ìyára, àmọ́ tí o bá tẹle ìtọ́sọ́nà mi, ọjọ́ méjì tó
+s7_dia_115	Aláìsàn: Kín ni yóò ṣe pàtàkì fún ìgbàpadà ara mi?
+s7_dia_116	Dókítà: Mu omi púpọ̀, jẹ oúnjẹ tútù àti rọ̀, máa lo àwọn oògùn wọ̀nyí ní àkókò wọn
+s7_dia_117	Aláìsàn: Ṣé ẹja àti ẹran wà nínú àwọn oúnjẹ tó gba?
+s7_dia_118	Dókítà: Rárá, fún ọjọ́ méjì yìí, pa ẹja àti ẹran dúró, jẹ ìyán rírọ̀ àti omi omi péré
+s7_dia_119	Aláìsàn: O ṣeun, dókítà. Mo ní ìgbẹ̀kẹ̀lé pé ìwọ àti Ọlọ́run yóò mú mi padà
+s7_dia_120	Dókítà: Àdúrà rẹ dára, ara rẹ yóò padà. Padà wá ní ọjọ́ méjì kí n tún ṣàyẹ̀wò rẹ
+s7_fnam_001	Folakẹ. Fi ọlá kẹ́ mi. Folakẹ ń kàwé
+s7_fnam_002	Aderonkẹ. Adé rí ohun kẹ́. Aderonkẹ lẹ́wà púpọ̀
+s7_fnam_003	Titilayọ. Ayọ̀ mi yóò wà títí láé. Titilayọ ń jó
+s7_fnam_004	Omolara. Ọmọ ni ará. Omolara ń tọ́jú àbúrò rẹ̀
+s7_fnam_005	Bimpé. Adé bí mí pé. Bimpé ń se oúnjẹ dídùn
+s7_fnam_006	Olufunmilayọ. Ọlọ́run fún mi ní ayọ̀. Olufunmilayọ bí mọ́ lónìí
+s7_fnam_007	Aduke. Ẹni tí a ń dù láti kẹ́. Aduke wọ aṣọ pupa
+s7_fnam_008	Morẹnikẹ. Mo rí ẹni kẹ́. Morẹnikẹ ń rẹ́rìn-ín músẹ́
+s7_fnam_009	Adejọkẹ. Adé jọ kẹ́ mi. Adejọkẹ ga gan-an
+s7_fnam_010	Temitayọ. Tèmi tó ayọ̀. Temitayọ gba ẹ̀bùn
+s7_fnam_011	Ayọmide. Ayọ̀ mi dé. Ayọmide ń kọrin ayọ̀
+s7_fnam_012	Yetunde. Yèyé tún ti dé. Yetunde jọ ìyá rẹ̀
+s7_fnam_013	Enitan. Ẹni tí ó ní ìtàn. Enitan ń sọ ìtàn fún wa
+s7_fnam_014	Ifẹoluwa. Ìfẹ́ ti Olúwa. Ifẹoluwa jẹ́ ọmọ onínúure
+s7_fnam_015	Bolanle. Bá ọlá rí ní ilé. Bolanle lówó púpọ̀
+s7_fnam_016	Olubunmi. Ọlọ́run bù fún mi. Olubunmi dára sí mi
+s7_fnam_017	Feyikẹmi. Fi èyí kẹ́ mi. Feyikẹmi lẹ́wà gan-an
+s7_fnam_018	Omotọla. Ọmọ tó ọlá. Omotọla lọ sí ilé ìwé
+s7_fnam_019	Adenikẹ. Adé ní ìkẹ́. Adenikẹ ń tọ́jú ọgbà
+s7_fnam_020	Ronkẹ. Rí ohun kẹ́. Ronkẹ jẹ́ ọ̀rẹ́ mi
+s7_fol_001	Nígbà àtijọ́, ebi ń pa Ìjàpá gan-an
+s7_fol_002	Ó gbọ́ pé àwọn ẹyẹ fẹ́ lọ jẹun ní ọ̀run
+s7_fol_003	Ìjàpá lọ bẹ̀ bẹ̀ wọ́n pé kí wọ́n gbé òun lọ
+s7_fol_004	Ẹyẹ kọ̀ọ̀kan fún Ìjàpá ní ìyẹ́ kan ṣoṣo
+s7_fol_005	Ìjàpá lẹ ìyẹ́ mọ́ ara, ó sì bẹ̀rẹ̀ sí ní fò
+s7_fol_006	Ó sọ fún wọn pé orúkọ òun ni "Gbogbo Yín"
+s7_fol_007	Nígbà tí wọ́n dé ọ̀run, oúnjẹ pọ̀ jantirere
+s7_fol_008	Olùdáná béèrè pé "Ta ni oúnjẹ yìí fún?"
+s7_fol_009	Wọ́n dáhùn pé "Fún gbogbo yín ni"
+s7_fol_010	Ìjàpá dìde ó sì jẹ gbogbo oúnjẹ náà tán
+s7_fol_011	Inú bí àwọn ẹyẹ, wọ́n sì gba ìyẹ́ wọn padà
+s7_fol_012	Ìjàpá kò rí ọ̀nà láti fò sọ̀kalẹ̀ sí ayé mọ́
+s7_fol_013	Ó rán ẹyẹ àdàbà sí ìyàwó rẹ̀ ní ilé
+s7_fol_014	Ó ní kí ó tẹ́ nǹkan rírọ̀ síta fún òun
+s7_fol_015	Ṣùgbọ́n ẹyẹ sọ fún ìyàwó rẹ̀ pé kí ó tẹ́ ohun líle
+s7_fol_016	Ìjàpá bẹ́ sílẹ̀ látòkè ọ̀run pẹ̀lú agbára
+s7_fol_017	Ó bọ́ sórí àwọn nǹkan líle náà kàṣà
+s7_fol_018	Ìkarahun rẹ̀ fọ́ sí wẹ́wẹ́ níbẹ̀
+s7_fol_019	Ìyàwó rẹ̀ lẹ ìkarahun náà pọ̀ padà
+s7_fol_020	Ìdí nìyí tí ìkarahun ìjàpá fi rí kọ́lọkọ̀lọ
+s7_mnam_001	Adebayo. Adé bá ayọ̀. Adebayo jẹ́ ọmọ rere
+s7_mnam_002	Babatunde. Bàbá tún ti dé. Babatunde jọ bàbá rẹ̀
+s7_mnam_003	Oluwaseun. Oluwa sé ohun fún mi. Oluwaseun ra mọ́tò
+s7_mnam_004	Ayodeji. Ayọ̀ di méjì. Ayodeji ń rẹ́rìn-ín
+s7_mnam_005	Olufẹmi. Olúwa fẹ́ mi. Olufẹmi fẹ́ràn oúnjẹ
+s7_mnam_006	Olatunji. Ọlá tún jí. Olatunji ń ṣiṣẹ́ kára
+s7_mnam_007	Olusegun. Olúwa ṣẹ́gun fún mi. Olusegun borí nínú ìdánwò
+s7_mnam_008	Adeola. Adé ọlá. Adeola lówó lọ́wọ́
+s7_mnam_009	Oluwatobi. Ọlọ́run tóbí. Oluwatobi ga gan-an
+s7_mnam_010	Adedeji. Adé di méjì. Adedeji wọ aṣọ tuntun
+s7_mnam_011	Olumide. Olúwa mi dé. Olumide padà dé láti òkè-òkun
+s7_mnam_012	Abiodun. Ẹni tí a bí nínú ọdún. Abiodun ń ṣe ayẹyẹ
+s7_mnam_013	Akintunde. Akin ti padà wá. Akintunde jẹ́ akọni
+s7_mnam_014	Tolulopẹ. Ti Olúwa ni ọpẹ́. Tolulopẹ ń kọrin ìyìn
+s7_mnam_015	Adebisi. Adé bù sí i. Adebisi ní ọmọ púpọ̀
+s7_mnam_016	Eniola. Ẹni tí ó kún fún ọlá. Eniola kọ́ ilé ńlá
+s7_mnam_017	Adekunle. Adé kún ilé. Adekunle jẹ́ olórí ẹbí
+s7_mnam_018	Olawale. Ọlá wá sí ilé. Olawale mú ire wá
+s7_mnam_019	Temitopẹ. Tèmi tó ọpẹ́. Temitopẹ dúpẹ́ lọ́wọ́ màmá rẹ̀
+s7_mnam_020	Fẹmi. Fẹ́ mi. Fẹmi fẹ́ràn láti máa ṣeré
+s7_per_001	Mo rántí ọjọ́ kan tí inú mi dùn gan-an
+s7_per_002	Màmá mi sọ pé òun kò ní owó mọ́
+s7_per_003	Mo nífẹ̀ẹ́ sí bàtà tuntun kan ní ọjà
+s7_per_004	Mo rò pé mi ò ní rí i rà mọ́
+s7_per_005	Ní ọjọ́ ìbí mi, mo jí ní òwúrọ̀ kùtù
+s7_per_006	Mo rí àpótí kan lẹ́bẹ̀ẹ́ ibùsùn mi
+s7_per_007	Nígbà tí mo ṣí i, bàtà yẹn ni mo bá nínú rẹ̀
+s7_per_008	Mo kígbe ayọ̀, mo sì sáré lọ kí màmá mi
+s7_per_009	Ó rẹ́rìn-ín músẹ́, ó sì fà mí mọ́ra
+s7_per_010	Ìyẹn jẹ́ ọjọ́ tí mi ò ní gbàgbé láé
+s7_per_011	Mo jẹ́ ọmọ tí ó máa ń ṣàìgbọràn nígbà kan
+s7_per_012	Bàbá mi sọ pé kí n má ṣe lọ sí odò
+s7_per_013	Mo lérò pé mo mọ̀wẹ̀ ju gbogbo èèyàn lọ
+s7_per_014	Mo yọ́ lọ síbẹ̀ pẹ̀lú àwọn ọ̀rẹ́ mi
+s7_per_015	Lójijì, omi bẹ̀rẹ̀ sí ní gbé mi lọ
+s7_per_016	Mo ń kígbe fún ìrànlọ́wọ́ pẹ̀lú gbogbo agbára
+s7_per_017	Àgbẹ̀ kan tó ń kọjá lójú ọ̀nà rí mi
+s7_per_018	Ó lo ọ̀pá gígùn kan láti fà mí jáde
+s7_per_019	Mo padà sílé pẹ̀lú ẹ̀rù àti ìtìjú
+s7_per_020	Láti ọjọ́ náà, mo máa ń gbọ́ràn sí òbí mi lẹ́nu
+s8_ton_001	Mo ń lọ sí oko láti roko lónìí
+s8_ton_002	Ọkọ mi ra ọkọ̀ tuntun fún mi
+s8_ton_003	Ọkọ̀ náà kò ní epo nínú rẹ̀
+s8_ton_004	Okò ni wọ́n fi sọ ẹyẹ náà
+s8_ton_005	Ọkọ̀ ojú omi ń rìn lórí omi
+s8_ton_006	Ọkọ̀ ojú irin ń dún kọ̀-kọ̀-kọ̀
+s8_ton_007	Oko títà ni mo fẹ́ ṣe
+s8_ton_008	Ọkọ kò gbọ́dọ̀ lu ìyàwó rẹ̀
+s8_ton_009	Igba ènìyàn ni mo rí ní ọjà
+s8_ton_010	Igbà wo ni o máa padà dé?
+s8_ton_011	Igbá omi ni mo fi pọnmi
+s8_ton_012	Ìgbá dùn láti jẹ nínú ọbẹ̀
+s8_ton_013	Igbà òjò ti bẹ̀rẹ̀ lónìí
+s8_ton_014	Igbá àìmu náà ti fọ́
+s8_ton_015	Igba lónà márùn-ún jẹ́ ẹgbẹ̀rún
+s8_ton_016	Igbà làyé, ẹ jẹ́ ká gbádùn rẹ̀
+s8_ton_017	Agbọ̀n ni mo fi kó iṣu
+s8_ton_018	Agbon kan ta mí ní ọwọ́
+s8_ton_019	Àgbọn dídùn ni mo rà lánàá
+s8_ton_020	Agbọ̀n mi ti fọ́ sí wẹ́wẹ́
+s8_ton_021	Agbọ̀n ọlọ́rẹẹsẹ́ lẹ́wà púpọ̀
+s8_ton_022	Máṣe jẹ́ kí agbon ta ẹ́
+s8_ton_023	Àgbọn pọ̀ ní agbègbè wa
+s8_ton_024	Àgbọ̀n rẹ̀ gùn gan-an
+s8_ton_025	Ogún náírà ni mo fún un
+s8_ton_026	Ogun le gan-an nígbà náà
+s8_ton_027	Oògùn ni mo lò fún ibà
+s8_ton_028	Ogún bàbá rẹ̀ ni ó jẹ
+s8_ton_029	Ògún ni òrìṣà irin
+s8_ton_030	Ọgbọ̀n ènìyàn ni mo pè
+s8_ton_031	Ọgbọ́n rẹ pọ̀ ju tiwa lọ
+s8_ton_032	Ọgbà wa kún fún òdòdó
+s8_ton_033	Aya rẹ̀ jẹ́ obìnrin rere
+s8_ton_034	Àyà ń dun mí gan-an
+s8_ton_035	Ayá ń fò lórí igi
+s8_ton_036	Àyà rẹ̀ já nígbà tí ó gbọ́
+s8_ton_037	Ayá fẹ́ràn láti jẹ ọ̀gẹ̀dẹ̀
+s8_ton_038	Aya tuntun ni ó gbé
+s8_ton_039	Èwo nínú wọn ni o fẹ́?
+s8_ton_040	Èèwọ̀ ni fún wa láti purọ́
+s8_ton_041	Ewò ń dun un ní ẹsẹ̀
+s8_ton_042	Èèwọ̀, má ṣe nǹkan bẹ́ẹ̀
+s8_ton_043	Èwo lo máa mú nínú rẹ̀?
+s8_ton_044	Aró pupa ni mo lò
+s8_ton_045	Arò ni wọ́n ń kọ níbẹ̀
+s8_ton_046	Àrò mẹ́ta ni a fi se oúnjẹ
+s8_ton_047	Arọ ni ọkùnrin náà
+s8_ton_048	Aró ni mo fi tẹ aṣọ
+s8_ton_049	Aró mọ́ mi lọ́wọ́
+s8_ton_050	Ẹrú kò ní agbára nígbà náà
+s8_ton_051	Ẹrù yìí wúwo púpọ̀
+s8_ton_052	Èrú ni ó fi gba owó náà
+s8_ton_053	Ẹ̀rù ń bà mí láti lọ
+s8_ton_054	Ẹrù rẹ ti pọ̀ jù
+s8_ton_055	Má ṣe hùwà èrú
+s8_ton_056	Ọjà Bodija kún lónìí
+s8_ton_057	Ọ̀já ni mo fi de ọmọ
+s8_ton_058	Ó já lónà
+s8_ton_059	Ọjà wọ́n gan-an lónìí
+s8_ton_060	Ìyá lọ́jà ni mo kí
+s8_ton_061	Àwọ̀ rẹ̀ pupa fẹ́rẹ́
+s8_ton_062	Awọ màlúù ni mo rà
+s8_ton_063	Àwò rẹ kò tọ̀nà
+s8_ton_064	Àwòrán lẹ́wà lórí ògiri
+s8_ton_065	Àpò mi kún fún owó
+s8_ton_066	Apó ọfà rẹ̀ ti kún
+s8_ton_067	Àpò-ìwé ni mo lò
+s8_ton_068	Odò náà jìn gan-an
+s8_ton_069	Odó ni mo fi gun iyán
+s8_ton_070	Òdò ni mo gba nínú ìṣirò
+s8_ton_071	Eran ni mo fẹ́ jẹ
+s8_ton_072	Èràn ń ran èèyàn
+s8_ton_073	Ẹran màlúù le púpọ̀
+s8_ton_074	Èyí ni ohun tí mo fẹ́
+s8_ton_075	Eyí ni orúkọ ẹyẹ kan
+s8_ton_076	Èyí tàbí ìyẹn?
+s8_ton_077	Iná ń jó nínú ilé
+s8_ton_078	Iná rẹ̀ ti kú
+s8_ton_079	Ìná owó kò dára
+s8_ton_080	Owó iná ti dé

@@ -64,3 +64,8 @@ research/data/raw/audio/
 research/data/processed/audio_24k/
 research/plbert/checkpoints/
 research/styletts2/checkpoints/
+**/trim_debug/
+
+# ===== Temporary files =====
+*.tmp*
+*.temp
