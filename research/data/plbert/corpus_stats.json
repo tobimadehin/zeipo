@@ -1,0 +1,73 @@
+{
+  "total_sentences": 97944,
+  "total_tokens": 2100093,
+  "duplicates_removed": 4991,
+  "sources": {
+    "iroyinspeech": {
+      "raw_lines": 20000,
+      "kept": 20094,
+      "dropped": 40,
+      "drops": {
+        "empty": 0,
+        "too_short": 37,
+        "too_long": 0,
+        "low_alpha": 0,
+        "english": 0,
+        "low_diacritic": 3
+      },
+      "buckets": {
+        "HIGH": 19925,
+        "MEDIUM": 169
+      }
+    },
+    "transcript": {
+      "raw_lines": 1,
+      "kept": 0,
+      "dropped": 1,
+      "drops": {
+        "empty": 0,
+        "too_short": 1,
+        "too_long": 0,
+        "low_alpha": 0,
+        "english": 0,
+        "low_diacritic": 0
+      },
+      "buckets": {}
+    },
+    "yankari": {
+      "raw_lines": 272286,
+      "kept": 371141,
+      "dropped": 161507,
+      "drops": {
+        "empty": 2712,
+        "too_short": 30447,
+        "too_long": 3661,
+        "low_alpha": 3790,
+        "english": 3554,
+        "low_diacritic": 117343
+      },
+      "buckets": {
+        "MEDIUM": 288131,
+        "HIGH": 83010
+      }
+    }
+  },
+  "source_contribution": {
+    "iroyinspeech": 19853,
+    "yankari": 78091
+  },
+  "total_drops": {
+    "empty": 2712,
+    "too_short": 30485,
+    "too_long": 3661,
+    "low_alpha": 3790,
+    "english": 3554,
+    "low_diacritic": 117346
+  },
+  "adr": {
+    "attempted": 0,
+    "success": 0,
+    "failed": 0,
+    "skipped": true
+  }
+}
