@@ -1,1210 +1,2251 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Yoruba TTS Audio Splitter</title>
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-:root{
-  --bg:#0c0c18;--bg2:#14142a;--bg3:#1e1e3a;--bg4:#2a2a4a;
-  --accent:#3ddba9;--accent2:#2bb88a;--danger:#e94560;--warn:#f0a030;
-  --text:#d8d8e8;--text2:#8888aa;--speech:rgba(61,219,169,0.18);
-  --gap:rgba(233,69,96,0.10);--anchor:#e94560;--selected:rgba(61,219,169,0.35);
-}
-body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,sans-serif;font-size:13px;height:100vh;overflow:hidden;display:flex;flex-direction:column}
-.top-bar{padding:12px 20px;background:var(--bg2);border-bottom:1px solid var(--bg3);display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.top-bar h1{font-size:15px;font-weight:700;color:var(--accent);letter-spacing:1px;text-transform:uppercase;white-space:nowrap}
-.top-bar label{color:var(--text2);font-size:12px;display:flex;align-items:center;gap:6px;cursor:pointer}
-.top-bar input[type=file]{display:none}
-.file-btn{background:var(--bg3);border:1px solid var(--bg4);color:var(--text);padding:5px 12px;border-radius:4px;font-size:12px;cursor:pointer;white-space:nowrap}
-.file-btn:hover{background:var(--bg4)}
-.file-btn.loaded{border-color:var(--accent2);color:var(--accent)}
-input[type=text]{background:var(--bg3);border:1px solid var(--bg4);color:var(--text);padding:5px 10px;border-radius:4px;font-size:12px;width:120px;font-family:monospace}
-input[type=text]:focus{outline:none;border-color:var(--accent)}
-button{background:var(--accent2);color:#fff;border:none;padding:6px 16px;border-radius:4px;font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap}
-button:hover{background:var(--accent)}
-button:disabled{opacity:0.4;cursor:default}
-button.secondary{background:var(--bg3);border:1px solid var(--bg4);color:var(--text);font-weight:400}
-button.secondary:hover{background:var(--bg4)}
-button.secondary.active{border-color:var(--accent);color:var(--accent)}
-button.danger{background:var(--danger)}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audio Splitter</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box
+    }
 
-.info-bar{padding:8px 20px;background:var(--bg2);border-bottom:1px solid var(--bg3);display:flex;align-items:center;gap:16px;flex-wrap:wrap;min-height:38px}
-.info-bar .tag{background:var(--bg3);padding:3px 10px;border-radius:10px;font-size:11px;color:var(--text2)}
-.info-bar .tag b{color:var(--text)}
-.info-bar .match{color:var(--accent);font-weight:600;font-size:12px}
-.info-bar .mismatch{color:var(--danger);font-weight:600;font-size:12px}
+    :root {
+      --bg: #0c0c18;
+      --bg2: #14142a;
+      --bg3: #1e1e3a;
+      --bg4: #2a2a4a;
+      --accent: #3ddba9;
+      --accent2: #2bb88a;
+      --danger: #e94560;
+      --warn: #f0a030;
+      --text: #d8d8e8;
+      --text2: #8888aa;
+      --speech: rgba(61, 219, 169, 0.18);
+      --gap: rgba(233, 69, 96, 0.10);
+      --anchor: #e94560;
+      --selected: rgba(61, 219, 169, 0.35);
+    }
 
-.toolbar{padding:6px 20px;background:var(--bg);display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--bg3)}
-.toolbar .sep{width:1px;height:20px;background:var(--bg3)}
-.toolbar label{color:var(--text2);font-size:11px;display:flex;align-items:center;gap:5px}
-.toolbar input[type=range]{width:100px;accent-color:var(--accent)}
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, sans-serif;
+      font-size: 13px;
+      height: 100vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column
+    }
 
-.waveform-wrap{flex:1;min-height:0;position:relative;background:var(--bg);overflow:hidden;cursor:crosshair}
-.waveform-wrap canvas{display:block;width:100%;height:100%}
-.wave-time{position:absolute;bottom:4px;left:20px;font-size:10px;color:var(--text2);font-family:monospace;pointer-events:none}
-.wave-hover{position:absolute;top:0;width:1px;background:rgba(255,255,255,0.15);pointer-events:none;height:100%;display:none}
-.wave-hover-time{position:absolute;top:4px;font-size:10px;color:var(--text2);font-family:monospace;pointer-events:none;background:var(--bg2);padding:1px 5px;border-radius:3px}
+    .top-bar {
+      padding: 12px 20px;
+      background: var(--bg2);
+      border-bottom: 1px solid var(--bg3);
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap
+    }
 
-.bottom{display:flex;height:240px;min-height:200px;border-top:1px solid var(--bg3)}
-.sentence-list{flex:1;overflow-y:auto;padding:8px 0;background:var(--bg2)}
-.sentence-list .row{display:flex;align-items:center;padding:4px 16px;gap:10px;cursor:pointer;font-size:12px;border-left:3px solid transparent}
-.sentence-list .row:hover{background:var(--bg3)}
-.sentence-list .row.active{background:var(--bg3);border-left-color:var(--accent)}
-.sentence-list .row.playing{border-left-color:var(--warn)}
-.sentence-list .idx{color:var(--text2);font-family:monospace;width:30px;text-align:right;flex-shrink:0}
-.sentence-list .sid{color:var(--accent2);font-family:monospace;font-size:11px;width:110px;flex-shrink:0;overflow:hidden;text-overflow:ellipsis}
-.sentence-list .stxt{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.sentence-list .stime{color:var(--text2);font-family:monospace;font-size:11px;flex-shrink:0}
-.sentence-list .play-btn{width:22px;height:22px;border-radius:50%;background:var(--bg4);display:flex;align-items:center;justify-content:center;flex-shrink:0;cursor:pointer;font-size:10px}
-.sentence-list .play-btn:hover{background:var(--accent2);color:#fff}
+    .top-bar h1 {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      white-space: nowrap
+    }
 
-.side-panel{width:260px;background:var(--bg);border-left:1px solid var(--bg3);padding:12px;display:flex;flex-direction:column;gap:10px;overflow-y:auto}
-.side-panel h3{font-size:12px;color:var(--text2);text-transform:uppercase;letter-spacing:1px}
-.side-panel .field{display:flex;justify-content:space-between;font-size:12px}
-.side-panel .field span:last-child{font-family:monospace;color:var(--accent)}
+    .top-bar label {
+      color: var(--text2);
+      font-size: 12px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer
+    }
 
-.export-bar{padding:10px 20px;background:var(--bg2);border-top:1px solid var(--bg3);display:flex;align-items:center;gap:12px}
-.export-bar button{padding:8px 24px;font-size:13px}
-.export-bar .status{font-size:12px;color:var(--text2)}
+    .top-bar input[type=file] {
+      display: none
+    }
 
-#drop-overlay{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(12,12,24,0.92);display:none;align-items:center;justify-content:center;z-index:100;font-size:20px;color:var(--accent);border:3px dashed var(--accent);pointer-events:none}
-.hidden{display:none!important}
+    .file-btn {
+      background: var(--bg3);
+      border: 1px solid var(--bg4);
+      color: var(--text);
+      padding: 5px 12px;
+      border-radius: 4px;
+      font-size: 12px;
+      cursor: pointer;
+      white-space: nowrap
+    }
 
-.scrollbar-h{height:12px;background:var(--bg2);position:relative;border-top:1px solid var(--bg3);flex-shrink:0}
-.scrollbar-h .thumb{position:absolute;top:2px;height:8px;background:var(--bg4);border-radius:4px;cursor:grab;min-width:30px}
-.scrollbar-h .thumb:hover{background:var(--accent2)}
+    .file-btn:hover {
+      background: var(--bg4)
+    }
 
-::-webkit-scrollbar{width:6px}
-::-webkit-scrollbar-track{background:var(--bg2)}
-::-webkit-scrollbar-thumb{background:var(--bg4);border-radius:3px}
-</style>
+    .file-btn.loaded {
+      border-color: var(--accent2);
+      color: var(--accent)
+    }
+
+    input[type=text] {
+      background: var(--bg3);
+      border: 1px solid var(--bg4);
+      color: var(--text);
+      padding: 5px 10px;
+      border-radius: 4px;
+      font-size: 12px;
+      width: 120px;
+      font-family: monospace
+    }
+
+    input[type=text]:focus {
+      outline: none;
+      border-color: var(--accent)
+    }
+
+    button {
+      background: var(--accent2);
+      color: #fff;
+      border: none;
+      padding: 6px 16px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap
+    }
+
+    button:hover {
+      background: var(--accent)
+    }
+
+    button:disabled {
+      opacity: 0.4;
+      cursor: default
+    }
+
+    button.secondary {
+      background: var(--bg3);
+      border: 1px solid var(--bg4);
+      color: var(--text);
+      font-weight: 400
+    }
+
+    button.secondary:hover {
+      background: var(--bg4)
+    }
+
+    button.secondary.active {
+      border-color: var(--accent);
+      color: var(--accent)
+    }
+
+    button.secondary.danger {
+      border-color: var(--danger);
+      color: var(--danger)
+    }
+
+    button.secondary.danger:hover {
+      background: var(--danger);
+      color: #fff
+    }
+
+    .info-bar {
+      padding: 8px 20px;
+      background: var(--bg2);
+      border-bottom: 1px solid var(--bg3);
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      min-height: 38px
+    }
+
+    .info-bar .tag {
+      background: var(--bg3);
+      padding: 3px 10px;
+      border-radius: 10px;
+      font-size: 11px;
+      color: var(--text2)
+    }
+
+    .info-bar .tag b {
+      color: var(--text)
+    }
+
+    .info-bar .match {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 12px
+    }
+
+    .info-bar .mismatch {
+      color: var(--danger);
+      font-weight: 600;
+      font-size: 12px
+    }
+
+    .toolbar {
+      padding: 6px 20px;
+      background: var(--bg);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 1px solid var(--bg3)
+    }
+
+    .toolbar .sep {
+      width: 1px;
+      height: 20px;
+      background: var(--bg3)
+    }
+
+    .toolbar label {
+      color: var(--text2);
+      font-size: 11px;
+      display: flex;
+      align-items: center;
+      gap: 5px
+    }
+
+    .toolbar input[type=range] {
+      width: 100px;
+      accent-color: var(--accent)
+    }
+
+    .waveform-wrap {
+      flex: 1;
+      min-height: 0;
+      position: relative;
+      background: var(--bg);
+      overflow: hidden;
+      cursor: crosshair
+    }
+
+    .waveform-wrap canvas {
+      display: block;
+      width: 100%;
+      height: 100%
+    }
+
+    .wave-time {
+      position: absolute;
+      bottom: 4px;
+      left: 20px;
+      font-size: 10px;
+      color: var(--text2);
+      font-family: monospace;
+      pointer-events: none
+    }
+
+    .wave-hover {
+      position: absolute;
+      top: 0;
+      width: 1px;
+      background: rgba(255, 255, 255, 0.15);
+      pointer-events: none;
+      height: 100%;
+      display: none
+    }
+
+    .wave-hover-time {
+      position: absolute;
+      top: 4px;
+      font-size: 10px;
+      color: var(--text2);
+      font-family: monospace;
+      pointer-events: none;
+      background: var(--bg2);
+      padding: 1px 5px;
+      border-radius: 3px
+    }
+
+    .bottom {
+      display: flex;
+      height: 240px;
+      min-height: 200px;
+      border-top: 1px solid var(--bg3)
+    }
+
+    .sentence-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 8px 0;
+      background: var(--bg2)
+    }
+
+    .sentence-list .row {
+      display: flex;
+      align-items: center;
+      padding: 4px 16px;
+      gap: 10px;
+      cursor: pointer;
+      font-size: 12px;
+      border-left: 3px solid transparent
+    }
+
+    .sentence-list .row:hover {
+      background: var(--bg3)
+    }
+
+    .sentence-list .row.active {
+      background: var(--bg3);
+      border-left-color: var(--accent)
+    }
+
+    .sentence-list .row.playing {
+      border-left-color: var(--warn)
+    }
+
+    .sentence-list .idx {
+      color: var(--text2);
+      font-family: monospace;
+      width: 30px;
+      text-align: right;
+      flex-shrink: 0
+    }
+
+    .sentence-list .sid {
+      color: var(--accent2);
+      font-family: monospace;
+      font-size: 11px;
+      width: 110px;
+      flex-shrink: 0;
+      overflow: hidden;
+      text-overflow: ellipsis
+    }
+
+    .sentence-list .stxt {
+      flex: 1;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap
+    }
+
+    .sentence-list .stime {
+      color: var(--text2);
+      font-family: monospace;
+      font-size: 11px;
+      flex-shrink: 0
+    }
+
+    .sentence-list .play-btn {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--bg4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      cursor: pointer;
+      font-size: 10px
+    }
+
+    .sentence-list .play-btn:hover {
+      background: var(--accent2);
+      color: #fff
+    }
+
+    .side-panel {
+      width: 260px;
+      background: var(--bg);
+      border-left: 1px solid var(--bg3);
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      overflow-y: auto
+    }
+
+    .side-panel h3 {
+      font-size: 12px;
+      color: var(--text2);
+      text-transform: uppercase;
+      letter-spacing: 1px
+    }
+
+    .side-panel .field {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px
+    }
+
+    .side-panel .field span:last-child {
+      font-family: monospace;
+      color: var(--accent)
+    }
+
+    .export-bar {
+      padding: 10px 20px;
+      background: var(--bg2);
+      border-top: 1px solid var(--bg3);
+      display: flex;
+      align-items: center;
+      gap: 12px
+    }
+
+    .export-bar button {
+      padding: 8px 24px;
+      font-size: 13px
+    }
+
+    .export-bar .status {
+      font-size: 12px;
+      color: var(--text2)
+    }
+
+    #drop-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(12, 12, 24, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 100;
+      font-size: 20px;
+      color: var(--accent);
+      border: 3px dashed var(--accent);
+      pointer-events: none
+    }
+
+    #toast {
+      position: fixed;
+      bottom: 60px;
+      right: 20px;
+      background: var(--bg3);
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 12px;
+      opacity: 0;
+      transition: opacity 0.3s;
+      pointer-events: none;
+      z-index: 99;
+      font-family: monospace
+    }
+
+    .hidden {
+      display: none !important
+    }
+
+    .scrollbar-h {
+      height: 12px;
+      background: var(--bg2);
+      position: relative;
+      border-top: 1px solid var(--bg3);
+      flex-shrink: 0
+    }
+
+    .scrollbar-h .thumb {
+      position: absolute;
+      top: 2px;
+      height: 8px;
+      background: var(--bg4);
+      border-radius: 4px;
+      cursor: grab;
+      min-width: 30px
+    }
+
+    .scrollbar-h .thumb:hover {
+      background: var(--accent2)
+    }
+
+    .sentence-list .row.multi-sel {
+      background: rgba(90, 140, 255, 0.10);
+      border-left-color: #5a8cff
+    }
+
+    .sentence-list .chk {
+      width: 14px;
+      height: 14px;
+      flex-shrink: 0;
+      cursor: pointer;
+      accent-color: var(--accent);
+      margin-right: 2px
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--bg2)
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--bg4);
+      border-radius: 3px
+    }
+  </style>
 </head>
+
 <body>
 
-<div class="top-bar">
-  <h1>♫ YTT Splitter</h1>
-  <label>
-    <span class="file-btn" id="audioBtn">Audio WAV</span>
-    <input type="file" id="audioInput" accept=".wav,.mp3,.ogg,.flac,.m4a">
-  </label>
-  <label>
-    <span class="file-btn" id="transcriptBtn">Transcript TXT</span>
-    <input type="file" id="transcriptInput" accept=".txt">
-  </label>
-  <input type="text" id="sectionInput" placeholder="e.g. s1_num" spellcheck="false">
-  <button id="loadBtn" disabled>Load &amp; Analyze</button>
-</div>
-
-<div class="info-bar" id="infoBar">
-  <span style="color:var(--text2)">Load an audio file and transcript to begin</span>
-</div>
-
-<div class="toolbar hidden" id="toolbar">
-  <button class="secondary" id="zoomOutBtn" title="Zoom Out">−</button>
-  <button class="secondary" id="zoomInBtn" title="Zoom In">+</button>
-  <button class="secondary" id="zoomFitBtn" title="Fit All">Fit</button>
-  <div class="sep"></div>
-  <button class="secondary" id="splitModeBtn" title="Click on waveform to split a region">✂ Split</button>
-  <button class="secondary" id="mergeBtn" title="Merge selected region with next">⟷ Merge</button>
-  <div class="sep"></div>
-  <label>Threshold <input type="range" id="thresholdSlider" min="1" max="20" value="6" step="0.5"><span id="thresholdVal">6</span></label>
-  <button class="secondary" id="redetectBtn">Re-detect</button>
-  <div class="sep"></div>
-  <button class="secondary" id="playAllBtn">▶ Play All</button>
-  <button class="secondary" id="stopBtn">■ Stop</button>
-</div>
-
-<div class="waveform-wrap" id="waveWrap">
-  <canvas id="waveCanvas"></canvas>
-  <div class="wave-hover" id="waveHover"><div class="wave-hover-time" id="waveHoverTime"></div></div>
-</div>
-<div class="scrollbar-h hidden" id="scrollbar"><div class="thumb" id="scrollThumb"></div></div>
-
-<div class="bottom hidden" id="bottomPanel">
-  <div class="sentence-list" id="sentenceList"></div>
-  <div class="side-panel">
-    <h3>Selected Region</h3>
-    <div class="field"><span>Sentence</span><span id="selId">—</span></div>
-    <div class="field"><span>Start</span><span id="selStart">—</span></div>
-    <div class="field"><span>End</span><span id="selEnd">—</span></div>
-    <div class="field"><span>Duration</span><span id="selDur">—</span></div>
-    <h3 style="margin-top:8px">Summary</h3>
-    <div class="field"><span>Total regions</span><span id="sumRegions">—</span></div>
-    <div class="field"><span>Total sentences</span><span id="sumSentences">—</span></div>
-    <div class="field"><span>Audio duration</span><span id="sumDuration">—</span></div>
+  <div class="top-bar">
+    <h1>♫ Audio Splitter</h1>
+    <label>
+      <span class="file-btn" id="audioBtn">Audio WAV</span>
+      <input type="file" id="audioInput" accept=".wav,.mp3,.ogg,.flac,.m4a">
+    </label>
+    <label>
+      <span class="file-btn" id="transcriptBtn">Transcript TXT</span>
+      <input type="file" id="transcriptInput" accept=".txt,.tsv">
+    </label>
+    <input type="text" id="sectionInput" placeholder="e.g. s1_num" spellcheck="false">
+    <button id="loadBtn" disabled>Load &amp; Analyze</button>
+    <button class="secondary danger hidden" id="clearSaveBtn"
+      title="Delete saved layout for this file and re-detect from scratch">✕ Clear Save</button>
   </div>
-</div>
 
-<div class="export-bar hidden" id="exportBar">
-  <button id="exportBtn">⬇ Export ZIP</button>
-  <span class="status" id="exportStatus"></span>
-</div>
+  <div class="info-bar" id="infoBar">
+    <span style="color:var(--text2)">Load an audio file and transcript to begin</span>
+  </div>
 
-<div id="drop-overlay">Drop audio file here</div>
+  <div class="toolbar hidden" id="toolbar">
+    <button class="secondary" id="zoomOutBtn" title="Zoom Out">−</button>
+    <button class="secondary" id="zoomInBtn" title="Zoom In">+</button>
+    <button class="secondary" id="zoomFitBtn" title="Fit All">Fit</button>
+    <div class="sep"></div>
+    <button class="secondary" id="undoBtn" title="Undo (Ctrl+Z)">↩</button>
+    <button class="secondary" id="redoBtn" title="Redo (Ctrl+Shift+Z)">↪</button>
+    <div class="sep"></div>
+    <button class="secondary" id="splitModeBtn" title="Click on waveform to split a region">✂ Split</button>
+    <button class="secondary" id="mergeBtn" title="Merge selected region with next">⟷ Merge</button>
+    <div class="sep"></div>
+    <label>Threshold <input type="range" id="thresholdSlider" min="1" max="20" value="6" step="0.5"><span
+        id="thresholdVal">6</span></label>
+    <button class="secondary" id="redetectBtn">Re-detect</button>
+    <div class="sep"></div>
+    <button class="secondary" id="playAllBtn">▶ Play All</button>
+    <button class="secondary" id="stopBtn">■ Stop</button>
+  </div>
 
-<script>
-// ===== STATE =====
-let audioCtx = null;
-let audioBuffer = null;
-let monoData = null;
-let peaks = null;
-const PEAK_WINDOW = 256;
+  <div class="waveform-wrap" id="waveWrap">
+    <canvas id="waveCanvas"></canvas>
+    <div class="wave-hover" id="waveHover">
+      <div class="wave-hover-time" id="waveHoverTime"></div>
+    </div>
+  </div>
+  <div class="scrollbar-h hidden" id="scrollbar">
+    <div class="thumb" id="scrollThumb"></div>
+  </div>
 
-let transcriptRaw = '';
-let sentences = []; // [{id, text, translation, emotion}]
-let regions = [];   // [{start, end}] in seconds
-let selectedIdx = -1;
+  <div class="bottom hidden" id="bottomPanel">
+    <div class="sentence-list" id="sentenceList"></div>
+    <div class="side-panel">
+      <h3>Selected Region</h3>
+      <div class="field"><span>Sentence</span><span id="selId">—</span></div>
+      <div class="field"><span>Start</span><span id="selStart">—</span></div>
+      <div class="field"><span>End</span><span id="selEnd">—</span></div>
+      <div class="field"><span>Duration</span><span id="selDur">—</span></div>
+      <h3 style="margin-top:8px">Summary</h3>
+      <div class="field"><span>Total regions</span><span id="sumRegions">—</span></div>
+      <div class="field"><span>Total sentences</span><span id="sumSentences">—</span></div>
+      <div class="field"><span>Audio duration</span><span id="sumDuration">—</span></div>
+    </div>
+  </div>
 
-let viewStart = 0;
-let viewEnd = 10;
-let splitMode = false;
+  <div class="export-bar hidden" id="exportBar">
+    <button id="exportBtn">⬇ Export ZIP</button>
+    <span class="status" id="exportStatus"></span>
+  </div>
 
-let playingSource = null;
-let playingIdx = -1;
+  <div id="drop-overlay">Drop audio file here</div>
+  <div id="toast"></div>
 
-// ===== ELEMENTS =====
-const audioInput = document.getElementById('audioInput');
-const transcriptInput = document.getElementById('transcriptInput');
-const sectionInput = document.getElementById('sectionInput');
-const loadBtn = document.getElementById('loadBtn');
-const audioBtn = document.getElementById('audioBtn');
-const transcriptBtn = document.getElementById('transcriptBtn');
-const infoBar = document.getElementById('infoBar');
-const toolbar = document.getElementById('toolbar');
-const waveWrap = document.getElementById('waveWrap');
-const canvas = document.getElementById('waveCanvas');
-const ctx = canvas.getContext('2d');
-const waveHover = document.getElementById('waveHover');
-const waveHoverTime = document.getElementById('waveHoverTime');
-const scrollbar = document.getElementById('scrollbar');
-const scrollThumb = document.getElementById('scrollThumb');
-const sentenceList = document.getElementById('sentenceList');
-const bottomPanel = document.getElementById('bottomPanel');
-const exportBar = document.getElementById('exportBar');
+  <script>
+    // ===== STATE =====
+    let audioCtx = null;
+    let audioBuffer = null;
+    let monoData = null;
+    let peaks = null;
+    const PEAK_WINDOW = 256;
 
-let hasAudio = false, hasTranscript = false;
+    let transcriptRaw = '';
+    let sentences = [];   // [{id, text, translation, emotion}]
+    let regions = [];     // [{start, end}] in seconds
+    let selectedIdx = -1;
 
-audioInput.addEventListener('change', () => {
-  if (audioInput.files[0]) { hasAudio = true; audioBtn.classList.add('loaded'); audioBtn.textContent = audioInput.files[0].name.slice(0,20); }
-  checkReady();
-});
-transcriptInput.addEventListener('change', () => {
-  if (transcriptInput.files[0]) { hasTranscript = true; transcriptBtn.classList.add('loaded'); transcriptBtn.textContent = transcriptInput.files[0].name.slice(0,20); }
-  checkReady();
-});
-sectionInput.addEventListener('input', checkReady);
+    let viewStart = 0;
+    let viewEnd = 10;
+    let splitMode = false;
 
-function checkReady() {
-  loadBtn.disabled = !(hasAudio && hasTranscript && sectionInput.value.trim());
-}
+    let playingSource = null;
+    let playingIdx = -1;
 
-// ===== LOAD =====
-loadBtn.addEventListener('click', async () => {
-  loadBtn.disabled = true;
-  loadBtn.textContent = 'Loading…';
-  try {
-    // Read transcript
-    transcriptRaw = await readFileText(transcriptInput.files[0]);
-    const prefix = sectionInput.value.trim();
-    sentences = parseTranscript(transcriptRaw, prefix);
-    if (!sentences.length) { alert('No sentences found for prefix: ' + prefix); loadBtn.disabled = false; loadBtn.textContent = 'Load & Analyze'; return; }
+    // ===== MULTI-SELECT =====
+    let multiSelection = new Set(); // indices — always a contiguous range
+    let multiSelMin = -1, multiSelMax = -1;
 
-    // Decode audio
-    if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-    const arrayBuf = await readFileArrayBuffer(audioInput.files[0]);
-    audioBuffer = await audioCtx.decodeAudioData(arrayBuf);
-    
-    // Mix to mono
-    monoData = new Float32Array(audioBuffer.length);
-    const nc = audioBuffer.numberOfChannels;
-    for (let c = 0; c < nc; c++) {
-      const ch = audioBuffer.getChannelData(c);
-      for (let i = 0; i < audioBuffer.length; i++) monoData[i] += ch[i] / nc;
+    function updateMultiSelBounds() {
+      if (multiSelection.size === 0) { multiSelMin = multiSelMax = -1; return; }
+      multiSelMin = Math.min(...multiSelection);
+      multiSelMax = Math.max(...multiSelection);
     }
-    
-    // Compute peaks
-    peaks = computePeaks(monoData, PEAK_WINDOW);
-    
-    // Detect regions
-    const thresh = parseFloat(document.getElementById('thresholdSlider').value);
-    regions = detectSpeechRegions(monoData, audioBuffer.sampleRate, thresh, sentences.length);
-    
-    // Setup view
-    viewStart = 0;
-    viewEnd = audioBuffer.duration;
-    selectedIdx = 0;
 
-    // Show UI
-    toolbar.classList.remove('hidden');
-    bottomPanel.classList.remove('hidden');
-    exportBar.classList.remove('hidden');
-    scrollbar.classList.remove('hidden');
-    
-    updateInfoBar();
-    renderSentenceList();
-    resizeCanvas();
-    draw();
-    updateScrollbar();
-    updateSidePanel();
-  } catch (e) {
-    alert('Error: ' + e.message);
-    console.error(e);
-  }
-  loadBtn.disabled = false;
-  loadBtn.textContent = 'Load & Analyze';
-});
+    function clearMultiSelection() {
+      multiSelection.clear(); multiSelMin = multiSelMax = -1;
+    }
 
-function readFileText(f) { return new Promise((r,j) => { const fr = new FileReader(); fr.onload = () => r(fr.result); fr.onerror = () => j(fr.error); fr.readAsText(f); }); }
-function readFileArrayBuffer(f) { return new Promise((r,j) => { const fr = new FileReader(); fr.onload = () => r(fr.result); fr.onerror = () => j(fr.error); fr.readAsArrayBuffer(f); }); }
+    // ===== UNDO / REDO =====
+    let undoStack = [];
+    let redoStack = [];
 
-// ===== TRANSCRIPT PARSER =====
-function parseTranscript(raw, prefix) {
-  const lines = raw.split('\n');
-  const results = [];
-  const pfx = prefix.toLowerCase();
-  for (const line of lines) {
-    const trimmed = line.trim();
-    if (!trimmed || trimmed.startsWith('%') || trimmed.startsWith('CRITICAL') || trimmed.startsWith('FORMAT') || trimmed.startsWith('EMOTION') || trimmed.startsWith('Speaker') || trimmed.startsWith('Full') || trimmed.startsWith('Age') || trimmed.startsWith('Native') || trimmed.startsWith('Recording') || trimmed.startsWith('Equipment') || trimmed.startsWith('Audio')) continue;
-    const parts = trimmed.split('|').map(s => s.trim());
-    if (parts.length < 2) continue;
-    const id = parts[0];
-    if (!id.toLowerCase().startsWith(pfx + '_')) continue;
-    results.push({
-      id: id,
-      text: parts[1] || '',
-      translation: parts[2] || '',
-      emotion: parts[3] || ''
+    function pushHistory() {
+      undoStack.push(regions.map(r => ({ start: r.start, end: r.end })));
+      if (undoStack.length > 50) undoStack.shift();
+      redoStack = [];
+      syncHistoryButtons();
+    }
+
+    function applyHistory(regs) {
+      regions = regs;
+      selectedIdx = Math.min(selectedIdx, regions.length - 1);
+      if (selectedIdx < 0 && regions.length > 0) selectedIdx = 0;
+      updateInfoBar();
+      renderSentenceList();
+      draw();
+      updateSidePanel();
+      scheduleAutosave();
+      syncHistoryButtons();
+    }
+
+    function syncHistoryButtons() {
+      document.getElementById('undoBtn').disabled = undoStack.length === 0;
+      document.getElementById('redoBtn').disabled = redoStack.length === 0;
+    }
+
+    // ===== AUTOSAVE =====
+    let autosaveTimer = null;
+    let currentAudioFileName = '';
+
+    function getStorageKey() {
+      const prefix = sectionInput.value.trim();
+      return `audiosplitter_${currentAudioFileName}_${prefix}`;
+    }
+
+    function scheduleAutosave() {
+      if (autosaveTimer) clearTimeout(autosaveTimer);
+      autosaveTimer = setTimeout(saveToLocalStorage, 800);
+    }
+
+    function saveToLocalStorage() {
+      if (!regions.length || regions.length > 500) return;
+      try {
+        const data = JSON.stringify(regions.map(r => [+r.start.toFixed(4), +r.end.toFixed(4)]));
+        localStorage.setItem(getStorageKey(), data);
+        syncClearSaveBtn();
+      } catch (e) {
+        console.warn('Autosave failed:', e);
+      }
+    }
+
+    function loadFromLocalStorage() {
+      try {
+        const saved = localStorage.getItem(getStorageKey());
+        if (!saved) return null;
+        const parsed = JSON.parse(saved);
+        if (!Array.isArray(parsed) || !parsed.length) return null;
+        return parsed.map(([s, e]) => ({ start: s, end: e }));
+      } catch (e) { return null; }
+    }
+
+    // ===== SNAP =====
+    let snapEnabled = false;
+
+    // Raw speech blobs before grouping — used by travel mode to wrap around islands
+    let cachedRawBlobs = [];
+    // Flat sorted list of raw speech-blob edges: [{time, type:'start'|'end'}]
+    let cachedRawEdges = [];
+
+    // ===== TRAVEL MODE =====
+    let travelMode = false;
+    let travelSourceIdx = -1;
+    let travelPreview = null; // {start, end} or null if invalid position
+
+    function snapToNearestEdge(t, dragDir = 0) {
+      if (!cachedRawEdges.length) return t;
+      const SNAP_PAD = 0.008; // 8ms inward padding
+      const LOOKBEHIND = 0.02;  // 20ms — allow holding on an edge as you slow down
+
+      // Pass 1: nearest edge in the direction of travel
+      let best = null, bestDist = Infinity;
+      for (const edge of cachedRawEdges) {
+        if (dragDir > 0 && edge.time < t - LOOKBEHIND) continue;
+        if (dragDir < 0 && edge.time > t + LOOKBEHIND) continue;
+        const dist = Math.abs(edge.time - t);
+        if (dist < bestDist) { bestDist = dist; best = edge; }
+      }
+
+      // Pass 2: no directional candidate found — use absolute nearest
+      if (!best) {
+        for (const edge of cachedRawEdges) {
+          const dist = Math.abs(edge.time - t);
+          if (dist < bestDist) { bestDist = dist; best = edge; }
+        }
+      }
+
+      // Always land on an edge — never return free-space position
+      if (!best) return t;
+      return best.type === 'start' ? best.time + SNAP_PAD : best.time - SNAP_PAD;
+    }
+
+    /**
+     * Returns the raw speech blob the cursor is inside, or the nearest one by
+     * centre-distance if the cursor is in silence.
+     */
+    function nearestRawBlob(t) {
+      if (!cachedRawBlobs.length) return null;
+      for (const b of cachedRawBlobs)
+        if (t >= b.start && t <= b.end) return b;
+      let best = null, bestDist = Infinity;
+      for (const b of cachedRawBlobs) {
+        const dist = Math.abs((b.start + b.end) / 2 - t);
+        if (dist < bestDist) { bestDist = dist; best = b; }
+      }
+      return best;
+    }
+
+    // ===== TOAST =====
+    let _toastTimer = null;
+    function showToast(msg, duration = 2500) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.style.opacity = '1';
+      clearTimeout(_toastTimer);
+      _toastTimer = setTimeout(() => { el.style.opacity = '0'; }, duration);
+    }
+
+    // ===== ELEMENTS =====
+    const audioInput = document.getElementById('audioInput');
+    const transcriptInput = document.getElementById('transcriptInput');
+    const sectionInput = document.getElementById('sectionInput');
+    const loadBtn = document.getElementById('loadBtn');
+    const audioBtn = document.getElementById('audioBtn');
+    const transcriptBtn = document.getElementById('transcriptBtn');
+    const infoBar = document.getElementById('infoBar');
+    const toolbar = document.getElementById('toolbar');
+    const waveWrap = document.getElementById('waveWrap');
+    const canvas = document.getElementById('waveCanvas');
+    const ctx = canvas.getContext('2d');
+    const waveHover = document.getElementById('waveHover');
+    const waveHoverTime = document.getElementById('waveHoverTime');
+    const scrollbar = document.getElementById('scrollbar');
+    const scrollThumb = document.getElementById('scrollThumb');
+    const sentenceList = document.getElementById('sentenceList');
+    const bottomPanel = document.getElementById('bottomPanel');
+    const exportBar = document.getElementById('exportBar');
+
+    let hasAudio = false, hasTranscript = false;
+
+    audioInput.addEventListener('change', () => {
+      if (audioInput.files[0]) {
+        hasAudio = true;
+        audioBtn.classList.add('loaded');
+        audioBtn.textContent = audioInput.files[0].name.slice(0, 20);
+        currentAudioFileName = audioInput.files[0].name.replace(/[^a-z0-9]/gi, '_').toLowerCase();
+      }
+      checkReady();
     });
-  }
-  return results;
-}
 
-// ===== PEAKS =====
-function computePeaks(data, windowSize) {
-  const n = Math.ceil(data.length / windowSize);
-  const p = new Float32Array(n);
-  for (let i = 0; i < n; i++) {
-    let mx = 0;
-    const start = i * windowSize;
-    const end = Math.min(start + windowSize, data.length);
-    for (let j = start; j < end; j++) {
-      const a = Math.abs(data[j]);
-      if (a > mx) mx = a;
-    }
-    p[i] = mx;
-  }
-  return p;
-}
-
-// ===== SILENCE DETECTION =====
-// Cached RMS for splitting — computed once per load
-let cachedRms = null;
-let cachedRmsWinDur = 0.02;
-
-function detectSpeechRegions(data, sr, threshMult, targetCount) {
-  const winSamples = Math.round(sr * 0.02); // 20ms windows
-  const nWins = Math.ceil(data.length / winSamples);
-  const rms = new Float32Array(nWins);
-  
-  for (let i = 0; i < nWins; i++) {
-    let sum = 0;
-    const start = i * winSamples;
-    const end = Math.min(start + winSamples, data.length);
-    for (let j = start; j < end; j++) sum += data[j] * data[j];
-    rms[i] = Math.sqrt(sum / (end - start));
-  }
-  
-  // Cache for later split operations
-  cachedRms = rms;
-  cachedRmsWinDur = 0.02;
-  
-  // Noise floor: 5th percentile
-  const sorted = Float32Array.from(rms).sort();
-  const noiseFloor = sorted[Math.floor(sorted.length * 0.05)] || 0.0001;
-  const threshold = noiseFloor * threshMult;
-  
-  // Mark speech
-  const isSpeech = new Uint8Array(nWins);
-  for (let i = 0; i < nWins; i++) isSpeech[i] = rms[i] > threshold ? 1 : 0;
-  
-  // Morphological close: fill gaps shorter than 150ms
-  const minSilenceWins = Math.round(0.15 / 0.02);
-  for (let i = 0; i < nWins;) {
-    if (isSpeech[i] === 0) {
-      let gapStart = i;
-      while (i < nWins && isSpeech[i] === 0) i++;
-      if (i - gapStart < minSilenceWins && gapStart > 0 && i < nWins) {
-        for (let j = gapStart; j < i; j++) isSpeech[j] = 1;
+    transcriptInput.addEventListener('change', () => {
+      if (transcriptInput.files[0]) {
+        hasTranscript = true;
+        transcriptBtn.classList.add('loaded');
+        transcriptBtn.textContent = transcriptInput.files[0].name.slice(0, 20);
       }
-    } else i++;
-  }
-  
-  // Remove speech bursts shorter than 60ms
-  const minSpeechWins = Math.round(0.06 / 0.02);
-  for (let i = 0; i < nWins;) {
-    if (isSpeech[i] === 1) {
-      let start = i;
-      while (i < nWins && isSpeech[i] === 1) i++;
-      if (i - start < minSpeechWins) {
-        for (let j = start; j < i; j++) isSpeech[j] = 0;
-      }
-    } else i++;
-  }
-  
-  // Extract raw regions
-  let regs = [];
-  const winDur = 0.02;
-  for (let i = 0; i < nWins;) {
-    if (isSpeech[i] === 1) {
-      const start = i * winDur;
-      while (i < nWins && isSpeech[i] === 1) i++;
-      const end = Math.min(i * winDur, data.length / sr);
-      regs.push({ start, end });
-    } else i++;
-  }
-  
-  // ===== CONSTRAIN TO TARGET COUNT =====
-  if (targetCount > 0) {
-    // Too many regions → merge the pair with the smallest gap between them
-    while (regs.length > targetCount && regs.length > 1) {
-      let minGap = Infinity, minIdx = 0;
-      for (let i = 0; i < regs.length - 1; i++) {
-        const gap = regs[i + 1].start - regs[i].end;
-        if (gap < minGap) { minGap = gap; minIdx = i; }
-      }
-      // Merge regs[minIdx] and regs[minIdx+1]
-      regs[minIdx].end = regs[minIdx + 1].end;
-      regs.splice(minIdx + 1, 1);
+      checkReady();
+    });
+
+    sectionInput.addEventListener('input', checkReady);
+
+    function checkReady() {
+      loadBtn.disabled = !(hasAudio && hasTranscript && sectionInput.value.trim());
     }
-    
-    // Too few regions → split the longest region at its quietest point
-    while (regs.length < targetCount) {
-      let maxDur = 0, maxIdx = 0;
-      for (let i = 0; i < regs.length; i++) {
-        const d = regs[i].end - regs[i].start;
-        if (d > maxDur) { maxDur = d; maxIdx = i; }
-      }
-      const splitPt = findQuietestPoint(regs[maxIdx].start, regs[maxIdx].end);
-      const old = regs[maxIdx];
-      regs.splice(maxIdx, 1, { start: old.start, end: splitPt }, { start: splitPt, end: old.end });
-    }
-  }
-  
-  return regs;
-}
 
-// Find the quietest moment within a time range (for smart splitting)
-function findQuietestPoint(startSec, endSec) {
-  if (!cachedRms) return (startSec + endSec) / 2;
-  const wd = cachedRmsWinDur;
-  const iStart = Math.floor(startSec / wd);
-  const iEnd = Math.ceil(endSec / wd);
-  
-  // Look for the quietest window, but avoid the very edges (10% margin)
-  const margin = Math.max(1, Math.floor((iEnd - iStart) * 0.1));
-  const searchStart = iStart + margin;
-  const searchEnd = iEnd - margin;
-  
-  if (searchStart >= searchEnd) return (startSec + endSec) / 2;
-  
-  // Use a smoothed RMS (sliding avg over ~80ms) to find a stable quiet zone
-  const smoothWin = Math.max(1, Math.round(0.08 / wd));
-  let minAvg = Infinity, minIdx = searchStart;
-  
-  for (let i = searchStart; i < searchEnd; i++) {
-    let sum = 0, count = 0;
-    for (let j = Math.max(iStart, i - smoothWin); j <= Math.min(iEnd - 1, i + smoothWin); j++) {
-      if (j >= 0 && j < cachedRms.length) { sum += cachedRms[j]; count++; }
-    }
-    const avg = sum / (count || 1);
-    if (avg < minAvg) { minAvg = avg; minIdx = i; }
-  }
-  
-  return minIdx * wd;
-}
+    // ===== LOAD =====
+    loadBtn.addEventListener('click', async () => {
+      loadBtn.disabled = true;
+      loadBtn.textContent = 'Loading…';
+      try {
+        transcriptRaw = await readFileText(transcriptInput.files[0]);
+        const prefix = sectionInput.value.trim();
+        sentences = parseTranscript(transcriptRaw, prefix);
+        if (!sentences.length) {
+          alert('No sentences found for prefix: ' + prefix);
+          loadBtn.disabled = false; loadBtn.textContent = 'Load & Analyze'; return;
+        }
 
-// ===== INFO BAR =====
-function updateInfoBar() {
-  const prefix = sectionInput.value.trim();
-  const nSent = sentences.length;
-  const nReg = regions.length;
-  const match = nSent === nReg;
-  infoBar.innerHTML = `
-    <span class="tag"><b>${prefix}</b></span>
-    <span class="tag"><b>${nSent}</b> sentences</span>
-    <span class="tag"><b>${nReg}</b> regions detected</span>
-    <span class="${match ? 'match' : 'mismatch'}">${match ? '✓ Match' : '⚠ Mismatch — use Split/Merge to adjust'}</span>
-    <span class="tag">Duration: <b>${fmtTime(audioBuffer.duration)}</b></span>
-  `;
-}
+        if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        const arrayBuf = await readFileArrayBuffer(audioInput.files[0]);
+        audioBuffer = await audioCtx.decodeAudioData(arrayBuf);
 
-function fmtTime(s) {
-  const m = Math.floor(s / 60);
-  const sec = (s % 60).toFixed(2);
-  return m > 0 ? `${m}:${sec.padStart(5,'0')}` : `${sec}s`;
-}
+        monoData = new Float32Array(audioBuffer.length);
+        const nc = audioBuffer.numberOfChannels;
+        for (let c = 0; c < nc; c++) {
+          const ch = audioBuffer.getChannelData(c);
+          for (let i = 0; i < audioBuffer.length; i++) monoData[i] += ch[i] / nc;
+        }
 
-// ===== CANVAS =====
-function resizeCanvas() {
-  const dpr = window.devicePixelRatio || 1;
-  const rect = waveWrap.getBoundingClientRect();
-  canvas.width = rect.width * dpr;
-  canvas.height = rect.height * dpr;
-  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  canvas.style.width = rect.width + 'px';
-  canvas.style.height = rect.height + 'px';
-}
-window.addEventListener('resize', () => { if (audioBuffer) { resizeCanvas(); draw(); updateScrollbar(); } });
+        peaks = computePeaks(monoData, PEAK_WINDOW);
 
-function draw() {
-  if (!audioBuffer) return;
-  const W = canvas.width / (window.devicePixelRatio || 1);
-  const H = canvas.height / (window.devicePixelRatio || 1);
-  const sr = audioBuffer.sampleRate;
-  const dur = audioBuffer.duration;
-  
-  ctx.clearRect(0, 0, W, H);
-  
-  // Background
-  ctx.fillStyle = '#0a0a16';
-  ctx.fillRect(0, 0, W, H);
-  
-  // Draw regions background
-  for (let i = 0; i < regions.length; i++) {
-    const r = regions[i];
-    const x1 = timeToX(r.start, W);
-    const x2 = timeToX(r.end, W);
-    if (x2 < 0 || x1 > W) continue;
-    ctx.fillStyle = i === selectedIdx ? 'rgba(61,219,169,0.22)' : 'rgba(61,219,169,0.10)';
-    ctx.fillRect(Math.max(0, x1), 0, Math.min(x2, W) - Math.max(0, x1), H);
-  }
-  
-  // Draw gaps
-  let prevEnd = 0;
-  for (let i = 0; i < regions.length; i++) {
-    const gapStart = prevEnd;
-    const gapEnd = regions[i].start;
-    if (gapEnd > gapStart) {
-      const x1 = timeToX(gapStart, W);
-      const x2 = timeToX(gapEnd, W);
-      if (x2 >= 0 && x1 <= W) {
-        ctx.fillStyle = 'rgba(233,69,96,0.08)';
-        ctx.fillRect(Math.max(0, x1), 0, Math.min(x2, W) - Math.max(0, x1), H);
-      }
-    }
-    prevEnd = regions[i].end;
-  }
-  
-  // Draw waveform
-  const samplesPerPixel = (viewEnd - viewStart) * sr / W;
-  const centerY = H / 2;
-  
-  ctx.fillStyle = '#3ddba9';
-  for (let px = 0; px < W; px++) {
-    const tStart = viewStart + (px / W) * (viewEnd - viewStart);
-    const tEnd = viewStart + ((px + 1) / W) * (viewEnd - viewStart);
-    const sStart = Math.floor(tStart * sr / PEAK_WINDOW);
-    const sEnd = Math.ceil(tEnd * sr / PEAK_WINDOW);
-    
-    let mx = 0;
-    for (let p = Math.max(0, sStart); p <= Math.min(sEnd, peaks.length - 1); p++) {
-      if (peaks[p] > mx) mx = peaks[p];
-    }
-    
-    const h = mx * (H * 0.42);
-    if (h > 0.5) {
-      ctx.globalAlpha = 0.85;
-      ctx.fillRect(px, centerY - h, 1, h * 2);
-      ctx.globalAlpha = 1;
-    }
-  }
-  
-  // Center line
-  ctx.strokeStyle = 'rgba(255,255,255,0.06)';
-  ctx.lineWidth = 1;
-  ctx.beginPath(); ctx.moveTo(0, centerY); ctx.lineTo(W, centerY); ctx.stroke();
-  
-  // Draw anchor lines
-  for (let i = 0; i < regions.length; i++) {
-    const r = regions[i];
-    drawAnchor(timeToX(r.start, W), H, '#3ddba9', i === selectedIdx);
-    drawAnchor(timeToX(r.end, W), H, '#e94560', i === selectedIdx);
-  }
-  
-  // Region labels
-  ctx.font = '10px monospace';
-  ctx.textAlign = 'center';
-  for (let i = 0; i < regions.length; i++) {
-    const r = regions[i];
-    const x1 = timeToX(r.start, W);
-    const x2 = timeToX(r.end, W);
-    const cx = (x1 + x2) / 2;
-    if (cx >= 0 && cx <= W && (x2 - x1) > 25) {
-      const label = i < sentences.length ? (i + 1) : '?';
-      ctx.fillStyle = i === selectedIdx ? 'rgba(255,255,255,0.7)' : 'rgba(255,255,255,0.35)';
-      ctx.fillText(label, cx, 14);
-    }
-  }
-  
-  // Time axis
-  drawTimeAxis(W, H);
-  
-  // Playing indicator
-  if (playingIdx >= 0 && playingIdx < regions.length) {
-    const r = regions[playingIdx];
-    const x1 = timeToX(r.start, W);
-    const x2 = timeToX(r.end, W);
-    ctx.strokeStyle = '#f0a030';
-    ctx.lineWidth = 2;
-    ctx.strokeRect(Math.max(0, x1), 1, Math.min(x2, W) - Math.max(0, x1), H - 2);
-  }
-}
+        const thresh = parseFloat(document.getElementById('thresholdSlider').value);
+        // Detect with transcript-aware parallel passes
+        regions = detectSpeechRegions(monoData, audioBuffer.sampleRate, thresh, sentences);
 
-function drawAnchor(x, H, color, selected) {
-  if (x < -10 || x > canvas.width / (window.devicePixelRatio || 1) + 10) return;
-  ctx.strokeStyle = color;
-  ctx.lineWidth = selected ? 2 : 1;
-  ctx.globalAlpha = selected ? 1 : 0.6;
-  ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke();
-  // Handle triangle
-  ctx.fillStyle = color;
-  ctx.beginPath(); ctx.moveTo(x - 5, 0); ctx.lineTo(x + 5, 0); ctx.lineTo(x, 8); ctx.closePath(); ctx.fill();
-  ctx.beginPath(); ctx.moveTo(x - 5, H); ctx.lineTo(x + 5, H); ctx.lineTo(x, H - 8); ctx.closePath(); ctx.fill();
-  ctx.globalAlpha = 1;
-  ctx.lineWidth = 1;
-}
+        // Try to restore autosaved layout
+        const saved = loadFromLocalStorage();
+        if (saved && saved.length === sentences.length) {
+          regions = saved;
+          showToast('↺ Restored autosaved layout');
+        }
 
-function drawTimeAxis(W, H) {
-  const range = viewEnd - viewStart;
-  let step = 0.01;
-  const steps = [0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1, 2, 5, 10, 30, 60];
-  for (const s of steps) { if (range / s < W / 60) { step = s; break; } }
-  
-  ctx.fillStyle = 'rgba(255,255,255,0.2)';
-  ctx.font = '9px monospace';
-  ctx.textAlign = 'center';
-  
-  const first = Math.ceil(viewStart / step) * step;
-  for (let t = first; t <= viewEnd; t += step) {
-    const x = timeToX(t, W);
-    if (x >= 0 && x <= W) {
-      ctx.fillRect(x, H - 12, 1, 4);
-      ctx.fillText(fmtTime(t), x, H - 2);
-    }
-  }
-}
+        viewStart = 0;
+        viewEnd = audioBuffer.duration;
+        selectedIdx = 0;
 
-function timeToX(t, W) { return (t - viewStart) / (viewEnd - viewStart) * W; }
-function xToTime(x, W) { return viewStart + (x / W) * (viewEnd - viewStart); }
+        // Reset history
+        undoStack = [];
+        redoStack = [];
+        clearMultiSelection(); updateMultiSelBounds();
+        syncHistoryButtons();
 
-// ===== SCROLLBAR =====
-function updateScrollbar() {
-  if (!audioBuffer) return;
-  const dur = audioBuffer.duration;
-  const ratio = (viewEnd - viewStart) / dur;
-  const thumbW = Math.max(30, scrollbar.offsetWidth * ratio);
-  const thumbX = (viewStart / dur) * (scrollbar.offsetWidth - thumbW);
-  scrollThumb.style.width = thumbW + 'px';
-  scrollThumb.style.left = thumbX + 'px';
-}
+        toolbar.classList.remove('hidden');
+        bottomPanel.classList.remove('hidden');
+        exportBar.classList.remove('hidden');
+        scrollbar.classList.remove('hidden');
 
-let scrollDragging = false, scrollDragStart = 0, scrollDragViewStart = 0;
-scrollThumb.addEventListener('mousedown', e => {
-  scrollDragging = true;
-  scrollDragStart = e.clientX;
-  scrollDragViewStart = viewStart;
-  e.preventDefault();
-});
-window.addEventListener('mousemove', e => {
-  if (!scrollDragging || !audioBuffer) return;
-  const dx = e.clientX - scrollDragStart;
-  const dur = audioBuffer.duration;
-  const range = viewEnd - viewStart;
-  const pxPerSec = (scrollbar.offsetWidth - parseFloat(scrollThumb.style.width)) / (dur - range);
-  const dt = dx / (pxPerSec || 1);
-  const ns = Math.max(0, Math.min(dur - range, scrollDragViewStart + dt));
-  viewStart = ns;
-  viewEnd = ns + range;
-  draw();
-  updateScrollbar();
-});
-window.addEventListener('mouseup', () => { scrollDragging = false; });
-
-// ===== WAVEFORM INTERACTION =====
-let dragType = null; // 'anchor-start', 'anchor-end', 'pan'
-let dragRegIdx = -1;
-let dragStartX = 0, dragStartTime = 0, panStartViewStart = 0, panStartViewEnd = 0;
-
-const ANCHOR_GRAB_PX = 8;
-
-waveWrap.addEventListener('mousedown', e => {
-  if (!audioBuffer) return;
-  const rect = waveWrap.getBoundingClientRect();
-  const x = e.clientX - rect.left;
-  const W = rect.width;
-  const t = xToTime(x, W);
-  
-  // Check anchors first
-  for (let i = 0; i < regions.length; i++) {
-    const xs = timeToX(regions[i].start, W);
-    const xe = timeToX(regions[i].end, W);
-    if (Math.abs(x - xs) < ANCHOR_GRAB_PX) {
-      dragType = 'anchor-start'; dragRegIdx = i; e.preventDefault(); return;
-    }
-    if (Math.abs(x - xe) < ANCHOR_GRAB_PX) {
-      dragType = 'anchor-end'; dragRegIdx = i; e.preventDefault(); return;
-    }
-  }
-  
-  // Split mode
-  if (splitMode) {
-    for (let i = 0; i < regions.length; i++) {
-      if (t >= regions[i].start && t <= regions[i].end) {
-        const old = regions[i];
-        regions.splice(i, 1, { start: old.start, end: t }, { start: t, end: old.end });
         updateInfoBar();
         renderSentenceList();
+        resizeCanvas();
         draw();
-        return;
-      }
-    }
-    return;
-  }
-  
-  // Pan
-  dragType = 'pan';
-  dragStartX = e.clientX;
-  panStartViewStart = viewStart;
-  panStartViewEnd = viewEnd;
-  waveWrap.style.cursor = 'grabbing';
-  e.preventDefault();
-});
-
-waveWrap.addEventListener('mousemove', e => {
-  if (!audioBuffer) return;
-  const rect = waveWrap.getBoundingClientRect();
-  const x = e.clientX - rect.left;
-  const W = rect.width;
-  
-  // Hover time
-  const t = xToTime(x, W);
-  if (t >= 0 && t <= audioBuffer.duration) {
-    waveHover.style.display = 'block';
-    waveHover.style.left = x + 'px';
-    waveHoverTime.textContent = fmtTime(t);
-    waveHoverTime.style.left = (x + 8) + 'px';
-  } else {
-    waveHover.style.display = 'none';
-  }
-  
-  // Cursor
-  if (!dragType) {
-    let nearAnchor = false;
-    for (let i = 0; i < regions.length; i++) {
-      const xs = timeToX(regions[i].start, W);
-      const xe = timeToX(regions[i].end, W);
-      if (Math.abs(x - xs) < ANCHOR_GRAB_PX || Math.abs(x - xe) < ANCHOR_GRAB_PX) {
-        nearAnchor = true; break;
-      }
-    }
-    waveWrap.style.cursor = nearAnchor ? 'col-resize' : (splitMode ? 'crosshair' : 'grab');
-  }
-  
-  if (!dragType) return;
-  
-  if (dragType === 'pan') {
-    const dx = e.clientX - dragStartX;
-    const secPerPx = (panStartViewEnd - panStartViewStart) / W;
-    const dt = -dx * secPerPx;
-    const range = panStartViewEnd - panStartViewStart;
-    let ns = panStartViewStart + dt;
-    ns = Math.max(0, Math.min(audioBuffer.duration - range, ns));
-    viewStart = ns;
-    viewEnd = ns + range;
-    draw();
-    updateScrollbar();
-    return;
-  }
-  
-  // Anchor drag
-  const newT = Math.max(0, Math.min(audioBuffer.duration, xToTime(x, W)));
-  const r = regions[dragRegIdx];
-  
-  if (dragType === 'anchor-start') {
-    const minT = dragRegIdx > 0 ? regions[dragRegIdx - 1].end + 0.005 : 0;
-    r.start = Math.max(minT, Math.min(r.end - 0.01, newT));
-  } else if (dragType === 'anchor-end') {
-    const maxT = dragRegIdx < regions.length - 1 ? regions[dragRegIdx + 1].start - 0.005 : audioBuffer.duration;
-    r.end = Math.min(maxT, Math.max(r.start + 0.01, newT));
-  }
-  
-  draw();
-  updateSentenceTimesInList();
-  updateSidePanel();
-});
-
-waveWrap.addEventListener('mouseup', e => {
-  if (dragType === 'pan' && Math.abs(e.clientX - dragStartX) < 3) {
-    // Click — select region
-    const rect = waveWrap.getBoundingClientRect();
-    const x = e.clientX - rect.left;
-    const t = xToTime(x, rect.width);
-    for (let i = 0; i < regions.length; i++) {
-      if (t >= regions[i].start && t <= regions[i].end) {
-        selectedIdx = i;
-        draw();
-        highlightSentence(i);
+        updateScrollbar();
         updateSidePanel();
-        break;
+        syncClearSaveBtn();
+      } catch (e) {
+        alert('Error: ' + e.message);
+        console.error(e);
+      }
+      loadBtn.disabled = false;
+      loadBtn.textContent = 'Load & Analyze';
+    });
+
+    function readFileText(f) {
+      return new Promise((r, j) => {
+        const fr = new FileReader();
+        fr.onload = () => r(fr.result);
+        fr.onerror = () => j(fr.error);
+        fr.readAsText(f);
+      });
+    }
+
+    function readFileArrayBuffer(f) {
+      return new Promise((r, j) => {
+        const fr = new FileReader();
+        fr.onload = () => r(fr.result);
+        fr.onerror = () => j(fr.error);
+        fr.readAsArrayBuffer(f);
+      });
+    }
+
+    // ===== TRANSCRIPT PARSER =====
+    function parseTranscript(raw, prefix) {
+      const lines = raw.split('\n').filter(l => l.trim());
+      if (!lines.length) return [];
+
+      const firstLine = lines[0];
+      const delim = firstLine.includes('\t') ? '\t' : '|';
+      const headers = firstLine.split(delim).map(h => h.trim().toLowerCase());
+      const idCol = headers.indexOf('utterance_id') !== -1 ? headers.indexOf('utterance_id') : headers.indexOf('id');
+      const textCol = headers.indexOf('text');
+
+      if (idCol !== -1 && textCol !== -1) {
+        const results = [];
+        const pfx = prefix.toLowerCase();
+        for (let i = 1; i < lines.length; i++) {
+          const parts = lines[i].split(delim).map(s => s.trim());
+          if (parts.length <= Math.max(idCol, textCol)) continue;
+          const id = parts[idCol];
+          if (!id) continue;
+          if (pfx && !id.toLowerCase().startsWith(pfx.toLowerCase())) continue;
+          results.push({ id, text: parts[textCol] || '', translation: '', emotion: '' });
+        }
+        return results;
+      }
+
+      const results = [];
+      const pfx = prefix.toLowerCase();
+      for (const line of lines) {
+        const trimmed = line.trim();
+        if (!trimmed || trimmed.startsWith('%')) continue;
+        const parts = trimmed.split('|').map(s => s.trim());
+        if (parts.length < 2) continue;
+        const id = parts[0];
+        if (!id.toLowerCase().startsWith(pfx + '_')) continue;
+        results.push({ id, text: parts[1] || '', translation: parts[2] || '', emotion: parts[3] || '' });
+      }
+      return results;
+    }
+
+    // ===== PEAKS =====
+    function computePeaks(data, windowSize) {
+      const n = Math.ceil(data.length / windowSize);
+      const p = new Float32Array(n);
+      for (let i = 0; i < n; i++) {
+        let mx = 0;
+        const start = i * windowSize;
+        const end = Math.min(start + windowSize, data.length);
+        for (let j = start; j < end; j++) { const a = Math.abs(data[j]); if (a > mx) mx = a; }
+        p[i] = mx;
+      }
+      return p;
+    }
+
+    // ===== SILENCE DETECTION =====
+    let cachedRms = null;
+    let cachedRmsWinDur = 0.02;
+
+    // ─── PARALLEL GROUPING PASSES ───────────────────────────────────────────────
+
+    // Comma pause threshold: within-sentence pauses (commas) are typically
+    // shorter than between-sentence pauses. 350ms is a safe upper bound.
+    const COMMA_PAUSE_MAX_SEC = 0.35;
+
+    /**
+     * Given a set of gap indices to merge (ascending), collapse rawRegs accordingly.
+     */
+    function mergeAtIndices(rawRegs, mergeIndices) {
+      const mergeSet = new Set(mergeIndices);
+      const result = [];
+      let i = 0;
+      while (i < rawRegs.length) {
+        let start = rawRegs[i].start;
+        let end = rawRegs[i].end;
+        while (mergeSet.has(i) && i < rawRegs.length - 1) { i++; end = rawRegs[i].end; }
+        result.push({ start, end });
+        i++;
+      }
+      return result;
+    }
+
+    /**
+     * Run all 4 parallel grouping passes on rawRegs.
+     *
+     * IMPORTANT: No sentence-position estimation is done here. The linear mapping
+     * (approxSentIdx = i * n / m) was the root cause of the previous collapse — it
+     * assumed uniform duration across sentences, which is false in practice.
+     *
+     * Instead, the passes vary only in how they ORDER the same gap data:
+     *
+     * Pass 1 – BASELINE  : pure gap-size ascending, LR tiebreak.
+     *                      Identical to the original algorithm — guaranteed not to
+     *                      regress below the pre-comma-aware baseline.
+     * Pass 2 – RL        : pure gap-size ascending, RL tiebreak.
+     * Pass 3 – SHORT-FIRST: prioritise gaps ≤ COMMA_PAUSE_MAX_SEC (likely within-
+     *                      sentence pauses), then fallback to gap size, center tiebreak.
+     *                      This is the only pass that incorporates comma-pause logic,
+     *                      and it does so via gap duration alone — no position guessing.
+     * Pass 4 – BOUNDARY  : treat the (n-1) largest gaps as sentence boundaries;
+     *                      merge everything between them.
+     */
+    function computePassCandidates(rawRegs, sentences, hasComma) {
+      const n = sentences.length;
+      const m = rawRegs.length;
+      const mergesNeeded = m - n;
+
+      if (mergesNeeded <= 0) {
+        const copy = rawRegs.map(r => ({ start: r.start, end: r.end }));
+        return [copy, copy, copy, copy];
+      }
+
+      const gaps = [];
+      for (let i = 0; i < m - 1; i++) {
+        gaps.push({ i, gapSize: rawRegs[i + 1].start - rawRegs[i].end });
+      }
+
+      // Pass 1 – BASELINE: smallest gap first, LR tiebreak (= original algorithm)
+      const p1 = [...gaps].sort((a, b) => a.gapSize !== b.gapSize ? a.gapSize - b.gapSize : a.i - b.i);
+      const p1merges = p1.slice(0, mergesNeeded).map(g => g.i).sort((a, b) => a - b);
+
+      // Pass 2 – RL: smallest gap first, RL tiebreak
+      const p2 = [...gaps].sort((a, b) => a.gapSize !== b.gapSize ? a.gapSize - b.gapSize : b.i - a.i);
+      const p2merges = p2.slice(0, mergesNeeded).map(g => g.i).sort((a, b) => a - b);
+
+      // Pass 3 – SHORT-FIRST: short gaps (≤ comma-pause threshold) merge before
+      // long ones; within each tier, prefer gaps nearest the track centre
+      const mid = (m - 1) / 2;
+      const p3 = [...gaps].sort((a, b) => {
+        const aShort = a.gapSize <= COMMA_PAUSE_MAX_SEC ? 0 : 1;
+        const bShort = b.gapSize <= COMMA_PAUSE_MAX_SEC ? 0 : 1;
+        if (aShort !== bShort) return aShort - bShort;
+        // Within same tier: size first, centre tiebreak
+        if (Math.abs(a.gapSize - b.gapSize) > 0.005) return a.gapSize - b.gapSize;
+        return Math.abs(a.i - mid) - Math.abs(b.i - mid);
+      });
+      const p3merges = p3.slice(0, mergesNeeded).map(g => g.i).sort((a, b) => a - b);
+
+      // Pass 4 – BOUNDARY: keep (n-1) largest gaps as sentence delimiters, merge rest
+      const bySizeDesc = [...gaps].sort((a, b) => b.gapSize - a.gapSize);
+      const boundarySet = new Set(bySizeDesc.slice(0, Math.max(0, n - 1)).map(g => g.i));
+      const p4merges = gaps
+        .filter(g => !boundarySet.has(g.i))
+        .map(g => g.i)
+        .sort((a, b) => a - b)
+        .slice(0, mergesNeeded);
+
+      return [
+        mergeAtIndices(rawRegs, p1merges),
+        mergeAtIndices(rawRegs, p2merges),
+        mergeAtIndices(rawRegs, p3merges),
+        mergeAtIndices(rawRegs, p4merges),
+      ];
+    }
+
+    /**
+     * Score a candidate grouping.
+     *
+     * Primary signal: penalise deviation from equal-length distribution (std-dev).
+     * This directly prevented the "one giant region" collapse seen in the screenshot.
+     *
+     * Secondary signal: mild bonus when comma-sentences received a longer-than-median
+     * region (suggesting a within-sentence pause was correctly absorbed).
+     */
+    function scoreCandidate(regs, sentences, hasComma) {
+      const n = sentences.length;
+      let score = 100 - Math.abs(regs.length - n) * 15;
+      if (regs.length !== n) return Math.max(0, score);
+
+      const durs = regs.map(r => r.end - r.start);
+      const mean = durs.reduce((a, b) => a + b, 0) / (durs.length || 1);
+      const stdDev = Math.sqrt(durs.map(d => (d - mean) ** 2).reduce((a, b) => a + b, 0) / (durs.length || 1));
+
+      // Penalise unequal distribution — this is the primary guard against collapse
+      score -= stdDev * 12;
+
+      // Mild comma bonus: comma-sentences that got a wider-than-median region
+      const sorted = durs.slice().sort((a, b) => a - b);
+      const median = sorted[Math.floor(sorted.length / 2)] || 0.001;
+      for (let i = 0; i < regs.length; i++) {
+        if (hasComma[i] && durs[i] > median * 1.1) score += 2;
+      }
+
+      return score;
+    }
+
+    // ─── MAIN DETECTION FUNCTION ────────────────────────────────────────────────
+
+    /**
+     * @param {Float32Array} data
+     * @param {number}        sr
+     * @param {number}        threshMult
+     * @param {Array|number}  sentencesOrCount  – pass full sentences array for
+     *                                            transcript-aware grouping, or a
+     *                                            plain number for legacy use
+     */
+    function detectSpeechRegions(data, sr, threshMult, sentencesOrCount) {
+      // Accept both a sentences array and a plain count for backward-compat
+      const sentArr = Array.isArray(sentencesOrCount) ? sentencesOrCount : [];
+      const targetCount = Array.isArray(sentencesOrCount)
+        ? sentencesOrCount.length
+        : (sentencesOrCount || 0);
+
+      // ── 1. Compute RMS in 20ms windows ──────────────────────────────────────
+      const winSamples = Math.round(sr * 0.02);
+      const nWins = Math.ceil(data.length / winSamples);
+      const rms = new Float32Array(nWins);
+
+      for (let i = 0; i < nWins; i++) {
+        let sum = 0;
+        const start = i * winSamples;
+        const end = Math.min(start + winSamples, data.length);
+        for (let j = start; j < end; j++) sum += data[j] * data[j];
+        rms[i] = Math.sqrt(sum / (end - start));
+      }
+
+      cachedRms = rms;
+      cachedRmsWinDur = 0.02;
+
+      // ── 2. Threshold ─────────────────────────────────────────────────────────
+      const sorted = Float32Array.from(rms).sort();
+      const noiseFloor = sorted[Math.floor(sorted.length * 0.05)] || 0.0001;
+      const threshold = noiseFloor * threshMult;
+
+      const isSpeech = new Uint8Array(nWins);
+      for (let i = 0; i < nWins; i++) isSpeech[i] = rms[i] > threshold ? 1 : 0;
+
+      // ── 3. Morphological close (fill short gaps ≤ 150ms) ────────────────────
+      const minSilenceWins = Math.round(0.15 / 0.02);
+      for (let i = 0; i < nWins;) {
+        if (isSpeech[i] === 0) {
+          let gs = i;
+          while (i < nWins && isSpeech[i] === 0) i++;
+          if (i - gs < minSilenceWins && gs > 0 && i < nWins)
+            for (let j = gs; j < i; j++) isSpeech[j] = 1;
+        } else i++;
+      }
+
+      // ── 4. Remove tiny speech bursts (< 60ms) ────────────────────────────────
+      const minSpeechWins = Math.round(0.06 / 0.02);
+      for (let i = 0; i < nWins;) {
+        if (isSpeech[i] === 1) {
+          let s = i;
+          while (i < nWins && isSpeech[i] === 1) i++;
+          if (i - s < minSpeechWins) for (let j = s; j < i; j++) isSpeech[j] = 0;
+        } else i++;
+      }
+
+      // ── 5. Extract raw contiguous speech regions ─────────────────────────────
+      const rawRegs = [];
+      const winDur = 0.02;
+      for (let i = 0; i < nWins;) {
+        if (isSpeech[i] === 1) {
+          const start = i * winDur;
+          while (i < nWins && isSpeech[i] === 1) i++;
+          rawRegs.push({ start, end: Math.min(i * winDur, data.length / sr) });
+        } else i++;
+      }
+
+      // Cache every speech-blob edge for Shift-snap, and the full blobs for travel mode.
+      cachedRawBlobs = rawRegs.map(r => ({ start: r.start, end: r.end }));
+      cachedRawEdges = [];
+      for (const r of rawRegs) {
+        cachedRawEdges.push({ time: r.start, type: 'start' });
+        cachedRawEdges.push({ time: r.end, type: 'end' });
+      }
+      cachedRawEdges.sort((a, b) => a.time - b.time);
+
+      if (targetCount <= 0) return rawRegs;
+
+      // ── 6. Transcript-aware parallel grouping ────────────────────────────────
+      // Detect comma pauses in each sentence (comma, Arabic comma, semicolons)
+      const hasComma = sentArr.map(s => /[,،;]/.test(s.text));
+
+      // Run 4 passes in parallel, pick highest-confidence result
+      const candidates = computePassCandidates(rawRegs, sentArr, hasComma);
+
+      const scored = candidates.map(c => ({
+        regs: c,
+        score: scoreCandidate(c, sentArr, hasComma),
+      }));
+      scored.sort((a, b) => b.score - a.score);
+
+      let regs = scored[0].regs.map(r => ({ start: r.start, end: r.end }));
+
+      // ── 7. Fine-tune to exact target count ───────────────────────────────────
+      // Too many → merge closest pair
+      while (regs.length > targetCount && regs.length > 1) {
+        let minGap = Infinity, minIdx = 0;
+        for (let i = 0; i < regs.length - 1; i++) {
+          const gap = regs[i + 1].start - regs[i].end;
+          if (gap < minGap) { minGap = gap; minIdx = i; }
+        }
+        regs[minIdx].end = regs[minIdx + 1].end;
+        regs.splice(minIdx + 1, 1);
+      }
+
+      // Too few → split longest at quietest point
+      while (regs.length < targetCount) {
+        let maxDur = 0, maxIdx = 0;
+        for (let i = 0; i < regs.length; i++) {
+          const d = regs[i].end - regs[i].start;
+          if (d > maxDur) { maxDur = d; maxIdx = i; }
+        }
+        const splitPt = findQuietestPoint(regs[maxIdx].start, regs[maxIdx].end);
+        const old = regs[maxIdx];
+        regs.splice(maxIdx, 1, { start: old.start, end: splitPt }, { start: splitPt, end: old.end });
+      }
+
+      return regs;
+    }
+
+    // Find the quietest moment within a time range (for smart splitting)
+    function findQuietestPoint(startSec, endSec) {
+      if (!cachedRms) return (startSec + endSec) / 2;
+      const wd = cachedRmsWinDur;
+      const iStart = Math.floor(startSec / wd);
+      const iEnd = Math.ceil(endSec / wd);
+      const margin = Math.max(1, Math.floor((iEnd - iStart) * 0.1));
+      const sS = iStart + margin;
+      const sE = iEnd - margin;
+      if (sS >= sE) return (startSec + endSec) / 2;
+
+      const smoothWin = Math.max(1, Math.round(0.08 / wd));
+      let minAvg = Infinity, minIdx = sS;
+      for (let i = sS; i < sE; i++) {
+        let sum = 0, count = 0;
+        for (let j = Math.max(iStart, i - smoothWin); j <= Math.min(iEnd - 1, i + smoothWin); j++) {
+          if (j >= 0 && j < cachedRms.length) { sum += cachedRms[j]; count++; }
+        }
+        const avg = sum / (count || 1);
+        if (avg < minAvg) { minAvg = avg; minIdx = i; }
+      }
+      return minIdx * wd;
+    }
+
+    // ===== INFO BAR =====
+    function updateInfoBar() {
+      const prefix = sectionInput.value.trim();
+      const nSent = sentences.length;
+      const nReg = regions.length;
+      const match = nSent === nReg;
+      infoBar.innerHTML = `
+        <span class="tag"><b>${prefix}</b></span>
+        <span class="tag"><b>${nSent}</b> sentences</span>
+        <span class="tag"><b>${nReg}</b> regions detected</span>
+        <span class="${match ? 'match' : 'mismatch'}">${match ? '✓ Match' : '⚠ Mismatch — use Split/Merge to adjust'}</span>
+        <span class="tag">Duration: <b>${fmtTime(audioBuffer.duration)}</b></span>
+      `;
+    }
+
+    function fmtTime(s) {
+      const m = Math.floor(s / 60);
+      const sec = (s % 60).toFixed(2);
+      return m > 0 ? `${m}:${sec.padStart(5, '0')}` : `${sec}s`;
+    }
+
+    // ===== CANVAS =====
+    function resizeCanvas() {
+      const dpr = window.devicePixelRatio || 1;
+      const rect = waveWrap.getBoundingClientRect();
+      canvas.width = rect.width * dpr;
+      canvas.height = rect.height * dpr;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      canvas.style.width = rect.width + 'px';
+      canvas.style.height = rect.height + 'px';
+    }
+
+    window.addEventListener('resize', () => {
+      if (audioBuffer) { resizeCanvas(); draw(); updateScrollbar(); }
+    });
+
+    function draw() {
+      if (!audioBuffer) return;
+      const W = canvas.width / (window.devicePixelRatio || 1);
+      const H = canvas.height / (window.devicePixelRatio || 1);
+      const sr = audioBuffer.sampleRate;
+
+      ctx.clearRect(0, 0, W, H);
+      ctx.fillStyle = '#0a0a16';
+      ctx.fillRect(0, 0, W, H);
+
+      // Region backgrounds
+      for (let i = 0; i < regions.length; i++) {
+        const r = regions[i];
+        const x1 = timeToX(r.start, W);
+        const x2 = timeToX(r.end, W);
+        if (x2 < 0 || x1 > W) continue;
+        ctx.fillStyle = i === selectedIdx ? 'rgba(61,219,169,0.22)' : 'rgba(61,219,169,0.10)';
+        ctx.fillRect(Math.max(0, x1), 0, Math.min(x2, W) - Math.max(0, x1), H);
+      }
+
+      // Gap highlights
+      let prevEnd = 0;
+      for (let i = 0; i < regions.length; i++) {
+        const gS = prevEnd, gE = regions[i].start;
+        if (gE > gS) {
+          const x1 = timeToX(gS, W), x2 = timeToX(gE, W);
+          if (x2 >= 0 && x1 <= W) {
+            ctx.fillStyle = 'rgba(233,69,96,0.08)';
+            ctx.fillRect(Math.max(0, x1), 0, Math.min(x2, W) - Math.max(0, x1), H);
+          }
+        }
+        prevEnd = regions[i].end;
+      }
+
+      // Waveform
+      const centerY = H / 2;
+      ctx.fillStyle = '#3ddba9';
+      for (let px = 0; px < W; px++) {
+        const tS = viewStart + (px / W) * (viewEnd - viewStart);
+        const tE = viewStart + ((px + 1) / W) * (viewEnd - viewStart);
+        const sS = Math.floor(tS * sr / PEAK_WINDOW);
+        const sE = Math.ceil(tE * sr / PEAK_WINDOW);
+        let mx = 0;
+        for (let p = Math.max(0, sS); p <= Math.min(sE, peaks.length - 1); p++)
+          if (peaks[p] > mx) mx = peaks[p];
+        const h = mx * (H * 0.42);
+        if (h > 0.5) {
+          ctx.globalAlpha = 0.85;
+          ctx.fillRect(px, centerY - h, 1, h * 2);
+          ctx.globalAlpha = 1;
+        }
+      }
+
+      // Centre line
+      ctx.strokeStyle = 'rgba(255,255,255,0.06)';
+      ctx.lineWidth = 1;
+      ctx.beginPath(); ctx.moveTo(0, centerY); ctx.lineTo(W, centerY); ctx.stroke();
+
+      // ── Travel mode: dim the source clip so its ghost position is obvious ────
+      if (travelMode && travelSourceIdx >= 0 && travelSourceIdx < regions.length) {
+        const sr = regions[travelSourceIdx];
+        const sx1 = timeToX(sr.start, W);
+        const sx2 = timeToX(sr.end, W);
+        if (sx2 >= 0 && sx1 <= W) {
+          ctx.fillStyle = 'rgba(0,0,0,0.55)';
+          ctx.fillRect(Math.max(0, sx1), 0, Math.min(sx2, W) - Math.max(0, sx1), H);
+          ctx.strokeStyle = 'rgba(240,160,48,0.4)';
+          ctx.lineWidth = 1.5;
+          ctx.setLineDash([4, 4]);
+          ctx.strokeRect(Math.max(0, sx1) + 1, 1, Math.min(sx2, W) - Math.max(0, sx1) - 2, H - 2);
+          ctx.setLineDash([]);
+          ctx.lineWidth = 1;
+        }
+      }
+
+      // ── Compound multi-selection overlay ─────────────────────────────────────
+      if (multiSelection.size > 1 && multiSelMin >= 0 && multiSelMax < regions.length) {
+        const cx1 = timeToX(regions[multiSelMin].start, W);
+        const cx2 = timeToX(regions[multiSelMax].end, W);
+        const cw = Math.min(cx2, W) - Math.max(cx1, 0);
+        if (cw > 0) {
+          // Fill
+          ctx.fillStyle = 'rgba(90,140,255,0.18)';
+          ctx.fillRect(Math.max(cx1, 0), 0, cw, H);
+          // Border
+          ctx.strokeStyle = 'rgba(90,140,255,0.55)';
+          ctx.lineWidth = 1.5;
+          ctx.strokeRect(Math.max(cx1, 0), 0.75, cw, H - 1.5);
+          ctx.lineWidth = 1;
+          // Internal boundaries — visible but dimmed/dashed, not interactive
+          ctx.strokeStyle = 'rgba(90,140,255,0.28)';
+          ctx.setLineDash([3, 5]);
+          for (let i = multiSelMin + 1; i <= multiSelMax; i++) {
+            const ix = timeToX(regions[i].start, W);
+            if (ix >= 0 && ix <= W) {
+              ctx.beginPath(); ctx.moveTo(ix, 0); ctx.lineTo(ix, H); ctx.stroke();
+            }
+          }
+          ctx.setLineDash([]);
+        }
+      }
+
+      // ── Anchor lines ─────────────────────────────────────────────────────────
+      if (multiSelection.size > 1 && multiSelMin >= 0) {
+        // Outside the selection: normal anchors
+        for (let i = 0; i < regions.length; i++) {
+          if (i >= multiSelMin && i <= multiSelMax) continue;
+          drawAnchor(timeToX(regions[i].start, W), H, '#3ddba9', i === selectedIdx);
+          drawAnchor(timeToX(regions[i].end, W), H, '#e94560', i === selectedIdx);
+        }
+        // Compound: only the two outer anchors, always "selected" style
+        drawAnchor(timeToX(regions[multiSelMin].start, W), H, '#3ddba9', true);
+        drawAnchor(timeToX(regions[multiSelMax].end, W), H, '#e94560', true);
+      } else {
+        for (let i = 0; i < regions.length; i++) {
+          drawAnchor(timeToX(regions[i].start, W), H, '#3ddba9', i === selectedIdx);
+          drawAnchor(timeToX(regions[i].end, W), H, '#e94560', i === selectedIdx);
+        }
+      }
+
+      // Region labels
+      ctx.font = '10px monospace';
+      ctx.textAlign = 'center';
+      for (let i = 0; i < regions.length; i++) {
+        const r = regions[i];
+        const x1 = timeToX(r.start, W);
+        const x2 = timeToX(r.end, W);
+        const cx = (x1 + x2) / 2;
+        if (cx >= 0 && cx <= W && (x2 - x1) > 25) {
+          const label = i < sentences.length ? (i + 1) : '?';
+          ctx.fillStyle = i === selectedIdx ? 'rgba(255,255,255,0.7)' : 'rgba(255,255,255,0.35)';
+          ctx.fillText(label, cx, 14);
+        }
+      }
+
+      drawTimeAxis(W, H);
+
+      // Playing indicator
+      if (playingIdx >= 0 && playingIdx < regions.length) {
+        const r = regions[playingIdx];
+        const x1 = timeToX(r.start, W);
+        const x2 = timeToX(r.end, W);
+        ctx.strokeStyle = '#f0a030';
+        ctx.lineWidth = 2;
+        ctx.strokeRect(Math.max(0, x1), 1, Math.min(x2, W) - Math.max(0, x1), H - 2);
+      }
+
+      // ── Snap indicator ───────────────────────────────────────────────────────
+      if (snapEnabled) {
+        ctx.font = 'bold 11px monospace';
+        ctx.textAlign = 'right';
+        ctx.fillStyle = '#f0a030';
+        ctx.fillText('⊙ SNAP', W - 10, 18);
+        ctx.lineWidth = 1;
+      }
+
+      // ── Travel mode preview ───────────────────────────────────────────────────
+      if (travelMode) {
+        if (travelPreview) {
+          const px1 = timeToX(travelPreview.start, W);
+          const px2 = timeToX(travelPreview.end, W);
+          if (px2 >= 0 && px1 <= W) {
+            // Fill
+            ctx.fillStyle = 'rgba(240,160,48,0.22)';
+            ctx.fillRect(Math.max(0, px1), 0, Math.min(px2, W) - Math.max(0, px1), H);
+            // Dashed border
+            ctx.strokeStyle = '#f0a030';
+            ctx.lineWidth = 2;
+            ctx.setLineDash([6, 4]);
+            ctx.strokeRect(Math.max(0, px1) + 1, 1, Math.min(px2, W) - Math.max(0, px1) - 2, H - 2);
+            ctx.setLineDash([]);
+            ctx.lineWidth = 1;
+            // Anchors on preview
+            drawAnchor(px1, H, '#f0a030', true);
+            drawAnchor(px2, H, '#f0a030', true);
+          }
+        }
+        // Mode badge
+        ctx.font = 'bold 11px monospace';
+        ctx.textAlign = 'right';
+        ctx.fillStyle = travelPreview ? '#f0a030' : '#e94560';
+        ctx.fillText(travelPreview ? '✈ MOVE — click to place' : '✈ MOVE — no valid slot here', W - 10, snapEnabled ? 32 : 18);
       }
     }
-  }
-  dragType = null;
-  waveWrap.style.cursor = splitMode ? 'crosshair' : 'grab';
-});
 
-waveWrap.addEventListener('mouseleave', () => { waveHover.style.display = 'none'; });
-
-waveWrap.addEventListener('dblclick', e => {
-  if (!audioBuffer) return;
-  const rect = waveWrap.getBoundingClientRect();
-  const x = e.clientX - rect.left;
-  const t = xToTime(x, rect.width);
-  for (let i = 0; i < regions.length; i++) {
-    if (t >= regions[i].start && t <= regions[i].end) {
-      selectedIdx = i;
-      playRegion(i);
-      highlightSentence(i);
-      updateSidePanel();
-      draw();
-      break;
+    function drawAnchor(x, H, color, selected) {
+      if (x < -10 || x > canvas.width / (window.devicePixelRatio || 1) + 10) return;
+      ctx.strokeStyle = color;
+      ctx.lineWidth = selected ? 2 : 1;
+      ctx.globalAlpha = selected ? 1 : 0.6;
+      ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke();
+      ctx.fillStyle = color;
+      ctx.beginPath(); ctx.moveTo(x - 5, 0); ctx.lineTo(x + 5, 0); ctx.lineTo(x, 8); ctx.closePath(); ctx.fill();
+      ctx.beginPath(); ctx.moveTo(x - 5, H); ctx.lineTo(x + 5, H); ctx.lineTo(x, H - 8); ctx.closePath(); ctx.fill();
+      ctx.globalAlpha = 1;
+      ctx.lineWidth = 1;
     }
-  }
-});
 
-// ===== ZOOM =====
-waveWrap.addEventListener('wheel', e => {
-  if (!audioBuffer) return;
-  e.preventDefault();
-  const rect = waveWrap.getBoundingClientRect();
-  const x = e.clientX - rect.left;
-  const W = rect.width;
-  const t = xToTime(x, W);
-  
-  const factor = e.deltaY > 0 ? 1.2 : 1 / 1.2;
-  const range = (viewEnd - viewStart) * factor;
-  const minRange = 0.05;
-  const maxRange = audioBuffer.duration;
-  const clamped = Math.max(minRange, Math.min(maxRange, range));
-  
-  const ratio = (t - viewStart) / (viewEnd - viewStart);
-  viewStart = t - ratio * clamped;
-  viewEnd = viewStart + clamped;
-  
-  if (viewStart < 0) { viewEnd -= viewStart; viewStart = 0; }
-  if (viewEnd > audioBuffer.duration) { viewStart -= (viewEnd - audioBuffer.duration); viewEnd = audioBuffer.duration; viewStart = Math.max(0, viewStart); }
-  
-  draw();
-  updateScrollbar();
-}, { passive: false });
-
-document.getElementById('zoomInBtn').addEventListener('click', () => zoom(0.6));
-document.getElementById('zoomOutBtn').addEventListener('click', () => zoom(1.6));
-document.getElementById('zoomFitBtn').addEventListener('click', () => {
-  if (!audioBuffer) return;
-  viewStart = 0; viewEnd = audioBuffer.duration;
-  draw(); updateScrollbar();
-});
-
-function zoom(factor) {
-  if (!audioBuffer) return;
-  const mid = (viewStart + viewEnd) / 2;
-  const range = (viewEnd - viewStart) * factor;
-  const clamped = Math.max(0.05, Math.min(audioBuffer.duration, range));
-  viewStart = Math.max(0, mid - clamped / 2);
-  viewEnd = Math.min(audioBuffer.duration, viewStart + clamped);
-  draw(); updateScrollbar();
-}
-
-// ===== TOOLBAR ACTIONS =====
-const splitModeBtn = document.getElementById('splitModeBtn');
-splitModeBtn.addEventListener('click', () => {
-  splitMode = !splitMode;
-  splitModeBtn.classList.toggle('active', splitMode);
-  waveWrap.style.cursor = splitMode ? 'crosshair' : 'grab';
-});
-
-document.getElementById('mergeBtn').addEventListener('click', () => {
-  if (selectedIdx < 0 || selectedIdx >= regions.length - 1) return;
-  regions[selectedIdx].end = regions[selectedIdx + 1].end;
-  regions.splice(selectedIdx + 1, 1);
-  updateInfoBar();
-  renderSentenceList();
-  draw();
-});
-
-document.getElementById('thresholdSlider').addEventListener('input', e => {
-  document.getElementById('thresholdVal').textContent = e.target.value;
-});
-
-document.getElementById('redetectBtn').addEventListener('click', () => {
-  if (!monoData) return;
-  const thresh = parseFloat(document.getElementById('thresholdSlider').value);
-  regions = detectSpeechRegions(monoData, audioBuffer.sampleRate, thresh, sentences.length);
-  selectedIdx = Math.min(selectedIdx, regions.length - 1);
-  updateInfoBar();
-  renderSentenceList();
-  draw();
-});
-
-// ===== PLAYBACK =====
-function playRegion(idx) {
-  stopPlayback();
-  if (idx < 0 || idx >= regions.length || !audioBuffer) return;
-  const r = regions[idx];
-  playingSource = audioCtx.createBufferSource();
-  playingSource.buffer = audioBuffer;
-  playingSource.connect(audioCtx.destination);
-  playingSource.start(0, r.start, r.end - r.start);
-  playingIdx = idx;
-  draw();
-  updatePlayingInList(idx);
-  playingSource.onended = () => {
-    playingIdx = -1;
-    playingSource = null;
-    draw();
-    updatePlayingInList(-1);
-  };
-}
-
-function stopPlayback() {
-  if (playingSource) { try { playingSource.stop(); } catch(e){} playingSource = null; }
-  playingIdx = -1;
-  draw();
-  updatePlayingInList(-1);
-}
-
-document.getElementById('playAllBtn').addEventListener('click', () => {
-  if (!audioBuffer) return;
-  playRegion(0);
-  playChain(0);
-});
-
-function playChain(idx) {
-  if (!playingSource) return;
-  playingSource.onended = () => {
-    if (idx + 1 < regions.length) {
-      playRegion(idx + 1);
-      playChain(idx + 1);
-    } else {
-      playingIdx = -1; playingSource = null; draw(); updatePlayingInList(-1);
-    }
-  };
-}
-
-document.getElementById('stopBtn').addEventListener('click', stopPlayback);
-
-// ===== SENTENCE LIST =====
-function renderSentenceList() {
-  const n = Math.max(sentences.length, regions.length);
-  let html = '';
-  for (let i = 0; i < n; i++) {
-    const s = sentences[i];
-    const r = regions[i];
-    const id = s ? s.id : `region_${i + 1}`;
-    const txt = s ? s.text : '(no sentence)';
-    const tStr = r ? `${r.start.toFixed(2)}–${r.end.toFixed(2)}` : '—';
-    html += `<div class="row${i === selectedIdx ? ' active' : ''}" data-idx="${i}">
-      <div class="play-btn" data-play="${i}">▶</div>
-      <div class="idx">${i + 1}</div>
-      <div class="sid">${id}</div>
-      <div class="stxt" title="${txt}">${txt}</div>
-      <div class="stime">${tStr}</div>
-    </div>`;
-  }
-  sentenceList.innerHTML = html;
-  
-  // Event delegation
-  sentenceList.onclick = e => {
-    const playBtn = e.target.closest('[data-play]');
-    if (playBtn) {
-      const idx = parseInt(playBtn.dataset.play);
-      playRegion(idx);
-      return;
-    }
-    const row = e.target.closest('[data-idx]');
-    if (row) {
-      const idx = parseInt(row.dataset.idx);
-      selectedIdx = idx;
-      draw();
-      highlightSentence(idx);
-      updateSidePanel();
-      // Scroll waveform to show region
-      if (regions[idx]) {
-        const r = regions[idx];
-        const range = viewEnd - viewStart;
-        const mid = (r.start + r.end) / 2;
-        if (r.start < viewStart || r.end > viewEnd) {
-          viewStart = Math.max(0, mid - range / 2);
-          viewEnd = viewStart + range;
-          if (viewEnd > audioBuffer.duration) { viewEnd = audioBuffer.duration; viewStart = Math.max(0, viewEnd - range); }
-          draw(); updateScrollbar();
+    function drawTimeAxis(W, H) {
+      const range = viewEnd - viewStart;
+      let step = 0.01;
+      const steps = [0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1, 2, 5, 10, 30, 60];
+      for (const s of steps) { if (range / s < W / 60) { step = s; break; } }
+      ctx.fillStyle = 'rgba(255,255,255,0.2)';
+      ctx.font = '9px monospace';
+      ctx.textAlign = 'center';
+      const first = Math.ceil(viewStart / step) * step;
+      for (let t = first; t <= viewEnd; t += step) {
+        const x = timeToX(t, W);
+        if (x >= 0 && x <= W) {
+          ctx.fillRect(x, H - 12, 1, 4);
+          ctx.fillText(fmtTime(t), x, H - 2);
         }
       }
     }
-  };
-  
-  updateSummary();
-}
 
-function highlightSentence(idx) {
-  sentenceList.querySelectorAll('.row').forEach((r, i) => {
-    r.classList.toggle('active', i === idx);
-  });
-  // Scroll into view
-  const row = sentenceList.querySelector(`[data-idx="${idx}"]`);
-  if (row) row.scrollIntoView({ block: 'nearest' });
-}
+    function timeToX(t, W) { return (t - viewStart) / (viewEnd - viewStart) * W; }
+    function xToTime(x, W) { return viewStart + (x / W) * (viewEnd - viewStart); }
 
-function updatePlayingInList(idx) {
-  sentenceList.querySelectorAll('.row').forEach((r, i) => {
-    r.classList.toggle('playing', i === idx);
-  });
-}
-
-function updateSentenceTimesInList() {
-  sentenceList.querySelectorAll('.stime').forEach((el, i) => {
-    if (regions[i]) el.textContent = `${regions[i].start.toFixed(2)}–${regions[i].end.toFixed(2)}`;
-  });
-}
-
-function updateSidePanel() {
-  if (selectedIdx >= 0 && selectedIdx < regions.length) {
-    const r = regions[selectedIdx];
-    const s = sentences[selectedIdx];
-    document.getElementById('selId').textContent = s ? s.id : `region_${selectedIdx + 1}`;
-    document.getElementById('selStart').textContent = r.start.toFixed(3) + 's';
-    document.getElementById('selEnd').textContent = r.end.toFixed(3) + 's';
-    document.getElementById('selDur').textContent = (r.end - r.start).toFixed(3) + 's';
-  }
-  updateSummary();
-}
-
-function updateSummary() {
-  document.getElementById('sumRegions').textContent = regions.length;
-  document.getElementById('sumSentences').textContent = sentences.length;
-  document.getElementById('sumDuration').textContent = audioBuffer ? fmtTime(audioBuffer.duration) : '—';
-}
-
-// ===== EXPORT =====
-document.getElementById('exportBtn').addEventListener('click', async () => {
-  if (!audioBuffer || !regions.length) return;
-  const status = document.getElementById('exportStatus');
-  const btn = document.getElementById('exportBtn');
-  btn.disabled = true;
-  status.textContent = 'Encoding WAV files…';
-  
-  await new Promise(r => setTimeout(r, 50)); // Let UI update
-  
-  try {
-    const zip = new SimpleZip();
-    const prefix = sectionInput.value.trim();
-    
-    const PAD = 0.05; // 50ms breathing room each side
-    for (let i = 0; i < regions.length; i++) {
-      const r = regions[i];
-      const name = i < sentences.length ? sentences[i].id : `${prefix}_extra_${i + 1}`;
-      status.textContent = `Encoding ${i + 1}/${regions.length}: ${name}.wav`;
-      await new Promise(r => setTimeout(r, 10));
-      
-      // Pad start/end, but don't overlap into neighboring regions
-      const minStart = i > 0 ? (regions[i - 1].end + r.start) / 2 : 0;
-      const maxEnd = i < regions.length - 1 ? (r.end + regions[i + 1].start) / 2 : audioBuffer.duration;
-      const padStart = Math.max(minStart, r.start - PAD);
-      const padEnd = Math.min(maxEnd, r.end + PAD);
-      
-      const wavData = encodeWav(audioBuffer, padStart, padEnd);
-      zip.addFile(`${prefix}/${name}.wav`, wavData);
+    // ===== SCROLLBAR =====
+    function updateScrollbar() {
+      if (!audioBuffer) return;
+      const dur = audioBuffer.duration;
+      const ratio = (viewEnd - viewStart) / dur;
+      const thumbW = Math.max(30, scrollbar.offsetWidth * ratio);
+      const thumbX = (viewStart / dur) * (scrollbar.offsetWidth - thumbW);
+      scrollThumb.style.width = thumbW + 'px';
+      scrollThumb.style.left = thumbX + 'px';
     }
-    
-    status.textContent = 'Creating ZIP…';
-    await new Promise(r => setTimeout(r, 50));
-    
-    const blob = zip.generate();
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = `${prefix}_split.zip`;
-    a.click();
-    URL.revokeObjectURL(url);
-    
-    status.textContent = `✓ Exported ${regions.length} files`;
-  } catch (e) {
-    status.textContent = 'Error: ' + e.message;
-    console.error(e);
-  }
-  btn.disabled = false;
-});
 
-// ===== WAV ENCODER =====
-function encodeWav(buf, startSec, endSec) {
-  const sr = buf.sampleRate;
-  const nc = buf.numberOfChannels;
-  const ss = Math.max(0, Math.floor(startSec * sr));
-  const se = Math.min(buf.length, Math.ceil(endSec * sr));
-  const numSamples = se - ss;
-  
-  const channels = [];
-  for (let c = 0; c < nc; c++) channels.push(buf.getChannelData(c));
-  
-  const dataLen = numSamples * nc * 2;
-  const buffer = new ArrayBuffer(44 + dataLen);
-  const v = new DataView(buffer);
-  
-  const writeStr = (off, s) => { for (let i = 0; i < s.length; i++) v.setUint8(off + i, s.charCodeAt(i)); };
-  writeStr(0, 'RIFF');
-  v.setUint32(4, 36 + dataLen, true);
-  writeStr(8, 'WAVE');
-  writeStr(12, 'fmt ');
-  v.setUint32(16, 16, true);
-  v.setUint16(20, 1, true);
-  v.setUint16(22, nc, true);
-  v.setUint32(24, sr, true);
-  v.setUint32(28, sr * nc * 2, true);
-  v.setUint16(32, nc * 2, true);
-  v.setUint16(34, 16, true);
-  writeStr(36, 'data');
-  v.setUint32(40, dataLen, true);
-  
-  let off = 44;
-  for (let i = ss; i < se; i++) {
-    for (let c = 0; c < nc; c++) {
-      const s = Math.max(-1, Math.min(1, channels[c][i]));
-      v.setInt16(off, s < 0 ? s * 0x8000 : s * 0x7FFF, true);
-      off += 2;
+    let scrollDragging = false, scrollDragStart = 0, scrollDragViewStart = 0;
+    scrollThumb.addEventListener('mousedown', e => {
+      scrollDragging = true;
+      scrollDragStart = e.clientX;
+      scrollDragViewStart = viewStart;
+      e.preventDefault();
+    });
+    window.addEventListener('mousemove', e => {
+      if (!scrollDragging || !audioBuffer) return;
+      const dx = e.clientX - scrollDragStart;
+      const dur = audioBuffer.duration;
+      const range = viewEnd - viewStart;
+      const pxPerSec = (scrollbar.offsetWidth - parseFloat(scrollThumb.style.width)) / (dur - range);
+      const dt = dx / (pxPerSec || 1);
+      const ns = Math.max(0, Math.min(dur - range, scrollDragViewStart + dt));
+      viewStart = ns; viewEnd = ns + range;
+      draw(); updateScrollbar();
+    });
+    window.addEventListener('mouseup', () => { scrollDragging = false; });
+
+    // ===== WAVEFORM INTERACTION =====
+    let dragType = null; // 'anchor-start' | 'anchor-end' | 'pan'
+    let dragRegIdx = -1;
+    let dragStartX = 0, panStartViewStart = 0, panStartViewEnd = 0;
+    let lastMouseX = 0;  // tracks horizontal movement for directional snap
+
+    // Compound drag: snapshot of selected regions taken on mousedown so we can
+    // scale all internal boundaries proportionally on every mousemove.
+    let compoundDragOrigRegions = []; // [{start,end}] indexed from multiSelMin
+    let compoundDragOrigStart = 0;
+    let compoundDragOrigEnd = 0;
+
+    const ANCHOR_GRAB_PX = 8;
+
+    waveWrap.addEventListener('mousedown', e => {
+      if (!audioBuffer) return;
+      const rect = waveWrap.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const W = rect.width;
+      const t = xToTime(x, W);
+      lastMouseX = x;
+
+      // ── Travel mode: click confirms placement ─────────────────────────────────
+      if (travelMode) {
+        if (travelPreview) {
+          pushHistory();
+          // Remove clip from old position
+          regions.splice(travelSourceIdx, 1);
+          // Insert at sorted position by start time
+          const newReg = { start: travelPreview.start, end: travelPreview.end };
+          let insertAt = regions.length;
+          for (let i = 0; i < regions.length; i++) {
+            if (newReg.start < regions[i].start) { insertAt = i; break; }
+          }
+          regions.splice(insertAt, 0, newReg);
+          selectedIdx = insertAt;
+          scheduleAutosave();
+          updateInfoBar(); renderSentenceList(); draw(); updateSidePanel();
+          showToast(`✓ Clip moved to position ${insertAt + 1}`);
+        }
+        travelMode = false; travelPreview = null;
+        waveWrap.style.cursor = 'grab';
+        e.preventDefault(); return;
+      }
+
+      // ── Compound multi-select: only expose the two outer anchors ─────────────
+      if (multiSelection.size > 1 && multiSelMin >= 0) {
+        const xs = timeToX(regions[multiSelMin].start, W);
+        const xe = timeToX(regions[multiSelMax].end, W);
+        if (Math.abs(x - xs) < ANCHOR_GRAB_PX || Math.abs(x - xe) < ANCHOR_GRAB_PX) {
+          pushHistory();
+          // Snapshot original positions for proportional scaling
+          compoundDragOrigRegions = regions
+            .slice(multiSelMin, multiSelMax + 1)
+            .map(r => ({ start: r.start, end: r.end }));
+          compoundDragOrigStart = regions[multiSelMin].start;
+          compoundDragOrigEnd = regions[multiSelMax].end;
+          dragType = Math.abs(x - xs) < ANCHOR_GRAB_PX ? 'anchor-start' : 'anchor-end';
+          dragRegIdx = dragType === 'anchor-start' ? multiSelMin : multiSelMax;
+          e.preventDefault(); return;
+        }
+        // Clicked away from compound anchors — clear selection, fall through to normal handling
+        if (!splitMode) { clearMultiSelection(); renderSentenceList(); draw(); }
+      }
+
+      // ── Normal single-anchor detection ────────────────────────────────────────
+      for (let i = 0; i < regions.length; i++) {
+        const xs = timeToX(regions[i].start, W);
+        const xe = timeToX(regions[i].end, W);
+        if (Math.abs(x - xs) < ANCHOR_GRAB_PX) {
+          pushHistory(); // capture before-drag state
+          dragType = 'anchor-start'; dragRegIdx = i; e.preventDefault(); return;
+        }
+        if (Math.abs(x - xe) < ANCHOR_GRAB_PX) {
+          pushHistory();
+          dragType = 'anchor-end'; dragRegIdx = i; e.preventDefault(); return;
+        }
+      }
+
+      // Split mode
+      if (splitMode) {
+        for (let i = 0; i < regions.length; i++) {
+          if (t >= regions[i].start && t <= regions[i].end) {
+            pushHistory();
+            const old = regions[i];
+            regions.splice(i, 1, { start: old.start, end: t }, { start: t, end: old.end });
+            scheduleAutosave();
+            updateInfoBar(); renderSentenceList(); draw();
+            return;
+          }
+        }
+        return;
+      }
+
+      // Pan
+      dragType = 'pan';
+      dragStartX = e.clientX;
+      panStartViewStart = viewStart;
+      panStartViewEnd = viewEnd;
+      waveWrap.style.cursor = 'grabbing';
+      e.preventDefault();
+    });
+
+    waveWrap.addEventListener('mousemove', e => {
+      if (!audioBuffer) return;
+      const rect = waveWrap.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const W = rect.width;
+
+      // Track horizontal direction for directional snap
+      const dragDirX = x > lastMouseX ? 1 : x < lastMouseX ? -1 : 0;
+      lastMouseX = x;
+
+      // Hover tooltip
+      const t = xToTime(x, W);
+      if (t >= 0 && t <= audioBuffer.duration) {
+        waveHover.style.display = 'block';
+        waveHover.style.left = x + 'px';
+        waveHoverTime.textContent = fmtTime(t);
+        waveHoverTime.style.left = (x + 8) + 'px';
+      } else {
+        waveHover.style.display = 'none';
+      }
+
+      // Cursor
+      if (!dragType) {
+        if (travelMode) {
+          waveWrap.style.cursor = 'crosshair';
+        } else {
+          let nearAnchor = false;
+          if (multiSelection.size > 1 && multiSelMin >= 0) {
+            const xs = timeToX(regions[multiSelMin].start, W);
+            const xe = timeToX(regions[multiSelMax].end, W);
+            nearAnchor = Math.abs(x - xs) < ANCHOR_GRAB_PX || Math.abs(x - xe) < ANCHOR_GRAB_PX;
+          } else {
+            for (let i = 0; i < regions.length; i++) {
+              const xs = timeToX(regions[i].start, W);
+              const xe = timeToX(regions[i].end, W);
+              if (Math.abs(x - xs) < ANCHOR_GRAB_PX || Math.abs(x - xe) < ANCHOR_GRAB_PX) {
+                nearAnchor = true; break;
+              }
+            }
+          }
+          waveWrap.style.cursor = nearAnchor ? 'col-resize' : (splitMode ? 'crosshair' : 'grab');
+        }
+      }
+
+      // ── Travel mode: update preview on every move (runs even without dragType) ─
+      if (travelMode) {
+        const src = regions[travelSourceIdx];
+        const clipDur = src.end - src.start;
+        const PAD = 0.008;
+        const BLOB_ATTRACTION = 0.5; // seconds — if within this distance of a blob, snap to it
+
+        // Check whether cursor is on or very near a raw blob
+        const blob = nearestRawBlob(t);
+        const blobDist = blob
+          ? Math.min(Math.abs(t - blob.start), Math.abs(t - blob.end),
+            t >= blob.start && t <= blob.end ? 0 : Infinity)
+          : Infinity;
+        const onBlob = blob && (t >= blob.start && t <= blob.end || blobDist < BLOB_ATTRACTION);
+
+        let newStart, newEnd;
+        if (onBlob) {
+          // Wrap tightly around the blob
+          newStart = blob.start + PAD;
+          newEnd = blob.end - PAD;
+        } else {
+          // Free placement — cursor is the centre of the clip
+          newStart = t - clipDur / 2;
+          newEnd = t + clipDur / 2;
+          // Clamp to audio bounds
+          if (newStart < 0) { newEnd -= newStart; newStart = 0; }
+          if (newEnd > audioBuffer.duration) { newStart -= (newEnd - audioBuffer.duration); newEnd = audioBuffer.duration; newStart = Math.max(0, newStart); }
+        }
+
+        // Check overlap with every other region (source excluded)
+        const overlaps = regions.some((r, i) =>
+          i !== travelSourceIdx && newStart < r.end && newEnd > r.start
+        );
+        travelPreview = overlaps ? null : { start: newStart, end: newEnd, snapped: onBlob };
+
+        draw(); return;
+      }
+
+      if (!dragType) return;
+
+      if (dragType === 'pan') {
+        const dx = e.clientX - dragStartX;
+        const secPerPx = (panStartViewEnd - panStartViewStart) / W;
+        const dt = -dx * secPerPx;
+        const range = panStartViewEnd - panStartViewStart;
+        let ns = Math.max(0, Math.min(audioBuffer.duration - range, panStartViewStart + dt));
+        viewStart = ns; viewEnd = ns + range;
+        draw(); updateScrollbar(); return;
+      }
+
+      // Anchor drag — apply directional snap if Shift held
+      let rawT = Math.max(0, Math.min(audioBuffer.duration, xToTime(x, W)));
+      let newT = snapEnabled ? snapToNearestEdge(rawT, dragDirX) : rawT;
+
+      if (multiSelection.size > 1 && multiSelMin >= 0 && compoundDragOrigRegions.length) {
+        // ── Compound proportional scale ────────────────────────────────────────
+        // One anchor is fixed, the other moves. Every start/end in the selection
+        // remaps linearly within the new span.
+        const origStart = compoundDragOrigStart;
+        const origEnd = compoundDragOrigEnd;
+        const origSpan = origEnd - origStart;
+        const selSize = multiSelMax - multiSelMin + 1;
+        const MIN_SPAN = selSize * 0.01; // 10ms per clip minimum
+
+        let newStart = origStart;
+        let newEnd = origEnd;
+
+        if (dragType === 'anchor-start') {
+          const minT = multiSelMin > 0 ? regions[multiSelMin - 1].end + 0.005 : 0;
+          newStart = Math.max(minT, Math.min(origEnd - MIN_SPAN, newT));
+        } else {
+          const maxT = multiSelMax < regions.length - 1
+            ? regions[multiSelMax + 1].start - 0.005
+            : audioBuffer.duration;
+          newEnd = Math.min(maxT, Math.max(origStart + MIN_SPAN, newT));
+        }
+
+        const newSpan = newEnd - newStart;
+        const scale = origSpan > 0 ? newSpan / origSpan : 1;
+
+        for (let i = multiSelMin; i <= multiSelMax; i++) {
+          const orig = compoundDragOrigRegions[i - multiSelMin];
+          regions[i].start = newStart + (orig.start - origStart) * scale;
+          regions[i].end = newStart + (orig.end - origStart) * scale;
+        }
+
+      } else {
+        // ── Normal single anchor drag ──────────────────────────────────────────
+        const r = regions[dragRegIdx];
+        if (dragType === 'anchor-start') {
+          const minT = dragRegIdx > 0 ? regions[dragRegIdx - 1].end + 0.005 : 0;
+          r.start = Math.max(minT, Math.min(r.end - 0.01, newT));
+        } else if (dragType === 'anchor-end') {
+          const maxT = dragRegIdx < regions.length - 1
+            ? regions[dragRegIdx + 1].start - 0.005
+            : audioBuffer.duration;
+          r.end = Math.min(maxT, Math.max(r.start + 0.01, newT));
+        }
+      }
+
+      draw();
+      updateSentenceTimesInList();
+      updateSidePanel();
+    });
+
+    waveWrap.addEventListener('mouseup', e => {
+      if (dragType === 'pan' && Math.abs(e.clientX - dragStartX) < 3) {
+        // Click — select region
+        const rect = waveWrap.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const t = xToTime(x, rect.width);
+        for (let i = 0; i < regions.length; i++) {
+          if (t >= regions[i].start && t <= regions[i].end) {
+            selectedIdx = i;
+            draw(); highlightSentence(i); updateSidePanel(); break;
+          }
+        }
+      } else if (dragType === 'anchor-start' || dragType === 'anchor-end') {
+        // Commit anchor drag → autosave (history was already pushed on mousedown)
+        scheduleAutosave();
+      }
+      dragType = null;
+      waveWrap.style.cursor = splitMode ? 'crosshair' : 'grab';
+    });
+
+    waveWrap.addEventListener('mouseleave', () => { waveHover.style.display = 'none'; });
+
+    waveWrap.addEventListener('dblclick', e => {
+      if (!audioBuffer) return;
+      const rect = waveWrap.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const t = xToTime(x, rect.width);
+      for (let i = 0; i < regions.length; i++) {
+        if (t >= regions[i].start && t <= regions[i].end) {
+          selectedIdx = i;
+          playRegion(i); highlightSentence(i); updateSidePanel(); draw(); break;
+        }
+      }
+    });
+
+    // ===== ZOOM =====
+    waveWrap.addEventListener('wheel', e => {
+      if (!audioBuffer) return;
+      e.preventDefault();
+      const rect = waveWrap.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const W = rect.width;
+      const t = xToTime(x, W);
+      const factor = e.deltaY > 0 ? 1.2 : 1 / 1.2;
+      const range = Math.max(0.05, Math.min(audioBuffer.duration, (viewEnd - viewStart) * factor));
+      const ratio = (t - viewStart) / (viewEnd - viewStart);
+      viewStart = t - ratio * range;
+      viewEnd = viewStart + range;
+      if (viewStart < 0) { viewEnd -= viewStart; viewStart = 0; }
+      if (viewEnd > audioBuffer.duration) {
+        viewStart -= (viewEnd - audioBuffer.duration);
+        viewEnd = audioBuffer.duration;
+        viewStart = Math.max(0, viewStart);
+      }
+      draw(); updateScrollbar();
+    }, { passive: false });
+
+    document.getElementById('zoomInBtn').addEventListener('click', () => zoom(0.6));
+    document.getElementById('zoomOutBtn').addEventListener('click', () => zoom(1.6));
+    document.getElementById('zoomFitBtn').addEventListener('click', () => {
+      if (!audioBuffer) return;
+      viewStart = 0; viewEnd = audioBuffer.duration;
+      draw(); updateScrollbar();
+    });
+
+    function zoom(factor) {
+      if (!audioBuffer) return;
+      const mid = (viewStart + viewEnd) / 2;
+      const range = Math.max(0.05, Math.min(audioBuffer.duration, (viewEnd - viewStart) * factor));
+      viewStart = Math.max(0, mid - range / 2);
+      viewEnd = Math.min(audioBuffer.duration, viewStart + range);
+      draw(); updateScrollbar();
     }
-  }
-  
-  return new Uint8Array(buffer);
-}
 
-// ===== SIMPLE ZIP (STORE, no compression) =====
-class SimpleZip {
-  constructor() { this.files = []; }
-  
-  addFile(name, data) {
-    this.files.push({ name: new TextEncoder().encode(name), data, crc: crc32(data) });
-  }
-  
-  generate() {
-    const parts = [];
-    const centralDir = [];
-    let offset = 0;
-    
-    for (const f of this.files) {
-      // Local file header
-      const lh = new ArrayBuffer(30 + f.name.length);
-      const lv = new DataView(lh);
-      lv.setUint32(0, 0x04034b50, true); // sig
-      lv.setUint16(4, 20, true); // version
-      lv.setUint16(6, 0, true); // flags
-      lv.setUint16(8, 0, true); // compression: store
-      lv.setUint16(10, 0, true); // mod time
-      lv.setUint16(12, 0, true); // mod date
-      lv.setUint32(14, f.crc, true);
-      lv.setUint32(18, f.data.length, true); // compressed
-      lv.setUint32(22, f.data.length, true); // uncompressed
-      lv.setUint16(26, f.name.length, true);
-      lv.setUint16(28, 0, true); // extra
-      new Uint8Array(lh).set(f.name, 30);
-      
-      parts.push(new Uint8Array(lh));
-      parts.push(f.data);
-      
-      // Central dir entry
-      const cd = new ArrayBuffer(46 + f.name.length);
-      const cv = new DataView(cd);
-      cv.setUint32(0, 0x02014b50, true);
-      cv.setUint16(4, 20, true);
-      cv.setUint16(6, 20, true);
-      cv.setUint16(8, 0, true);
-      cv.setUint16(10, 0, true);
-      cv.setUint16(12, 0, true);
-      cv.setUint16(14, 0, true);
-      cv.setUint32(16, f.crc, true);
-      cv.setUint32(20, f.data.length, true);
-      cv.setUint32(24, f.data.length, true);
-      cv.setUint16(28, f.name.length, true);
-      cv.setUint16(30, 0, true);
-      cv.setUint16(32, 0, true);
-      cv.setUint16(34, 0, true);
-      cv.setUint16(36, 0, true);
-      cv.setUint32(38, 0, true);
-      cv.setUint32(42, offset, true);
-      new Uint8Array(cd).set(f.name, 46);
-      centralDir.push(new Uint8Array(cd));
-      
-      offset += 30 + f.name.length + f.data.length;
+    // ===== TOOLBAR ACTIONS =====
+    const splitModeBtn = document.getElementById('splitModeBtn');
+    splitModeBtn.addEventListener('click', () => {
+      splitMode = !splitMode;
+      splitModeBtn.classList.toggle('active', splitMode);
+      waveWrap.style.cursor = splitMode ? 'crosshair' : 'grab';
+    });
+
+    document.getElementById('mergeBtn').addEventListener('click', () => {
+      if (selectedIdx < 0 || selectedIdx >= regions.length - 1) return;
+      pushHistory();
+      regions[selectedIdx].end = regions[selectedIdx + 1].end;
+      regions.splice(selectedIdx + 1, 1);
+      scheduleAutosave();
+      updateInfoBar(); renderSentenceList(); draw();
+    });
+
+    document.getElementById('thresholdSlider').addEventListener('input', e => {
+      document.getElementById('thresholdVal').textContent = e.target.value;
+    });
+
+    document.getElementById('redetectBtn').addEventListener('click', () => {
+      if (!monoData) return;
+      pushHistory();
+      const thresh = parseFloat(document.getElementById('thresholdSlider').value);
+      regions = detectSpeechRegions(monoData, audioBuffer.sampleRate, thresh, sentences);
+      selectedIdx = Math.min(Math.max(0, selectedIdx), regions.length - 1);
+      clearMultiSelection(); updateMultiSelBounds();
+      scheduleAutosave();
+      updateInfoBar(); renderSentenceList(); draw();
+    });
+
+    // Undo / Redo buttons
+    document.getElementById('undoBtn').addEventListener('click', doUndo);
+    document.getElementById('redoBtn').addEventListener('click', doRedo);
+
+    function doUndo() {
+      if (!undoStack.length) return;
+      redoStack.push(regions.map(r => ({ start: r.start, end: r.end })));
+      applyHistory(undoStack.pop());
+      showToast('↩ Undo');
     }
-    
-    const cdOffset = offset;
-    let cdSize = 0;
-    for (const cd of centralDir) { parts.push(cd); cdSize += cd.length; }
-    
-    // EOCD
-    const eocd = new ArrayBuffer(22);
-    const ev = new DataView(eocd);
-    ev.setUint32(0, 0x06054b50, true);
-    ev.setUint16(4, 0, true);
-    ev.setUint16(6, 0, true);
-    ev.setUint16(8, this.files.length, true);
-    ev.setUint16(10, this.files.length, true);
-    ev.setUint32(12, cdSize, true);
-    ev.setUint32(16, cdOffset, true);
-    ev.setUint16(20, 0, true);
-    parts.push(new Uint8Array(eocd));
-    
-    return new Blob(parts, { type: 'application/zip' });
-  }
-}
 
-function crc32(data) {
-  let crc = 0xFFFFFFFF;
-  for (let i = 0; i < data.length; i++) {
-    crc ^= data[i];
-    for (let j = 0; j < 8; j++) crc = (crc >>> 1) ^ (crc & 1 ? 0xEDB88320 : 0);
-  }
-  return (crc ^ 0xFFFFFFFF) >>> 0;
-}
-
-// ===== KEYBOARD =====
-document.addEventListener('keydown', e => {
-  if (!audioBuffer) return;
-  if (e.key === ' ') {
-    e.preventDefault();
-    if (playingSource) stopPlayback();
-    else if (selectedIdx >= 0) playRegion(selectedIdx);
-  }
-  if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
-    e.preventDefault();
-    if (selectedIdx < regions.length - 1) {
-      selectedIdx++;
-      draw(); highlightSentence(selectedIdx); updateSidePanel();
+    function doRedo() {
+      if (!redoStack.length) return;
+      undoStack.push(regions.map(r => ({ start: r.start, end: r.end })));
+      applyHistory(redoStack.pop());
+      showToast('↪ Redo');
     }
-  }
-  if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
-    e.preventDefault();
-    if (selectedIdx > 0) {
-      selectedIdx--;
-      draw(); highlightSentence(selectedIdx); updateSidePanel();
-    }
-  }
-});
 
-// ===== INIT =====
-resizeCanvas();
-</script>
+    // ===== PLAYBACK =====
+    function playRegion(idx) {
+      stopPlayback();
+      if (idx < 0 || idx >= regions.length || !audioBuffer) return;
+      const r = regions[idx];
+      playingSource = audioCtx.createBufferSource();
+      playingSource.buffer = audioBuffer;
+      playingSource.connect(audioCtx.destination);
+      playingSource.start(0, r.start, r.end - r.start);
+      playingIdx = idx;
+      draw(); updatePlayingInList(idx);
+      playingSource.onended = () => {
+        playingIdx = -1; playingSource = null;
+        draw(); updatePlayingInList(-1);
+      };
+    }
+
+    function stopPlayback() {
+      if (playingSource) { try { playingSource.stop(); } catch (e) { } playingSource = null; }
+      playingIdx = -1;
+      draw(); updatePlayingInList(-1);
+    }
+
+    document.getElementById('playAllBtn').addEventListener('click', () => {
+      if (!audioBuffer) return;
+      playRegion(0); playChain(0);
+    });
+
+    function playChain(idx) {
+      if (!playingSource) return;
+      playingSource.onended = () => {
+        if (idx + 1 < regions.length) { playRegion(idx + 1); playChain(idx + 1); }
+        else { playingIdx = -1; playingSource = null; draw(); updatePlayingInList(-1); }
+      };
+    }
+
+    document.getElementById('stopBtn').addEventListener('click', stopPlayback);
+
+    // ===== SENTENCE LIST =====
+    function renderSentenceList() {
+      const n = Math.max(sentences.length, regions.length);
+      let html = '';
+      for (let i = 0; i < n; i++) {
+        const s = sentences[i];
+        const r = regions[i];
+        const id = s ? s.id : `region_${i + 1}`;
+        const txt = s ? s.text : '(no sentence)';
+        const tStr = r ? `${r.start.toFixed(2)}–${r.end.toFixed(2)}` : '—';
+        const isSel = i === selectedIdx;
+        const isMulti = multiSelection.has(i);
+        const cls = [isSel ? 'active' : '', isMulti ? 'multi-sel' : ''].filter(Boolean).join(' ');
+        html += `<div class="row${cls ? ' ' + cls : ''}" data-idx="${i}">
+          <input type="checkbox" class="chk" data-chk="${i}"${isMulti ? ' checked' : ''}>
+          <div class="play-btn" data-play="${i}">▶</div>
+          <div class="idx">${i + 1}</div>
+          <div class="sid">${id}</div>
+          <div class="stxt" title="${txt}">${txt}</div>
+          <div class="stime">${tStr}</div>
+        </div>`;
+      }
+      sentenceList.innerHTML = html;
+
+      sentenceList.onclick = e => {
+        // ── Checkbox click: extend/shrink contiguous multi-selection ────────────
+        const chk = e.target.closest('[data-chk]');
+        if (chk) {
+          e.stopPropagation();
+          const idx = parseInt(chk.dataset.chk);
+
+          if (multiSelection.size === 0) {
+            // Start a fresh selection
+            multiSelection.add(idx);
+          } else if (multiSelection.has(idx)) {
+            // Deselect: only allowed at the boundaries to keep contiguity
+            if (idx === multiSelMin || idx === multiSelMax) {
+              multiSelection.delete(idx);
+            } else {
+              // Middle of range — clear everything (can't create a gap)
+              clearMultiSelection();
+            }
+          } else {
+            // Extend range to include idx, filling all in between
+            const newMin = Math.min(multiSelMin, idx);
+            const newMax = Math.max(multiSelMax, idx);
+            multiSelection.clear();
+            for (let i = newMin; i <= newMax; i++) multiSelection.add(i);
+          }
+
+          updateMultiSelBounds();
+          // Single item "selected" is not a compound — keep as single
+          if (multiSelection.size === 1) {
+            selectedIdx = multiSelMin;
+          }
+          renderSentenceList(); draw(); updateSidePanel();
+          return;
+        }
+
+        // ── Play button ──────────────────────────────────────────────────────────
+        const playBtn = e.target.closest('[data-play]');
+        if (playBtn) { playRegion(parseInt(playBtn.dataset.play)); return; }
+
+        // ── Row click: clear multi-select, set single selection ──────────────────
+        const row = e.target.closest('[data-idx]');
+        if (row) {
+          const idx = parseInt(row.dataset.idx);
+          clearMultiSelection();
+          updateMultiSelBounds();
+          selectedIdx = idx;
+          draw(); highlightSentence(idx); updateSidePanel();
+          if (regions[idx]) {
+            const r = regions[idx];
+            const range = viewEnd - viewStart;
+            const mid = (r.start + r.end) / 2;
+            if (r.start < viewStart || r.end > viewEnd) {
+              viewStart = Math.max(0, mid - range / 2);
+              viewEnd = viewStart + range;
+              if (viewEnd > audioBuffer.duration) {
+                viewEnd = audioBuffer.duration;
+                viewStart = Math.max(0, viewEnd - range);
+              }
+              draw(); updateScrollbar();
+            }
+          }
+        }
+      };
+      updateSummary();
+    }
+
+    function highlightSentence(idx) {
+      sentenceList.querySelectorAll('.row').forEach((r, i) => r.classList.toggle('active', i === idx));
+      const row = sentenceList.querySelector(`[data-idx="${idx}"]`);
+      if (row) row.scrollIntoView({ block: 'nearest' });
+    }
+
+    function updatePlayingInList(idx) {
+      sentenceList.querySelectorAll('.row').forEach((r, i) => r.classList.toggle('playing', i === idx));
+    }
+
+    function updateSentenceTimesInList() {
+      sentenceList.querySelectorAll('.stime').forEach((el, i) => {
+        if (regions[i]) el.textContent = `${regions[i].start.toFixed(2)}–${regions[i].end.toFixed(2)}`;
+      });
+    }
+
+    function updateSidePanel() {
+      if (selectedIdx >= 0 && selectedIdx < regions.length) {
+        const r = regions[selectedIdx];
+        const s = sentences[selectedIdx];
+        document.getElementById('selId').textContent = s ? s.id : `region_${selectedIdx + 1}`;
+        document.getElementById('selStart').textContent = r.start.toFixed(3) + 's';
+        document.getElementById('selEnd').textContent = r.end.toFixed(3) + 's';
+        document.getElementById('selDur').textContent = (r.end - r.start).toFixed(3) + 's';
+      }
+      updateSummary();
+    }
+
+    function updateSummary() {
+      document.getElementById('sumRegions').textContent = regions.length;
+      document.getElementById('sumSentences').textContent = sentences.length;
+      document.getElementById('sumDuration').textContent = audioBuffer ? fmtTime(audioBuffer.duration) : '—';
+    }
+
+    // ===== KEYBOARD =====
+    document.addEventListener('keydown', e => {
+      // Shift → enable snap
+      if (e.key === 'Shift' && !snapEnabled) { snapEnabled = true; draw(); }
+
+      if (!audioBuffer) return;
+      if (e.target.tagName === 'INPUT') return;
+
+      // Escape → cancel travel mode
+      if (e.key === 'Escape' && travelMode) {
+        travelMode = false; travelPreview = null;
+        waveWrap.style.cursor = 'grab';
+        draw(); return;
+      }
+
+      // Tab → enter travel mode for selected clip
+      if (e.key === 'Tab') {
+        e.preventDefault();
+        if (!travelMode && selectedIdx >= 0 && selectedIdx < regions.length) {
+          travelMode = true;
+          travelSourceIdx = selectedIdx;
+          travelPreview = null;
+          waveWrap.style.cursor = 'crosshair';
+          showToast('✈ Travel mode — hover to preview, click to place, Esc to cancel');
+          draw();
+        }
+        return;
+      }
+
+      // Undo: Ctrl+Z (without Shift)
+      if (e.ctrlKey && !e.shiftKey && e.key === 'z') {
+        e.preventDefault(); doUndo(); return;
+      }
+
+      // Redo: Ctrl+Shift+Z
+      if (e.ctrlKey && e.shiftKey && e.key === 'Z') {
+        e.preventDefault(); doRedo(); return;
+      }
+
+      if (e.key === ' ') {
+        e.preventDefault();
+        if (playingSource) stopPlayback();
+        else if (selectedIdx >= 0) playRegion(selectedIdx);
+      }
+      if (e.key === 'ArrowDown' || e.key === 'ArrowRight') {
+        e.preventDefault();
+        if (selectedIdx < regions.length - 1) {
+          selectedIdx++;
+          draw(); highlightSentence(selectedIdx); updateSidePanel();
+        }
+      }
+      if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') {
+        e.preventDefault();
+        if (selectedIdx > 0) {
+          selectedIdx--;
+          draw(); highlightSentence(selectedIdx); updateSidePanel();
+        }
+      }
+
+      // F → focus & zoom on selected region
+      if (e.key === 'f' || e.key === 'F') {
+        e.preventDefault();
+        if (selectedIdx >= 0 && selectedIdx < regions.length) {
+          const r = regions[selectedIdx];
+          const dur = r.end - r.start;
+          // Show the clip at ~20% of the viewport width — generous padding on each side
+          const pad = dur * 2.5;
+          viewStart = Math.max(0, r.start - pad);
+          viewEnd = Math.min(audioBuffer.duration, r.end + pad);
+          // Ensure a sensible minimum range so very short clips don't over-zoom
+          const MIN_VIEW = 0.5;
+          if (viewEnd - viewStart < MIN_VIEW) {
+            const mid = (r.start + r.end) / 2;
+            viewStart = Math.max(0, mid - MIN_VIEW / 2);
+            viewEnd = Math.min(audioBuffer.duration, mid + MIN_VIEW / 2);
+          }
+          draw(); updateScrollbar(); highlightSentence(selectedIdx);
+        }
+      }
+    });
+
+    document.addEventListener('keyup', e => {
+      if (e.key === 'Shift' && snapEnabled) {
+        snapEnabled = false;
+        draw();
+      }
+    });
+
+    // ===== EXPORT =====
+    document.getElementById('exportBtn').addEventListener('click', async () => {
+      if (!audioBuffer || !regions.length) return;
+      const status = document.getElementById('exportStatus');
+      const btn = document.getElementById('exportBtn');
+      btn.disabled = true;
+      status.textContent = 'Encoding WAV files…';
+      await new Promise(r => setTimeout(r, 50));
+
+      try {
+        const zip = new SimpleZip();
+        const prefix = sectionInput.value.trim();
+        const PAD = 0.05;
+
+        for (let i = 0; i < regions.length; i++) {
+          const r = regions[i];
+          const name = i < sentences.length ? sentences[i].id : `${prefix}_extra_${i + 1}`;
+          status.textContent = `Encoding ${i + 1}/${regions.length}: ${name}.wav`;
+          await new Promise(r => setTimeout(r, 10));
+          const minStart = i > 0 ? (regions[i - 1].end + r.start) / 2 : 0;
+          const maxEnd = i < regions.length - 1 ? (r.end + regions[i + 1].start) / 2 : audioBuffer.duration;
+          zip.addFile(`${prefix}/${name}.wav`, encodeWav(audioBuffer, Math.max(minStart, r.start - PAD), Math.min(maxEnd, r.end + PAD)));
+        }
+
+        status.textContent = 'Creating ZIP…';
+        await new Promise(r => setTimeout(r, 50));
+        const blob = zip.generate();
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url; a.download = `${prefix}_split.zip`; a.click();
+        URL.revokeObjectURL(url);
+        status.textContent = `✓ Exported ${regions.length} files`;
+      } catch (e) {
+        status.textContent = 'Error: ' + e.message;
+        console.error(e);
+      }
+      btn.disabled = false;
+    });
+
+    function syncClearSaveBtn() {
+      const btn = document.getElementById('clearSaveBtn');
+      if (!audioBuffer) { btn.classList.add('hidden'); return; }
+      btn.classList.toggle('hidden', localStorage.getItem(getStorageKey()) === null);
+    }
+    document.getElementById('clearSaveBtn').addEventListener('click', () => {
+      if (!audioBuffer) return;
+      try { localStorage.removeItem(getStorageKey()); } catch (e) { console.warn(e); }
+      if (autosaveTimer) { clearTimeout(autosaveTimer); autosaveTimer = null; }
+
+      const thresh = parseFloat(document.getElementById('thresholdSlider').value);
+      regions = detectSpeechRegions(monoData, audioBuffer.sampleRate, thresh, sentences);
+      selectedIdx = 0;
+      undoStack = []; redoStack = [];
+      clearMultiSelection(); updateMultiSelBounds();
+      syncHistoryButtons(); syncClearSaveBtn();
+      updateInfoBar(); renderSentenceList(); draw(); updateSidePanel();
+      showToast('🗑 Save cleared — re-detected from scratch');
+    });
+
+    // ===== WAV ENCODER =====
+    function encodeWav(buf, startSec, endSec) {
+      const sr = buf.sampleRate, nc = buf.numberOfChannels;
+      const ss = Math.max(0, Math.floor(startSec * sr));
+      const se = Math.min(buf.length, Math.ceil(endSec * sr));
+      const numSamples = se - ss;
+      const channels = [];
+      for (let c = 0; c < nc; c++) channels.push(buf.getChannelData(c));
+      const dataLen = numSamples * nc * 2;
+      const buffer = new ArrayBuffer(44 + dataLen);
+      const v = new DataView(buffer);
+      const writeStr = (off, s) => { for (let i = 0; i < s.length; i++) v.setUint8(off + i, s.charCodeAt(i)); };
+      writeStr(0, 'RIFF'); v.setUint32(4, 36 + dataLen, true); writeStr(8, 'WAVE');
+      writeStr(12, 'fmt '); v.setUint32(16, 16, true); v.setUint16(20, 1, true);
+      v.setUint16(22, nc, true); v.setUint32(24, sr, true);
+      v.setUint32(28, sr * nc * 2, true); v.setUint16(32, nc * 2, true); v.setUint16(34, 16, true);
+      writeStr(36, 'data'); v.setUint32(40, dataLen, true);
+      let off = 44;
+      for (let i = ss; i < se; i++) {
+        for (let c = 0; c < nc; c++) {
+          const s = Math.max(-1, Math.min(1, channels[c][i]));
+          v.setInt16(off, s < 0 ? s * 0x8000 : s * 0x7FFF, true); off += 2;
+        }
+      }
+      return new Uint8Array(buffer);
+    }
+
+    // ===== SIMPLE ZIP (STORE) =====
+    class SimpleZip {
+      constructor() { this.files = []; }
+      addFile(name, data) {
+        this.files.push({ name: new TextEncoder().encode(name), data, crc: crc32(data) });
+      }
+      generate() {
+        const parts = [], centralDir = [];
+        let offset = 0;
+        for (const f of this.files) {
+          const lh = new ArrayBuffer(30 + f.name.length);
+          const lv = new DataView(lh);
+          lv.setUint32(0, 0x04034b50, true); lv.setUint16(4, 20, true);
+          lv.setUint16(6, 0, true); lv.setUint16(8, 0, true);
+          lv.setUint16(10, 0, true); lv.setUint16(12, 0, true);
+          lv.setUint32(14, f.crc, true); lv.setUint32(18, f.data.length, true);
+          lv.setUint32(22, f.data.length, true); lv.setUint16(26, f.name.length, true);
+          lv.setUint16(28, 0, true); new Uint8Array(lh).set(f.name, 30);
+          parts.push(new Uint8Array(lh)); parts.push(f.data);
+          const cd = new ArrayBuffer(46 + f.name.length);
+          const cv = new DataView(cd);
+          cv.setUint32(0, 0x02014b50, true); cv.setUint16(4, 20, true); cv.setUint16(6, 20, true);
+          cv.setUint16(8, 0, true); cv.setUint16(10, 0, true); cv.setUint16(12, 0, true);
+          cv.setUint16(14, 0, true); cv.setUint32(16, f.crc, true);
+          cv.setUint32(20, f.data.length, true); cv.setUint32(24, f.data.length, true);
+          cv.setUint16(28, f.name.length, true); cv.setUint16(30, 0, true);
+          cv.setUint16(32, 0, true); cv.setUint16(34, 0, true); cv.setUint16(36, 0, true);
+          cv.setUint32(38, 0, true); cv.setUint32(42, offset, true);
+          new Uint8Array(cd).set(f.name, 46); centralDir.push(new Uint8Array(cd));
+          offset += 30 + f.name.length + f.data.length;
+        }
+        const cdOffset = offset;
+        let cdSize = 0;
+        for (const cd of centralDir) { parts.push(cd); cdSize += cd.length; }
+        const eocd = new ArrayBuffer(22), ev = new DataView(eocd);
+        ev.setUint32(0, 0x06054b50, true); ev.setUint16(4, 0, true); ev.setUint16(6, 0, true);
+        ev.setUint16(8, this.files.length, true); ev.setUint16(10, this.files.length, true);
+        ev.setUint32(12, cdSize, true); ev.setUint32(16, cdOffset, true); ev.setUint16(20, 0, true);
+        parts.push(new Uint8Array(eocd));
+        return new Blob(parts, { type: 'application/zip' });
+      }
+    }
+
+    function crc32(data) {
+      let crc = 0xFFFFFFFF;
+      for (let i = 0; i < data.length; i++) {
+        crc ^= data[i];
+        for (let j = 0; j < 8; j++) crc = (crc >>> 1) ^ (crc & 1 ? 0xEDB88320 : 0);
+      }
+      return (crc ^ 0xFFFFFFFF) >>> 0;
+    }
+
+    // ===== INIT =====
+    resizeCanvas();
+    syncHistoryButtons();
+  </script>
 </body>
+
 </html>
