@@ -1,4 +1,4 @@
-\documentclass[11pt]{article}
+\documentclass[10pt,twocolumn]{article}
 
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
@@ -14,43 +14,69 @@
 \usepackage{hyperref}
 \usepackage{url}
 \usepackage[numbers]{natbib}
+\usepackage[top=1in, bottom=1in, left=0.75in, right=0.75in, columnsep=0.25in]{geometry}
 \usepackage{tipa}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{enumitem}
 
-\title{Tonal Fidelity in Yor\`ub\'a Text-to-Speech:\\A Comparative Study of StyleTTS\,2 and Fish Speech\\on Diacritized and Non-Diacritized Training Data}
+% Tighten float placement
+\setcounter{topnumber}{4}
+\setcounter{bottomnumber}{4}
+\setcounter{totalnumber}{6}
+\renewcommand{\topfraction}{0.95}
+\renewcommand{\bottomfraction}{0.95}
+\renewcommand{\textfraction}{0.05}
+\renewcommand{\floatpagefraction}{0.9}
+
+% Compact lists
+\setlist{nosep,leftmargin=*}
+
+\title{The Missing Marks: How Diacritic Accuracy Determines\\Tonal Fidelity in Yor\`ub\'a Speech Synthesis}
 
 \author{
-  Emmanuel Madehin\\
-  Independent Researcher\\
-  \texttt{https://github.com/tobimadehin/zeipo}\\
+  Emmanuel Madehin \\
+  Independent Researcher \\
+  \texttt{tobimadehin@gmail.com}
+  \and
+  Adeyeye Michael \\
+  Independent Researcher \\
+  \texttt{adeyeyemichael20@gmail.com}
 }
-
 \date{}
 
 \begin{document}
-\maketitle
 
-% ============================================================================
-% ABSTRACT
-% ============================================================================
-\begin{abstract}
-Current text-to-speech (TTS) systems for African languages exhibit significant
-degradation in tonal accuracy and prosodic naturalness. Yor\`ub\'a, a tonal
-language spoken by over 45 million people, relies on three lexical tones marked
-by diacritics that are frequently absent from existing speech datasets---a
-deficiency recently acknowledged in Google's WAXAL corpus. We present a
-systematic study comparing two modern TTS architectures---StyleTTS\,2 (style
-diffusion with adversarial SLM training) and Fish Speech S2 (dual
-autoregressive with LLM backbone)---across two training conditions: (1)~the
-WAXAL Yor\`ub\'a TTS partition with diacritics restored via automatic diacritic
-restoration (ADR) and expert verification, and (2)~a new 50{+}-hour, 10-speaker
-studio corpus with native diacritization and emotion-tagged prompts. We evaluate
-tonal fidelity via F0 RMSE, spectral quality via MCD, and perceived naturalness
-via MOS ratings from native Yor\`ub\'a speakers. Our results demonstrate that
-\textsc{[placeholder: key finding on diacritics impact]} and that
-\textsc{[placeholder: architecture comparison finding]}. We release the full
-dataset, training pipeline, and model checkpoints under permissive licenses to
-support reproducible research on low-resource tonal language TTS.
-\end{abstract}
+% ---- Single-column abstract page ----
+\twocolumn[
+  \maketitle
+  \begin{@twocolumnfalse}
+  \begin{abstract}
+  \noindent
+  Current text-to-speech (TTS) systems for African tonal languages exhibit
+  significant degradation in tonal accuracy and prosodic naturalness.
+  Yor\`ub\'a, spoken by over 45 million people, relies on three lexical
+  tones marked by diacritics that are frequently absent or incorrect in
+  existing speech datasets. We present a systematic study comparing two TTS
+  architectures---StyleTTS\,2 with explicit prosody modeling and Fish Speech
+  S2 with an LLM backbone---trained on a new 50{+}-hour, 10-speaker studio
+  corpus with native diacritization and emotion-tagged prompts. We further
+  compare multilingual (XPhoneBERT) and language-specific (Yor\`ub\'a
+  PL-BERT) text encoders to isolate the effect of language-specific
+  representations on tonal fidelity. An independent quality audit of
+  Google's WAXAL Yor\`ub\'a TTS partition reveals substantial
+  transcript--audio misalignment, precluding its use as training data in
+  its current form. We evaluate tonal fidelity via F0 RMSE, spectral
+  quality via MCD, and perceived naturalness via MOS ratings from native
+  Yor\`ub\'a speakers. Our results demonstrate that \textsc{[placeholder:
+  key finding on diacritics impact]} and that \textsc{[placeholder:
+  architecture/encoder comparison finding]}. We release the full dataset,
+  training pipeline, and model checkpoints under permissive licenses to
+  support reproducible research on low-resource tonal language TTS.
+  \end{abstract}
+  \vspace{1.5em}
+  \end{@twocolumnfalse}
+]
 
 % ============================================================================
 % 1. INTRODUCTION
@@ -58,49 +84,51 @@ support reproducible research on low-resource tonal language TTS.
 \section{Introduction}
 
 \subsection{The Low-Resource Tonal Challenge}
-While English and Mandarin benefit from datasets exceeding 50,000 hours, African
-languages remain critically underserved. Yor\`ub\'a, spoken by over 45 million
-people across West Africa and the diaspora, is a tonal language with three
-lexical tones: high (\textit{\'a}), mid (\textit{a}), and low
-(\textit{\`a}). These tones are semantically contrastive---\textit{ow\'o}
-(money) versus \textit{\`ow\`o} (respect) differ only in pitch contour. Standard
-TTS models trained on web-scraped or crowd-sourced data suffer from
-``tone-smoothing,'' where pitch contours are flattened, producing output that
-is intelligible but robotic or semantically incorrect.
+While English and Mandarin benefit from datasets exceeding 50,000 hours,
+African languages remain critically underserved. Yor\`ub\'a, spoken by
+over 45 million people across West Africa and the diaspora, is a tonal
+language with three lexical tones: high (\textit{\'a}), mid (\textit{a}),
+and low (\textit{\`a}). These tones are semantically
+contrastive---\textit{ow\'o} (money) versus \textit{\`ow\`o} (respect)
+differ only in pitch contour. Standard TTS models trained on web-scraped
+or crowd-sourced data suffer from ``tone-smoothing,'' where pitch contours
+are flattened, producing output that is intelligible but robotic or
+semantically incorrect.
 
 \subsection{The Diacritics Gap}
-Recent large-scale efforts to address African language speech technology have
-produced significant datasets. Google's WAXAL corpus~\citep{waxal2026},
-released in February 2026, provides over 11,000 hours of speech data across
-21 African languages including Yor\`ub\'a. However, the Yor\`ub\'a text
-transcriptions in WAXAL lack proper diacritical marks~\citep{tubosun2026waxal},
-which are essential for tonal disambiguation. Similarly, Meta's Massively
-Multilingual Speech (MMS) project~\citep{pratap2023mms} provides a Yor\`ub\'a
-VITS checkpoint but produces speech widely described as robotic, lacking the
-natural rhythm and tonal contours of native speakers.
+Recent large-scale efforts have produced significant African language
+speech datasets. Google's WAXAL corpus~\citep{waxal2026}, released in
+2026, provides speech data across 21 African languages including
+Yor\`ub\'a. However, our quality audit (Section~\ref{sec:waxal-audit})
+reveals that the Yor\`ub\'a partition suffers from substantial
+transcript--audio misalignment, excessive silence padding, and
+inconsistent segmentation, rendering it unsuitable for TTS training in its
+current form. The absence of diacritical marks was previously noted by
+T\'ub\d{\`o}s\'un~\citep{tubosun2026waxal}.
 
-The \`Ir\`oy\`inSpeech corpus~\citep{iroyinspeech2023} represents a more
-careful approach, curating approximately 23,000 text sentences under a
-CC-BY-4.0 license with 42 hours of recorded speech from 80 volunteers.
-However, at 5--6 hours per speaker, it remains limited for high-fidelity
-multi-speaker synthesis.
+Meta's MMS project~\citep{pratap2023mms} provides a Yor\`ub\'a VITS
+checkpoint, but the output is widely described as robotic, lacking natural
+tonal contours. The \`Ir\`oy\`inSpeech
+corpus~\citep{iroyinspeech2023} represents a more careful approach with
+42 hours from 80 volunteers, but at 5--6 hours per speaker it remains
+limited for high-fidelity multi-speaker synthesis.
 
 \subsection{Contributions}
 This paper makes the following contributions:
 \begin{enumerate}
-  \item A \textbf{diacritic restoration and verification pipeline} for
-  Yor\`ub\'a TTS data, combining automatic diacritic restoration
-  (ADR)~\citep{orife2018adr, orife2020improving} with expert linguistic review.
-  \item A \textbf{comparative evaluation} of two architecturally distinct TTS
-  systems---StyleTTS\,2~\citep{li2023styletts2} (style diffusion) and
-  Fish Speech S2~\citep{fishspeech2024} (LLM-based dual autoregressive)---on
-  Yor\`ub\'a speech, with particular attention to tonal fidelity.
-  \item A \textbf{new 50{+}-hour, 10-speaker Yor\`ub\'a speech corpus} with
-  full native diacritization, emotion-tagged prompts, and phonetically balanced
-  coverage, released under a permissive license.
+  \item A \textbf{new 50{+}-hour, 10-speaker Yor\`ub\'a speech corpus}
+  with full native diacritization, emotion-tagged prompts, and
+  phonetically balanced coverage, released under CC-BY-4.0.
+  \item A \textbf{comparative evaluation} of StyleTTS\,2~\citep{li2023styletts2}
+  and Fish Speech S2~\citep{fishspeech2024} on Yor\`ub\'a, with
+  particular attention to tonal fidelity.
+  \item A \textbf{comparison of multilingual versus language-specific text
+  encoders} (XPhoneBERT vs.\ a Yor\`ub\'a-trained PL-BERT) for tonal TTS.
+  \item A \textbf{quality audit of the WAXAL Yor\`ub\'a TTS partition}
+  documenting transcript--audio misalignment, segmentation issues, and
+  audio artifacts, with concrete remediation recommendations.
   \item Evidence that \textbf{diacritic accuracy in training text} is a
-  primary determinant of tonal fidelity in synthesized Yor\`ub\'a speech,
-  independent of model architecture.
+  primary determinant of tonal fidelity, independent of model architecture.
 \end{enumerate}
 
 % ============================================================================
@@ -109,303 +137,372 @@ This paper makes the following contributions:
 \section{Related Work}
 
 \subsection{TTS for African Languages}
-Meta's MMS~\citep{pratap2023mms} provides VITS-based TTS checkpoints for
-over 1,100 languages including Yor\`ub\'a, but the output quality for tonal
-languages is limited by the underlying VITS architecture's implicit prosody
-modeling and training data quality. The \`Ir\`oy\`inSpeech
-project~\citep{iroyinspeech2023} demonstrated that a high-fidelity,
-general-domain, single-speaker Yor\`ub\'a voice is achievable with as few as
-5 hours of speech, establishing an important baseline.
+Meta's MMS~\citep{pratap2023mms} provides VITS-based TTS for over 1,100
+languages including Yor\`ub\'a, but output quality for tonal languages is
+limited by VITS's implicit prosody modeling and training data quality.
+The \`Ir\`oy\`inSpeech project~\citep{iroyinspeech2023} demonstrated
+that a high-fidelity single-speaker Yor\`ub\'a voice is achievable with
+as few as 5 hours, establishing an important baseline.
 
 \subsection{Diacritic Restoration for Yor\`ub\'a}
 Orife~\citep{orife2018adr} framed automatic diacritic restoration (ADR)
-as a machine translation task, achieving diacritization error rates below
-5\% using attentive sequence-to-sequence models. Subsequent
-work~\citep{orife2020improving} expanded the training corpus beyond
-Biblical text to improve generalization. The \texttt{iranlowo} Python
-library provides pretrained ADR models for practical use. We employ this
-tool as a cross-checker against expert-diacritized text rather than as a
-primary diacritizer.
+as a machine translation task, achieving error rates below 5\%.
+Subsequent work~\citep{orife2020improving} expanded the training corpus
+to improve generalization. The \texttt{iranlowo} library provides
+pretrained ADR models. We use this tool as a cross-checker during corpus
+development rather than as a primary diacritizer.
 
 \subsection{Modern TTS Architectures}
 \textbf{StyleTTS\,2}~\citep{li2023styletts2} models speech style as a
 latent random variable via diffusion, using WavLM as an adversarial
-discriminator. It achieved human-level naturalness on English benchmarks
-(LJSpeech, VCTK). The architecture explicitly decouples content from
-prosody, making it theoretically well-suited for tonal languages where
-prosody carries lexical meaning.
+discriminator. It achieved human-level naturalness on English benchmarks.
+The architecture explicitly decouples content from prosody, making it
+theoretically well-suited for tonal languages where prosody carries
+lexical meaning.
 
 \textbf{Fish Speech}~\citep{fishspeech2024} uses a dual autoregressive
-architecture with an LLM backbone (Qwen3), trained on 10M{+} hours of
-multilingual audio. It supports inline emotion tags and multi-speaker
-generation. Its language list includes Yor\`ub\'a (\texttt{yo}), though the
-depth of Yor\`ub\'a representation in pretraining is unclear.
+architecture with an LLM backbone, trained on 10M{+} hours of
+multilingual audio. Its language list includes Yor\`ub\'a, though the
+depth of representation in pretraining is unclear. The model weights are
+released under CC-BY-NC-SA-4.0 (non-commercial).
 
 \textbf{XPhoneBERT}~\citep{xphonebert2023} provides multilingual
 phoneme-level BERT representations trained on 330M sentences across
-approximately 100 languages, designed as a drop-in text encoder for TTS
-systems. We use XPhoneBERT in place of the English-only PL-BERT for our
-StyleTTS\,2 experiments.
-
-\subsection{The WAXAL Corpus}
-Google's WAXAL~\citep{waxal2026} provides TTS data for 17 African
-languages with studio-quality, single-speaker recordings reading
-phonetically balanced scripts. The Yor\`ub\'a partition includes
-\textsc{[placeholder: exact hours and speaker count after inspection]}.
-The corpus is released under CC-BY-SA-4.0. As noted publicly by
-T\'ub\d{\`o}s\'un, the Yor\`ub\'a transcriptions lack diacritical marks,
-which ``will significantly degrade its performance for text-to-speech.''
+${\sim}$100 languages. \textbf{PL-BERT}~\citep{li2023plbert} is a
+phoneme-level BERT designed for TTS, originally English-only. We train a
+Yor\`ub\'a PL-BERT to investigate whether language-specific
+representations outperform multilingual ones for tonal TTS.
 
 % ============================================================================
-% 3. METHODOLOGY
+% 3. WAXAL QUALITY AUDIT
+% ============================================================================
+\section{Quality Audit: WAXAL Yor\`ub\'a TTS}
+\label{sec:waxal-audit}
+
+The WAXAL Yor\`ub\'a TTS partition~\citep{waxal2026} contains 2,219
+utterances totaling approximately 19 hours from 8 speakers (4 male, 4
+female), released under CC-BY-4.0 via Media Trust. We conducted a
+systematic quality audit to assess its suitability for TTS training.
+
+\subsection{Methodology}
+We performed three analyses: (1)~automated audio quality profiling of all
+2,219 files, (2)~a transcript verification study in which a native
+Yor\`ub\'a speaker independently transcribed a stratified random sample
+of 100 utterances from audio alone, and (3)~audio segmentation analysis
+measuring silence padding and duration distribution.
+
+\subsection{Transcript--Audio Misalignment}
+\label{sec:waxal-transcript}
+The native speaker re-transcription was compared against the provided
+WAXAL transcripts using word error rate (WER). We find a WER of
+\textsc{[placeholder: X\%]} across the 100-utterance sample. Errors
+include substituted words, omitted phrases, and text that does not
+correspond to the spoken content. While the transcripts now include
+partial diacritics (an improvement over the initial release), the
+underlying text--audio alignment remains unreliable.
+
+\subsection{Audio Quality and Segmentation}
+Automated profiling reveals three structural issues:
+
+\paragraph{Excessive duration variance.}
+Utterance durations range from 4\,s to 270\,s (mean
+\textsc{[placeholder]}$\pm$\textsc{[placeholder]}\,s). Files exceeding
+30\,s constitute \textsc{[placeholder]\%} of the corpus and contain
+multiple unsegmented sentences.
+
+\paragraph{Silence padding.}
+Figure~\ref{fig:waxal-trim} shows a representative example: a 78.9\,s
+recording contains only 8.3\,s of speech, with 24.9\,s of leading
+silence and 45.6\,s of trailing silence. Click artifacts from recording
+equipment are present at utterance boundaries in \textsc{[placeholder]\%}
+of files.
+
+\paragraph{Recording quality.}
+In contrast to the structural issues, the raw audio signal quality is
+high: SNR ranges from 44--80\,dB with zero clipping, indicating
+professional recording equipment. The issues are in post-processing and
+transcription, not capture.
+
+\begin{figure}[t]
+  \centering
+  \fbox{\parbox{0.92\linewidth}{\vspace{12mm}\centering
+  Insert waveform + energy plot for \texttt{yor\_220.wav}
+  showing 8.3\,s speech within 78.9\,s file.\vspace{12mm}}}
+  \caption{Representative WAXAL audio showing excessive silence padding.
+  Top: waveform with trimmed region highlighted. Bottom: frame energy
+  with adaptive threshold.}
+  \label{fig:waxal-trim}
+\end{figure}
+
+\subsection{Remediation Recommendations}
+The WAXAL corpus represents significant investment in African language
+data collection. We recommend: (1)~re-transcription by native Yor\`ub\'a
+speakers with full diacritization, (2)~utterance-level segmentation of
+multi-sentence recordings, (3)~silence trimming and click artifact
+removal, and (4)~alignment verification using forced alignment tools.
+With these corrections, the corpus could serve as valuable supplementary
+training data.
+
+% ============================================================================
+% 4. METHODOLOGY
 % ============================================================================
 \section{Methodology}
 
-\subsection{Datasets}
-
-\subsubsection{Dataset A: WAXAL Yor\`ub\'a (Restored)}
-We use the Yor\`ub\'a TTS partition of Google's WAXAL corpus. The raw
-transcriptions lack tone marks and underdotted characters. We apply a
-three-stage restoration process:
-\begin{enumerate}
-  \item \textbf{Automatic restoration} using the \texttt{iranlowo} ADR
-  library~\citep{orife2018adr}, which generates candidate diacritized forms.
-  \item \textbf{Disagreement flagging}: The original (undiacritized) text
-  is stripped and re-diacritized; disagreements between the ADR output and
-  any partial diacritics in the original are flagged for review.
-  \item \textbf{Expert verification}: A native Yor\`ub\'a linguist reviews
-  all flagged disagreements and performs a full pass on the restored corpus.
-\end{enumerate}
-Final diacritic accuracy after this pipeline is estimated at
-\textsc{[placeholder: \%]} based on a held-out sample verified by a second
-independent linguist.
-
-\subsubsection{Dataset B: Zeipo Yor\`ub\'a Corpus (New)}
-We present a new corpus of \textsc{[placeholder: final hours]} hours recorded
-by 10 speakers (5 male, 5 female) in a professional studio environment.
+\subsection{Dataset: Zeipo Yor\`ub\'a Corpus}
+We present a new corpus of \textsc{[placeholder: final hours]} hours
+recorded by 10 speakers (5 male, 5 female) in a professional studio.
 The transcript comprises 4,110 sentences organized into phonetically
-balanced sections covering:
+balanced sections:
 \begin{itemize}
-  \item Calibration and tone mapping (sustained vowels across all three tones)
+  \item Calibration and tone mapping (sustained vowels across all three
+  tones)
   \item Numbers and counting (1--100 in the Yor\`ub\'a vigesimal system)
-  \item Time expressions, body and health, proverbs (\textit{owe}),
-        folktales, conversations, and news-style text
+  \item Time expressions, body/health vocabulary, proverbs
+  (\textit{\`ow\`e}), folktales, conversations, and news-style text
 \end{itemize}
 Each sentence includes an emotion tag (e.g., \textsc{[neutral]},
 \textsc{[warm]}, \textsc{[concerned]}) to guide prosodic variation. All
-text is natively diacritized and verified by a Yor\`ub\'a language expert.
-Recordings are captured at \SI{44.1}{kHz}, 16-bit, mono, using
-Audio-Technica AT2020 condenser microphones, and normalized to
-\SI{24}{kHz} at $-23$\,dB$_{\text{RMS}}$ for training.
+text is natively diacritized and verified by a Yor\`ub\'a language
+expert. Recordings are captured at \SI{44.1}{kHz}, 16-bit, mono, using
+Audio-Technica AT2020 condenser microphones.
+
+\subsection{Audio Preprocessing}
+All audio is resampled to \SI{24}{kHz} mono, DC-offset removed, and
+loudness-normalized to $-23$\,dB$_{\text{RMS}}$. Leading and trailing
+silence is trimmed using an adaptive energy threshold with a
+sustained-speech detector (requiring $\geq$3 of 5 consecutive frames
+above threshold) to reject click artifacts while preserving internal
+prosodic pauses. Quality validation checks for SNR ($>$15\,dB), clipping
+($<$0.1\%), and duration outliers.
 
 \subsection{Text Processing}
-Yor\`ub\'a orthography with correct diacritics is nearly phonemic. Rather
-than employing a trained grapheme-to-phoneme (G2P) model, we use a
-deterministic rule-based mapping of approximately 30 Yor\`ub\'a graphemes
-to their IPA equivalents (e.g., \d{e}~$\rightarrow$~\textipa{E},
+Yor\`ub\'a orthography with correct diacritics is nearly phonemic. We
+use a deterministic rule-based mapping of ${\sim}$30 graphemes to IPA
+(e.g., \d{e}~$\rightarrow$~\textipa{E},
 \d{s}~$\rightarrow$~\textipa{S},
-\textit{gb}~$\rightarrow$~\textipa{g\texttoptiebar{b}}). This IPA
-representation is fed to XPhoneBERT for StyleTTS\,2.
-
-For Fish Speech, raw diacritized Yor\`ub\'a text is used directly as input,
-as the model's LLM backbone operates on text tokens rather than phonemes.
+\textit{gb}~$\rightarrow$~\textipa{g\texttoptiebar{b}}). This
+representation is fed to XPhoneBERT for StyleTTS\,2. For Fish Speech,
+raw diacritized text is used directly, as the LLM backbone operates on
+text tokens.
 
 \subsection{Model Configurations}
 
-\subsubsection{StyleTTS\,2 with XPhoneBERT}
-We train StyleTTS\,2~\citep{li2023styletts2} from scratch in multi-speaker
-mode with the following configuration:
+\subsubsection{M1: StyleTTS\,2 + XPhoneBERT}
+We train StyleTTS\,2~\citep{li2023styletts2} from scratch in
+multi-speaker mode:
 \begin{itemize}
-  \item \textbf{Text encoder}: XPhoneBERT~\citep{xphonebert2023}
-  (MIT license), replacing the English-only PL-BERT
-  \item \textbf{Text aligner}: Pretrained on English, Japanese, and Chinese;
-  used without Yor\`ub\'a-specific fine-tuning
+  \item \textbf{Text encoder}: XPhoneBERT~\citep{xphonebert2023} (MIT)
+  \item \textbf{Text aligner}: Pretrained on English, Japanese, Chinese
   \item \textbf{Pitch extractor}: Pretrained JDC (language-independent F0)
-  \item \textbf{Speaker conditioning}: Speaker embeddings for all speakers
-  \item \textbf{Training}: Two-stage (alignment + SLM adversarial), on a
-  single NVIDIA A100 (80\,GB)
+  \item \textbf{Training}: Two-stage (alignment + SLM adversarial),
+  NVIDIA A100 80\,GB
 \end{itemize}
-Hyperparameters: \textsc{[placeholder: batch size, learning rate, epochs,
-training duration]}.
+Hyperparameters: \textsc{[placeholder: batch size, lr, epochs, duration]}.
 
-\subsubsection{Fish Speech S2 (LoRA Fine-tune)}
+\subsubsection{M2: Fish Speech S2 (LoRA Fine-tune)}
 We fine-tune Fish Speech S2 Mini~\citep{fishspeech2024} using LoRA
-($r{=}8$, $\alpha{=}16$) on the GPT encoder only, with the VQ-VAE codec
-and decoder frozen. Data is prepared in the native Fish Speech format
-(\texttt{.wav} + \texttt{.lab} per utterance, organized by speaker folder).
+($r{=}8$, $\alpha{=}16$) on the GPT encoder only, with VQ-VAE codec
+and decoder frozen. Note: Fish Speech model weights are
+CC-BY-NC-SA-4.0 (non-commercial); models trained with these weights
+inherit this restriction.
+
 Training: \textsc{[placeholder: GPU, steps, duration]}.
 
-\subsubsection{Baseline: Meta MMS-TTS-Yor}
-We use the publicly available \texttt{facebook/mms-tts-yor} checkpoint
-from HuggingFace as an off-the-shelf baseline, with no additional training.
+\subsubsection{M3: StyleTTS\,2 + Yor\`ub\'a PL-BERT}
+We train a Yor\`ub\'a PL-BERT~\citep{li2023plbert} from scratch on
+${\sim}$2M tokens of diacritized text from the Yankari
+corpus~\citep{akpobi2024yankari} (Apache-2.0) supplemented by
+\`Ir\`oy\`inSpeech text~\citep{iroyinspeech2023} (CC-BY-4.0). The
+Yor\`ub\'a PL-BERT is substituted for XPhoneBERT in an otherwise
+identical StyleTTS\,2 configuration. All other components remain the
+same to isolate the text encoder's effect.
 
-\subsection{Audio Preprocessing}
-All audio is resampled to \SI{24}{kHz} mono, loudness-normalized to
-$-23$\,dB$_{\text{RMS}}$, DC-offset removed, and leading/trailing
-silence trimmed with a \SI{50}{ms} margin. Quality validation checks for
-SNR ($>15$\,dB), clipping ($<0.1\%$), and duration outliers.
+PL-BERT training: \textsc{[placeholder: GPU, epochs, duration]}.
+
+\subsubsection{M0: Meta MMS-TTS-Yor (Baseline)}
+We use the publicly available \texttt{facebook/mms-tts-yor} checkpoint
+as an off-the-shelf baseline with no additional training.
 
 % ============================================================================
-% 4. EXPERIMENTS AND RESULTS
+% 5. EXPERIMENTS AND RESULTS
 % ============================================================================
 \section{Experiments and Results}
 
 \subsection{Experimental Design}
-We evaluate five model--dataset combinations:
+We evaluate four model configurations (Table~\ref{tab:configs}).
 
-\begin{table}[h]
+\begin{table}[t]
   \centering
-  \caption{Experimental configurations.}
+  \caption{Experimental configurations. All trained models use the Zeipo
+  corpus with native diacritization.}
   \label{tab:configs}
+  \small
   \begin{tabular}{clll}
     \toprule
-    \textbf{ID} & \textbf{Architecture} & \textbf{Dataset} & \textbf{Diacritics} \\
+    \textbf{ID} & \textbf{Architecture} & \textbf{Text Encoder} & \textbf{License} \\
     \midrule
-    M0 & Meta MMS (VITS) & Meta's data & Unknown/poor \\
-    M1 & StyleTTS\,2 & WAXAL (restored) & ADR + expert QA \\
-    M2 & Fish Speech S2 & WAXAL (restored) & ADR + expert QA \\
-    M3 & StyleTTS\,2 & Zeipo corpus & Native, expert-verified \\
-    M4 & Fish Speech S2 & Zeipo corpus & Native, expert-verified \\
+    M0 & Meta MMS (VITS)  & Built-in       & CC-BY-NC \\
+    M1 & StyleTTS\,2      & XPhoneBERT     & MIT \\
+    M2 & Fish Speech S2   & Native LLM     & CC-BY-NC-SA \\
+    M3 & StyleTTS\,2      & Yor\`ub\'a PL-BERT & MIT \\
     \bottomrule
   \end{tabular}
 \end{table}
 
+This design addresses three research questions:
+\begin{enumerate}
+  \item Does a from-scratch system with proper diacritics outperform
+  existing off-the-shelf models? (M0 vs.\ M1/M2/M3)
+  \item Does explicit prosody modeling (StyleTTS\,2) outperform implicit
+  LLM-based generation (Fish Speech) for tonal fidelity? (M1 vs.\ M2)
+  \item Does a language-specific text encoder outperform a multilingual
+  one? (M1 vs.\ M3)
+\end{enumerate}
+
 \subsection{Objective Evaluation}
 
-\begin{table}[h]
+\begin{table}[t]
   \centering
-  \caption{Objective evaluation metrics. Lower is better for MCD, F0 RMSE,
-  and WER. Higher is better for Speaker Cosine Similarity. F0 RMSE is
-  computed on Yor\`ub\'a-specific tone-contrastive minimal pairs.}
+  \caption{Objective metrics. $\downarrow$ = lower is better,
+  $\uparrow$ = higher. F0 RMSE computed on tone-contrastive minimal
+  pairs.}
   \label{tab:objective}
-  \begin{tabular}{lccccc}
+  \small
+  \begin{tabular}{lcccc}
     \toprule
-    \textbf{Metric} & \textbf{M0} & \textbf{M1} & \textbf{M2} & \textbf{M3} & \textbf{M4} \\
+    \textbf{Metric} & \textbf{M0} & \textbf{M1} & \textbf{M2} & \textbf{M3} \\
     \midrule
-    MCD (dB) $\downarrow$       & -- & -- & -- & -- & -- \\
-    F0 RMSE (Hz) $\downarrow$   & -- & -- & -- & -- & -- \\
-    WER (\%) $\downarrow$       & -- & -- & -- & -- & -- \\
-    Speaker Cos-Sim $\uparrow$  & -- & -- & -- & -- & -- \\
+    MCD (dB) $\downarrow$       & -- & -- & -- & -- \\
+    F0 RMSE (Hz) $\downarrow$   & -- & -- & -- & -- \\
+    WER (\%) $\downarrow$       & -- & -- & -- & -- \\
+    Spk Cos-Sim $\uparrow$     & -- & -- & -- & -- \\
     \bottomrule
   \end{tabular}
 \end{table}
 
 \subsection{Subjective Evaluation (MOS)}
-We conduct a Mean Opinion Score study with \textsc{[placeholder: N]} native
-Yor\`ub\'a speakers. Each listener rates \textsc{[placeholder: N]}
-synthesized utterances on three scales from 1 (Bad) to 5 (Excellent):
-
+We conduct a Mean Opinion Score study with \textsc{[placeholder: N]}
+native Yor\`ub\'a speakers. Each listener rates synthesized utterances
+on three 1--5 scales:
 \begin{itemize}
-  \item \textbf{Naturalness}: How natural does the speech sound overall?
-  \item \textbf{Tonal correctness}: Are the Yor\`ub\'a tones pronounced
-  correctly?
-  \item \textbf{Intelligibility}: Can you understand every word clearly?
+  \item \textbf{Naturalness}: How natural does the speech sound?
+  \item \textbf{Tonal correctness}: Are tones pronounced correctly?
+  \item \textbf{Intelligibility}: Can every word be understood?
 \end{itemize}
 
-\begin{table}[h]
+\begin{table}[t]
   \centering
   \caption{Subjective evaluation (MOS $\pm$ 95\% CI).}
   \label{tab:mos}
-  \begin{tabular}{lccccc}
+  \small
+  \begin{tabular}{lcccc}
     \toprule
-    \textbf{Criterion} & \textbf{M0} & \textbf{M1} & \textbf{M2} & \textbf{M3} & \textbf{M4} \\
+    \textbf{Criterion} & \textbf{M0} & \textbf{M1} & \textbf{M2} & \textbf{M3} \\
     \midrule
-    Naturalness        & -- & -- & -- & -- & -- \\
-    Tonal correctness  & -- & -- & -- & -- & -- \\
-    Intelligibility    & -- & -- & -- & -- & -- \\
+    Naturalness        & -- & -- & -- & -- \\
+    Tonal correctness  & -- & -- & -- & -- \\
+    Intelligibility    & -- & -- & -- & -- \\
     \bottomrule
   \end{tabular}
 \end{table}
 
 \subsection{Tonal Analysis}
-\textsc{[Placeholder: Detailed F0 contour analysis on minimal pairs.
-Compare spectrograms of tone-contrastive words across all five models.
-Show whether explicit prosody modeling (StyleTTS\,2) or LLM-based
-generation (Fish Speech) better preserves tonal distinctions.]}
+\textsc{[Placeholder: F0 contour analysis on minimal pairs.
+Compare M0--M3 spectrograms on tone-contrastive words. Show whether
+explicit prosody modeling (StyleTTS\,2) or LLM-based generation (Fish
+Speech) better preserves tonal distinctions. Compare M1 vs.\ M3 to
+isolate the text encoder effect.]}
 
 \begin{figure}[t]
   \centering
-  \fbox{\parbox{0.95\linewidth}{\vspace{18mm}\centering
-  Insert F0 contour comparison for tone-contrastive minimal pair
-  across M0--M4.\vspace{18mm}}}
-  \caption{F0 contours for the minimal pair \textit{ow\'o} (money, HH) vs.
-  \textit{\`ow\`o} (respect, LL) across all model configurations.}
+  \fbox{\parbox{0.92\linewidth}{\vspace{15mm}\centering
+  F0 contour comparison for tone-contrastive minimal pair
+  across M0--M3.\vspace{15mm}}}
+  \caption{F0 contours for the minimal pair \textit{ow\'o} (money, HH)
+  vs.\ \textit{\`ow\`o} (respect, LL) across model configurations.}
   \label{fig:f0contours}
 \end{figure}
 
 % ============================================================================
-% 5. DISCUSSION
+% 6. DISCUSSION
 % ============================================================================
 \section{Discussion}
 
-\subsection{Effect of Diacritic Restoration}
-\textsc{[Placeholder: Compare M1/M2 (WAXAL restored) against M0 (MMS
-baseline). Quantify the improvement from diacritic restoration alone,
-controlling for architecture. This is the paper's central claim.]}
+\subsection{Diacritics as a Primary Quality Determinant}
+\textsc{[Placeholder: Compare M1/M2/M3 against M0. Quantify improvement
+from proper diacritization + curated data. This is the paper's central
+claim.]}
+
+We argue that for tonal African languages, diacritic accuracy in
+training text is not merely a preprocessing convenience but a
+\textit{primary} determinant of synthesis quality. Unlike English, where
+text normalization affects edge cases, incorrect or missing Yor\`ub\'a
+diacritics introduce systematic tonal errors that no architecture can
+recover from at inference time.
 
 \subsection{Architecture Comparison}
-\textsc{[Placeholder: Compare StyleTTS\,2 (M1, M3) against Fish Speech
-(M2, M4) on the same data. Does explicit prosody modeling (style diffusion)
-outperform implicit prosody learning (LLM autoregressive) for tonal
-accuracy? Discuss F0 RMSE differences.]}
+\textsc{[Placeholder: StyleTTS\,2 (M1, M3) vs.\ Fish Speech (M2). Does
+explicit prosody modeling outperform implicit LLM-based generation for
+tonal accuracy? Note licensing implications: if both perform
+comparably, the MIT-licensed StyleTTS\,2 path is preferable for
+open-access deployment.]}
 
-\subsection{Dataset Scale and Quality}
-\textsc{[Placeholder: Compare WAXAL-trained models (M1, M2) against
-Zeipo-trained models (M3, M4). Quantify the effect of 50+ hrs vs.
-approximately 20 hrs and 10 speakers vs. 1--2 speakers.]}
+\subsection{Text Encoder: Multilingual vs.\ Language-Specific}
+\textsc{[Placeholder: M1 vs.\ M3 comparison. Report F0 RMSE and Tone
+MOS differences. Discuss whether ${\sim}$2M tokens suffice to train a
+useful language-specific encoder. This is a novel contribution---no
+prior work has compared these encoder strategies for a tonal African
+language.]}
 
-\subsection{The Diacritics-as-Preprocessing Hypothesis}
-We argue that for tonal African languages, diacritic accuracy in training
-text is not merely a preprocessing convenience but a \textit{primary}
-determinant of synthesis quality. Unlike English, where text normalization
-affects edge cases, incorrect or missing Yor\`ub\'a diacritics introduce
-systematic tonal errors that no amount of architectural sophistication can
-recover from at inference time.
+\subsection{Implications for Existing Datasets}
+Our WAXAL quality audit (Section~\ref{sec:waxal-audit}) underscores a
+broader challenge: dataset quantity does not guarantee quality. The WAXAL
+corpus has excellent raw audio quality (SNR 44--80\,dB) but critical
+post-processing and transcription deficiencies. We recommend that future
+African language dataset releases include: (1)~native speaker transcript
+verification, (2)~utterance-level segmentation with forced alignment, and
+(3)~diacritization by speakers of tonal languages, not automated tools
+alone.
 
 \subsection{Limitations}
 \begin{itemize}
-  \item StyleTTS\,2's text aligner is pretrained on English, Japanese, and
-  Chinese---alignment quality on Yor\`ub\'a is unverified and may introduce
-  errors.
-  \item Fish Speech's Yor\`ub\'a coverage during pretraining is undisclosed;
-  the fine-tuned model may inherit biases from underrepresentation.
-  \item The Zeipo corpus uses a controlled, read-speech recording paradigm;
-  spontaneous conversational Yor\`ub\'a may yield different results.
-  \item MOS evaluations are inherently subjective and sample-size dependent.
+  \item StyleTTS\,2's text aligner is pretrained on English, Japanese,
+  and Chinese---alignment quality on Yor\`ub\'a is unverified.
+  \item Fish Speech's Yor\`ub\'a coverage during pretraining is
+  undisclosed; fine-tuned models may inherit biases.
+  \item The Zeipo corpus uses read speech; spontaneous Yor\`ub\'a may
+  yield different results.
+  \item MOS evaluations are inherently subjective and sample-size
+  dependent.
 \end{itemize}
 
 % ============================================================================
-% 6. ETHICAL CONSIDERATIONS
+% 7. ETHICAL CONSIDERATIONS
 % ============================================================================
 \section{Ethical Considerations}
-All speakers in the Zeipo corpus provided informed consent for their
-recordings to be used in TTS research and released publicly. Speakers
-received monetary compensation. The WAXAL corpus is used under its
-CC-BY-SA-4.0 license. We note that voice synthesis technology carries
-risks of misuse; we release our models with documentation requiring
-attribution and prohibiting impersonation without consent.
+All speakers provided informed consent for public release. Speakers
+received monetary compensation. We release models with documentation
+requiring attribution and prohibiting impersonation without consent.
 
 % ============================================================================
-% 7. CONCLUSION AND FUTURE WORK
+% 8. CONCLUSION
 % ============================================================================
 \section{Conclusion and Future Work}
-We demonstrate that \textsc{[placeholder: summarize key findings---effect
-of diacritics, architecture comparison, dataset scale]}.
+We demonstrate that \textsc{[placeholder: key findings---diacritics
+impact, architecture comparison, encoder comparison]}.
 
-Our diacritic restoration pipeline is language-agnostic in structure and
-can be applied to other tonal African languages with available ADR tools.
-Future work includes:
+Our pipeline is language-agnostic in structure and applicable to other
+tonal African languages. Future work includes:
 \begin{itemize}
-  \item Extending the pipeline and corpus to Igbo and Hausa
-  \item Training a Yor\`ub\'a-specific PL-BERT on permissively licensed
-  text corpora to replace XPhoneBERT
-  \item Investigating streaming TTS for real-time Yor\`ub\'a voice
-  applications
-  \item Releasing a public API and web demo for community evaluation
+  \item Extending corpus and pipeline to Igbo and Hausa
+  \item Training language-specific PL-BERT models for other tonal
+  languages
+  \item Investigating streaming TTS for real-time applications
+  \item Releasing a public API and web demo
 \end{itemize}
 
 % ============================================================================
-% 8. AVAILABILITY
+% 9. AVAILABILITY
 % ============================================================================
 \section{Availability}
 The Zeipo Yor\`ub\'a corpus, preprocessing pipeline, trained model
@@ -423,12 +520,18 @@ checkpoints, and evaluation scripts are available at:
 
 \begin{thebibliography}{99}
 
-\bibitem[Li et~al.(2023)]{li2023styletts2}
+\bibitem[Li et~al.(2023a)]{li2023styletts2}
 Y.~A. Li, C.~Han, V.~S. Raghavan, G.~Mischler, and N.~Mesgarani.
 \newblock Style{TTS} 2: Towards human-level text-to-speech through style
   diffusion and adversarial training with large speech language models.
 \newblock In \emph{Advances in Neural Information Processing Systems
   (NeurIPS)}, 2023.
+
+\bibitem[Li et~al.(2023b)]{li2023plbert}
+Y.~A. Li, C.~Han, and N.~Mesgarani.
+\newblock Phoneme-level {BERT} for enhanced prosody of text-to-speech with
+  grapheme predictions.
+\newblock In \emph{Proc. ICASSP}, pp.~1--5, 2023.
 
 \bibitem[Pratap et~al.(2023)]{pratap2023mms}
 V.~Pratap, A.~Tjandra, B.~Shi, P.~Tober, C.~Babu, et~al.
@@ -465,7 +568,8 @@ I.~Orife, D.~I. Adelani, et~al.
 
 \bibitem[{Google Research}(2026)]{waxal2026}
 {Google Research}.
-\newblock {WAXAL}: A large-scale multilingual {A}frican language speech corpus.
+\newblock {WAXAL}: A large-scale multilingual {A}frican language speech
+  corpus.
 \newblock \emph{arXiv preprint arXiv:2602.02734}, 2026.
 
 \bibitem[T\'ub\d{\`o}s\'un(2026)]{tubosun2026waxal}
@@ -473,6 +577,11 @@ K.~T\'ub\d{\`o}s\'un.
 \newblock Quoted in ``{G}oogle launches {WAXAL}: A new era for {A}frican
   {AI} sovereignty.''
 \newblock \emph{Rest of World}, February 2026.
+
+\bibitem[Akpobi(2024)]{akpobi2024yankari}
+M.~Akpobi.
+\newblock Yankari: A monolingual {Yor\`ub\'a} dataset.
+\newblock \emph{arXiv preprint arXiv:2412.03334}, 2024.
 
 \bibitem[Kim et~al.(2021)]{kim2021vits}
 J.~Kim, J.~Kong, and J.~Son.
