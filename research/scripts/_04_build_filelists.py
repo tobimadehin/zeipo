@@ -1,15 +1,18 @@
 #!/usr/bin/env python3
 """
-build_filelists.py
+_04_build_filelists.py
 Generates train/val/test splits for StyleTTS2, stratified by section and speaker.
 
 Usage:
-    python scripts/build_filelists.py \
+    python scripts/_04_build_filelists.py \
         --metadata data/processed/metadata.csv \
         --audio_dir data/processed/audio_24k \
         --output_dir data/processed \
         --val_ratio 0.05 --test_ratio 0.05
 """
+
+# NOTE: Ensure that the calib section ends up in the training set
+#       Ensure random selections are seeded, so they can be replicated on different servers with same structure 
 
 import argparse
 import csv

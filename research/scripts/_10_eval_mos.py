@@ -1,0 +1,1 @@
+# builds the MOS survey — randomized audio samples, rating forms, collects and aggregates scores from native speakers.

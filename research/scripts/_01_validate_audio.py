@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
 """
-validate_audio.py
+_01_validate_audio.py
 Validates raw audio files: checks SNR, clipping, silence ratio, duration.
 Outputs a quality report CSV for review.
 
 Usage:
-    python scripts/validate_audio.py \
+    python scripts/_01_validate_audio.py \
         --audio_dir data/raw/audio \
         --output data/quality/audio_quality.csv
 """
 
+# TODO: ensure calib sections all end up in the training set
+
 import argparse
 import csv
-import os
 import sys
 import numpy as np
 from pathlib import Path
@@ -123,7 +124,6 @@ def main():
     output_path = Path(args.output)
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
-    # Find all wav files
     wav_files = sorted(audio_dir.rglob("*.wav"))
     if not wav_files:
         print(f"No .wav files found in {audio_dir}")
@@ -202,3 +202,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    

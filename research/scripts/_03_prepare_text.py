@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 """
-prepare_text.py
+_03_prepare_text.py
 Prepares Yoruba text for TTS training:
   - Validates diacritics are present
   - Generates IPA transcription (rule-based, no ML)
   - Outputs cleaned text ready for StyleTTS2
 
 Usage:
-    python scripts/prepare_text.py \
+    python scripts/_03_prepare_text.py \
         --transcript data/raw/transcript.tsv \
         --output data/processed/metadata.csv \
         --speakers data/raw/speakers.json
@@ -21,10 +21,6 @@ import sys
 import unicodedata
 from pathlib import Path
 
-
-# ── Yoruba Grapheme → IPA mapping ──
-# Yoruba orthography with full diacritics is nearly phonemic.
-# This is a deterministic lookup, NOT a trained model.
 
 YORUBA_G2P = {
     # Vowels with tones (NFC forms)

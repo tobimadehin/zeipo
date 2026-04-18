@@ -1,0 +1,1 @@
+# prepares data in Fish Speech format (.wav + .lab per utterance in speaker folders), runs LoRA fine-tune with frozen VQ-VAE.

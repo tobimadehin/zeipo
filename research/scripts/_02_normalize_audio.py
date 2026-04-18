@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
-normalize_audio.py
+_02_normalize_audio.py
 Resamples audio to 24kHz mono, applies loudness normalization.
 
 Usage:
-    python scripts/normalize_audio.py \
+    python scripts/_02_normalize_audio.py \
         --input_dir data/raw/audio \
         --output_dir data/processed/audio_24k \
         --target_sr 24000 \
